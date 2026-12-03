@@ -1,5 +1,5 @@
 import { r as e } from "./motion-wKhEcHeU.js";
-import { c as t, n, r, s as i, t as a, __tla as __tla_0 } from "./wallet-D0U5_iuP.js";
+import { c as t, n, r, s as i, t as a, __tla as __tla_0 } from "./wallet-DyePPSDj.js";
 import { t as o } from "./rpc-BQNg8r_c.js";
 let c, u;
 let __tla = Promise.all([

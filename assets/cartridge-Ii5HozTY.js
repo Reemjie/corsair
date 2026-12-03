@@ -1,0 +1,9 @@
+import { t as e, __tla as __tla_0 } from "./cartridge-o_ewi5O1.js";
+let __tla = Promise.all([
+    (()=>{
+        try {
+            return __tla_0;
+        } catch  {}
+    })()
+]).then(async ()=>{});
+export { e as StarknetProvider, __tla };

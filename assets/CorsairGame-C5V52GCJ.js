@@ -1,4 +1,4 @@
-import { t as e, __tla as __tla_0 } from "./cartridge-DlFwJFjQ.js";
+import { t as e, __tla as __tla_0 } from "./CorsairGame-Dd0HmPDb.js";
 let __tla = Promise.all([
     (()=>{
         try {
@@ -6,4 +6,4 @@ let __tla = Promise.all([
         } catch  {}
     })()
 ]).then(async ()=>{});
-export { e as StarknetProvider, __tla };
+export { e as default, __tla };
