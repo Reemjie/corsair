@@ -1,4 +1,4 @@
-import { t as e, __tla as __tla_0 } from "./CorsairGame-HrOccfcT.js";
+import { t as e, __tla as __tla_0 } from "./CorsairGame-CXbEAOuR.js";
 let __tla = Promise.all([
     (()=>{
         try {
