@@ -1,8 +1,8 @@
 import { a as e } from "./rolldown-runtime-Cyuzqnbw.js";
 import { i as t, n, r, t as i } from "./motion-wKhEcHeU.js";
 import { n as a } from "./walletApi-DYniPf4L.js";
-import { C as o, E as s, M as c, O as l, _ as u, a as d, j as f, r as ee, t as p, w as m, y as h } from "./anchor-Cra05Anu.js";
-import { $ as g, A as _, B as te, D as v, E as ne, F as re, G as ie, H as ae, I as y, L as oe, M as se, N as b, O as ce, P as x, R as le, T as S, U as ue, V as de, W as fe, a as pe, c as me, d as he, et as ge, f as _e, g as C, h as w, i as ve, j as ye, l as T, m as be, n as xe, nt as Se, o as Ce, p as we, q as Te, r as Ee, s as De, t as Oe, tt as ke, u as E, v as Ae, w as je, z as Me } from "./ReplayScreen-Cu5ous7Q.js";
+import { C as o, E as s, M as c, O as l, _ as u, a as d, j as f, r as ee, t as p, w as m, y as h } from "./anchor-B75Tp2E9.js";
+import { $ as g, A as _, B as te, D as v, E as ne, F as re, G as ie, H as ae, I as y, L as oe, M as se, N as b, O as ce, P as x, R as le, T as S, U as ue, V as de, W as fe, a as pe, c as me, d as he, et as ge, f as _e, g as C, h as w, i as ve, j as ye, l as T, m as be, n as xe, nt as Se, o as Ce, p as we, q as Te, r as Ee, s as De, t as Oe, tt as ke, u as E, v as Ae, w as je, z as Me } from "./ReplayScreen-kX6vNal2.js";
 import { D as Ne, E as Pe, T as Fe, _ as Ie, c as Le, g as Re, p as ze, t as Be, v as Ve, __tla as __tla_0 } from "./supabase-DvWtbdnt.js";
 import { a as He, c as Ue, o as We, r as D, s as Ge } from "./nftCatalog-3Mir_rrL.js";
 import { l as Ke, __tla as __tla_1 } from "./wallet-DyePPSDj.js";
@@ -7010,7 +7010,7 @@ let __tla = Promise.all([
                         top: U ? `calc(52px + env(safe-area-inset-top))` : 56,
                         left: `50%`,
                         transform: `translateX(-50%)`,
-                        zIndex: 55,
+                        zIndex: 170,
                         maxWidth: `min(520px, 94vw)`,
                         width: `100%`,
                         padding: `10px 14px`,
@@ -7155,19 +7155,9 @@ let __tla = Promise.all([
                                         fontFamily: `'Pirata One', cursive`,
                                         fontSize: U ? 28 : 36,
                                         color: `#eedd88`,
-                                        marginBottom: 12
+                                        marginBottom: 18
                                     },
                                     children: D.mission.title
-                                }),
-                                (0, P.jsx)(`div`, {
-                                    style: {
-                                        fontFamily: `'IM Fell English', cursive`,
-                                        fontSize: 16,
-                                        fontStyle: `italic`,
-                                        color: `rgba(255,255,255,0.65)`,
-                                        marginBottom: 22
-                                    },
-                                    children: D.mission.progressLabel(A)
                                 }),
                                 (0, P.jsx)(`button`, {
                                     type: `button`,
@@ -7196,7 +7186,7 @@ let __tla = Promise.all([
                                         color: `rgba(255,255,255,0.35)`,
                                         fontFamily: `'Cinzel', serif`
                                     },
-                                    children: `The chart waits on your claim.`
+                                    children: `Charts the pin · haul lands in the Yard`
                                 })
                             ]
                         })
