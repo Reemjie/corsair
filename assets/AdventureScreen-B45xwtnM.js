@@ -21104,38 +21104,37 @@ void main() {
                 height: t,
                 borderRadius: `50%`,
                 flex: `0 0 auto`,
-                border: `1px solid rgba(232,196,108,0.92)`,
-                background: `radial-gradient(circle at 32% 28%, rgba(188,142,58,0.72), rgba(52,36,12,0.95) 42%, rgba(8,10,16,0.98) 72%)`,
+                border: `none`,
+                background: `transparent`,
                 display: `inline-flex`,
                 alignItems: `center`,
-                justifyContent: `center`,
-                boxShadow: `inset 0 1px 0 rgba(255,236,180,0.28)`
+                justifyContent: `center`
             },
             children: (0, E.jsx)(`img`, {
                 src: `/icons_ui/${e}.png`,
                 alt: ``,
                 style: {
-                    width: Math.round(t * .62),
-                    height: Math.round(t * .62),
+                    width: Math.round(t * .78),
+                    height: Math.round(t * .78),
                     objectFit: `contain`,
-                    filter: `drop-shadow(0 1px 1px rgba(0,0,0,0.45))`
+                    filter: `drop-shadow(0 1px 2px rgba(0,0,0,0.55))`
                 }
             })
         });
     }
     var yf = {
         width: `100%`,
-        padding: `10px 14px`,
+        padding: `12px 16px`,
         cursor: `pointer`,
-        borderRadius: 1,
-        border: `1px solid #f3dea0`,
-        background: `linear-gradient(180deg, #f8e9b8 0%, #e8c56e 46%, #c89536 100%)`,
+        borderRadius: `16px 16px 5px 5px`,
+        border: `none`,
+        background: `linear-gradient(180deg, #f0b04a 0%, #e39a3a 48%, #c47828 100%)`,
         color: `#1a1208`,
-        fontFamily: `'Cinzel', serif`,
-        fontSize: 11,
-        letterSpacing: 1.6,
-        fontWeight: 700,
-        boxShadow: `inset 0 1px 0 rgba(255,248,220,0.65)`
+        fontFamily: `'Pirata One', cursive`,
+        fontSize: 18,
+        letterSpacing: .04,
+        fontWeight: 400,
+        boxShadow: `inset 0 1px 0 rgba(255,240,200,0.35), 0 8px 22px rgba(0,0,0,0.28)`
     };
     function bf({ active: e, narrow: t, go: n }) {
         return (0, E.jsx)(`div`, {
@@ -21146,8 +21145,9 @@ void main() {
                 justifyContent: t ? `space-evenly` : `center`,
                 gap: t ? 0 : 72,
                 padding: t ? `2px 0 calc(6px + env(safe-area-inset-bottom))` : `10px 0 6px`,
-                borderTop: `1px solid rgba(201,162,74,0.28)`,
-                background: `linear-gradient(180deg, rgba(7,12,20,0.92), rgba(7,12,20,0.98))`
+                borderTop: `1px solid rgba(213,235,230,0.14)`,
+                background: `rgba(12,36,44,0.82)`,
+                boxShadow: `inset 0 1px 0 rgba(213,235,230,0.2)`
             },
             children: [
                 [
@@ -21170,7 +21170,7 @@ void main() {
                         border: `none`,
                         background: `none`,
                         cursor: `pointer`,
-                        color: o ? `#f3dea0` : `rgba(232,220,190,0.38)`,
+                        color: o ? `#f4f7f2` : `rgba(213,235,230,0.4)`,
                         display: `flex`,
                         flexDirection: `column`,
                         alignItems: `center`,
@@ -21190,7 +21190,7 @@ void main() {
                                 height: t ? 26 : 24,
                                 objectFit: `contain`,
                                 opacity: o ? 1 : .42,
-                                filter: o ? `drop-shadow(0 0 8px rgba(240,200,100,0.45))` : `none`,
+                                filter: o ? `drop-shadow(0 0 8px rgba(227,154,58,0.45))` : `none`,
                                 transition: `opacity 0.18s ease, filter 0.18s ease`
                             }
                         }),
@@ -21198,7 +21198,7 @@ void main() {
                             style: {
                                 fontFamily: `'Cinzel', serif`,
                                 fontSize: t ? 9 : 10,
-                                letterSpacing: t ? 1.4 : 2
+                                letterSpacing: .8
                             },
                             children: i
                         }),
@@ -21211,8 +21211,8 @@ void main() {
                                 transform: `translateX(-50%)`,
                                 width: o ? 22 : 0,
                                 height: 2,
-                                background: `linear-gradient(90deg, transparent, #f0d78a, transparent)`,
-                                boxShadow: o ? `0 0 8px rgba(240,200,100,0.55)` : `none`,
+                                background: `linear-gradient(90deg, transparent, #e39a3a, transparent)`,
+                                boxShadow: o ? `0 0 8px rgba(227,154,58,0.45)` : `none`,
                                 transition: `width 0.2s ease`
                             }
                         })
@@ -22609,10 +22609,10 @@ void main() {
                         pointerEvents: `none`,
                         zIndex: 0,
                         background: `
-          radial-gradient(ellipse 78% 34% at 50% -4%, rgba(210,148,58,0.22), transparent 56%),
-          radial-gradient(ellipse 50% 40% at 12% 70%, rgba(40,70,110,0.08), transparent 60%),
-          radial-gradient(ellipse 50% 40% at 88% 65%, rgba(90,50,30,0.06), transparent 58%),
-          radial-gradient(ellipse at 50% 110%, rgba(0,0,0,0.28), transparent 48%)
+          radial-gradient(ellipse 70% 30% at 50% -6%, rgba(227,154,58,0.1), transparent 58%),
+          radial-gradient(ellipse 55% 42% at 10% 72%, rgba(28,90,96,0.14), transparent 62%),
+          radial-gradient(ellipse 50% 40% at 90% 68%, rgba(20,70,78,0.1), transparent 60%),
+          radial-gradient(ellipse at 50% 110%, rgba(0,0,0,0.32), transparent 48%)
         `
                     }
                 }),
@@ -22623,8 +22623,8 @@ void main() {
                         inset: 0,
                         pointerEvents: `none`,
                         zIndex: 0,
-                        opacity: .35,
-                        backgroundImage: `radial-gradient(rgba(255,230,170,0.035) 0.6px, transparent 0.6px)`,
+                        opacity: .28,
+                        backgroundImage: `radial-gradient(rgba(213,235,230,0.04) 0.6px, transparent 0.6px)`,
                         backgroundSize: `3px 3px`,
                         animation: `adv-lantern 5.5s ease-in-out infinite`
                     }
@@ -22675,6 +22675,7 @@ void main() {
                         }),
                         !S && (0, E.jsxs)(`div`, {
                             className: `adv-day`,
+                            "data-last": P <= 1 ? `1` : `0`,
                             children: [
                                 (0, E.jsxs)(`span`, {
                                     title: `Sails left today — not the Sails upgrade`,
@@ -22717,6 +22718,9 @@ void main() {
                                                 size: S ? 16 : 20
                                             }),
                                             (0, E.jsx)(`span`, {
+                                                style: {
+                                                    color: _f[e]
+                                                },
                                                 children: I[e]
                                             })
                                         ]
@@ -23148,14 +23152,14 @@ void main() {
                                                                     style: {
                                                                         flex: `0 0 auto`,
                                                                         paddingTop: 8,
-                                                                        borderTop: `1px solid rgba(201,162,74,0.22)`
+                                                                        borderTop: `1px solid rgba(213,235,230,0.14)`
                                                                     },
                                                                     children: [
                                                                         (0, E.jsx)(`div`, {
                                                                             style: {
-                                                                                fontFamily: `'Cinzel', serif`,
-                                                                                fontSize: 13,
-                                                                                color: `#f6e7b0`,
+                                                                                fontFamily: `'Pirata One', cursive`,
+                                                                                fontSize: 18,
+                                                                                color: `#f4f7f2`,
                                                                                 marginBottom: 3
                                                                             },
                                                                             children: t.name
