@@ -12637,56 +12637,74 @@ Error generating stack: ` + e.message + `
                                                                 }),
                                                                 (0, A.jsx)(`div`, {
                                                                     style: {
-                                                                        fontSize: 11,
-                                                                        color: `rgba(255,255,255,0.45)`,
+                                                                        fontSize: S ? 12 : 13,
+                                                                        color: `rgba(255,248,220,0.82)`,
                                                                         fontFamily: `'Cinzel', serif`,
-                                                                        letterSpacing: 1,
-                                                                        textAlign: `center`
+                                                                        letterSpacing: 1.1,
+                                                                        textAlign: `center`,
+                                                                        lineHeight: 1.45,
+                                                                        textShadow: `0 1px 8px rgba(0,0,0,0.85)`
                                                                     },
                                                                     children: i ? (0, A.jsxs)(A.Fragment, {
                                                                         children: [
                                                                             (0, A.jsx)(`span`, {
                                                                                 style: {
-                                                                                    color: `rgba(240,216,120,0.85)`
+                                                                                    color: `#f0d878`
                                                                                 },
                                                                                 children: `Campaign · Yard · Crown`
                                                                             }),
-                                                                            ` · `,
-                                                                            `Free Sail practice`,
-                                                                            !O && !C ? ` · connect to bind Adventure to wallet` : ``
+                                                                            (0, A.jsx)(`span`, {
+                                                                                style: {
+                                                                                    color: `rgba(255,236,180,0.75)`
+                                                                                },
+                                                                                children: ` · Free Sail practice`
+                                                                            }),
+                                                                            !O && !C ? (0, A.jsx)(`span`, {
+                                                                                style: {
+                                                                                    color: `rgba(200,220,255,0.85)`
+                                                                                },
+                                                                                children: ` · connect to bind Adventure to wallet`
+                                                                            }) : null
                                                                         ]
                                                                     }) : (0, A.jsxs)(A.Fragment, {
                                                                         children: [
                                                                             `Practice · any seed · `,
                                                                             (0, A.jsx)(`span`, {
                                                                                 style: {
-                                                                                    color: `rgba(136,221,255,0.75)`
+                                                                                    color: `#88ddff`
                                                                                 },
                                                                                 children: `not the Daily`
                                                                             }),
-                                                                            !O && !C ? ` · connect later to climb the board` : ``
+                                                                            !O && !C ? (0, A.jsx)(`span`, {
+                                                                                style: {
+                                                                                    color: `rgba(200,220,255,0.85)`
+                                                                                },
+                                                                                children: ` · connect later to climb the board`
+                                                                            }) : null
                                                                         ]
                                                                     })
                                                                 }),
                                                                 i && (0, A.jsx)(`div`, {
                                                                     style: {
-                                                                        fontSize: 11,
-                                                                        color: `rgba(200,160,48,0.5)`,
+                                                                        fontSize: S ? 12 : 13,
+                                                                        color: `#e8c868`,
                                                                         fontFamily: `'Cinzel', serif`,
-                                                                        letterSpacing: 1,
+                                                                        letterSpacing: 1.1,
                                                                         textAlign: `center`,
-                                                                        marginTop: -2
+                                                                        marginTop: 2,
+                                                                        textShadow: `0 1px 8px rgba(0,0,0,0.85)`
                                                                     },
                                                                     children: e ? `Continue your chronicle` : `Soft launch · five seas · unranked`
                                                                 }),
                                                                 !i && n && (0, A.jsx)(`div`, {
                                                                     style: {
-                                                                        fontSize: 11,
-                                                                        color: `rgba(168,200,230,0.55)`,
+                                                                        fontSize: S ? 12 : 13,
+                                                                        color: `rgba(180,220,255,0.9)`,
                                                                         fontFamily: `'Cinzel', serif`,
-                                                                        letterSpacing: 1,
+                                                                        letterSpacing: 1.1,
                                                                         textAlign: `center`,
-                                                                        marginTop: -2
+                                                                        marginTop: 2,
+                                                                        textShadow: `0 1px 8px rgba(0,0,0,0.85)`
                                                                     },
                                                                     children: `Campaign · Yard · five seas · sails each day`
                                                                 })
