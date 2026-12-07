@@ -1,4 +1,4 @@
-let Fi, ya, la, pa, zi, $r, Hi, va, ga, ua, _a, ea, da, Yi, ma, xa, sa, qi, Ii, ra, Gi, Zi, na, fa, Ki, aa, ba, Ca, Ui, ha, ta, ia, Sa;
+let Q, ba, ua, ma, Bi, zi, Ui, ei, ya, _a, da, va, ta, fa, Xi, ha, Sa, ca, Ji, Ii, ia, Ki, Qi, ra, pa, qi, oa, xa, wa, Wi, ga, na, aa, Ca;
 let __tla = (async ()=>{
     function e(e, t) {
         var n = {};
@@ -5307,22 +5307,22 @@ Resources:`;
         lockAcquireTimeout: 5e3,
         skipAutoInitialize: !1,
         experimental: {}
-    }, Z = {}, Jr = class e {
+    }, Jr = {}, Yr = class e {
         get jwks() {
-            return Z[this.storageKey]?.jwks ?? {
+            return Jr[this.storageKey]?.jwks ?? {
                 keys: []
             };
         }
         set jwks(e) {
-            Z[this.storageKey] = Object.assign(Object.assign({}, Z[this.storageKey]), {
+            Jr[this.storageKey] = Object.assign(Object.assign({}, Jr[this.storageKey]), {
                 jwks: e
             });
         }
         get jwks_cached_at() {
-            return Z[this.storageKey]?.cachedAt ?? -(2 ** 53 - 1);
+            return Jr[this.storageKey]?.cachedAt ?? -(2 ** 53 - 1);
         }
         set jwks_cached_at(e) {
-            Z[this.storageKey] = Object.assign(Object.assign({}, Z[this.storageKey]), {
+            Jr[this.storageKey] = Object.assign(Object.assign({}, Jr[this.storageKey]), {
                 cachedAt: e
             });
         }
@@ -7739,15 +7739,15 @@ Resources:`;
             }
         }
     };
-    Jr.nextInstanceID = {};
-    let Yr, Xr, Zr, Qr, ei, ti, ni;
-    Yr = Jr;
-    Xr = `modulepreload`;
-    Zr = function(e) {
+    Yr.nextInstanceID = {};
+    let Xr, Zr, Qr, $r, ti, ni, ri;
+    Xr = Yr;
+    Zr = `modulepreload`;
+    Qr = function(e) {
         return `/` + e;
     };
-    Qr = {};
-    $r = function(e, t, n) {
+    $r = {};
+    ei = function(e, t, n) {
         let r = Promise.resolve();
         if (t && t.length > 0) {
             let e = document.getElementsByTagName(`link`), i = document.querySelector(`meta[property=csp-nonce]`), a = i?.nonce || i?.getAttribute(`nonce`);
@@ -7761,8 +7761,8 @@ Resources:`;
                         }))));
             }
             r = o(t.map((t)=>{
-                if (t = Zr(t, n), t in Qr) return;
-                Qr[t] = !0;
+                if (t = Qr(t, n), t in $r) return;
+                $r[t] = !0;
                 let r = t.endsWith(`.css`), i = r ? `[rel="stylesheet"]` : ``;
                 if (n) for(let n = e.length - 1; n >= 0; n--){
                     let i = e[n];
@@ -7770,7 +7770,7 @@ Resources:`;
                 }
                 else if (document.querySelector(`link[href="${t}"]${i}`)) return;
                 let o = document.createElement(`link`);
-                if (o.rel = r ? `stylesheet` : Xr, r || (o.as = `script`), o.crossOrigin = ``, o.href = t, a && o.setAttribute(`nonce`, a), document.head.appendChild(o), r) return new Promise((e, n)=>{
+                if (o.rel = r ? `stylesheet` : Zr, r || (o.as = `script`), o.crossOrigin = ``, o.href = t, a && o.setAttribute(`nonce`, a), document.head.appendChild(o), r) return new Promise((e, n)=>{
                     o.addEventListener(`load`, e), o.addEventListener(`error`, ()=>n(Error(`Unable to preload CSS for ${t}`)));
                 });
             }));
@@ -7786,29 +7786,29 @@ Resources:`;
             return e().catch(i);
         });
     };
-    ei = `2.108.1`;
-    ti = ``;
-    typeof Deno < `u` ? (ti = `deno`, ni = Deno.version?.deno) : typeof document < `u` ? ti = `web` : typeof navigator < `u` && navigator.product === `ReactNative` ? ti = `react-native` : (ti = `node`, ni = typeof process < `u` ? process.version?.replace(/^v/, ``) : void 0);
-    var ri = [
-        `runtime=${ti}`
+    ti = `2.108.1`;
+    ni = ``;
+    typeof Deno < `u` ? (ni = `deno`, ri = Deno.version?.deno) : typeof document < `u` ? ni = `web` : typeof navigator < `u` && navigator.product === `ReactNative` ? ni = `react-native` : (ni = `node`, ri = typeof process < `u` ? process.version?.replace(/^v/, ``) : void 0);
+    var ii = [
+        `runtime=${ni}`
     ];
-    ni && ri.push(`runtime-version=${ni}`);
-    var ii = {
+    ri && ii.push(`runtime-version=${ri}`);
+    var ai = {
         headers: {
-            "X-Client-Info": `supabase-js/${ei}; ${ri.join(`; `)}`
+            "X-Client-Info": `supabase-js/${ti}; ${ii.join(`; `)}`
         }
-    }, ai = {
-        schema: `public`
     }, oi = {
+        schema: `public`
+    }, si = {
         autoRefreshToken: !0,
         persistSession: !0,
         detectSessionInUrl: !0,
         flowType: `implicit`
-    }, si = {}, ci = {
+    }, ci = {}, li = {
         enabled: !1,
         respectSamplingDecision: !0
     };
-    function li(e, t, n, r) {
+    function ui(e, t, n, r) {
         function i(e) {
             return e instanceof n ? e : new n(function(t) {
                 t(e);
@@ -7835,17 +7835,17 @@ Resources:`;
             c((r = r.apply(e, t || [])).next());
         });
     }
-    var ui = null, di = `@opentelemetry/api`;
-    function fi() {
-        return ui === null && (ui = $r(()=>import(di).then(async (m)=>{
+    var di = null, fi = `@opentelemetry/api`;
+    function pi() {
+        return di === null && (di = ei(()=>import(fi).then(async (m)=>{
                 await m.__tla;
                 return m;
-            }), []).catch(()=>null)), ui;
+            }), []).catch(()=>null)), di;
     }
-    function pi() {
-        return li(this, void 0, void 0, function*() {
+    function mi() {
+        return ui(this, void 0, void 0, function*() {
             try {
-                let e = yield fi();
+                let e = yield pi();
                 if (!e || !e.propagation || !e.context) return null;
                 let t = {};
                 e.propagation.inject(e.context.active(), t);
@@ -7860,7 +7860,7 @@ Resources:`;
             }
         });
     }
-    function mi(e) {
+    function hi(e) {
         if (!e || typeof e != `string`) return null;
         let t = e.split(`-`);
         if (t.length !== 4) return null;
@@ -7875,7 +7875,7 @@ Resources:`;
             isSampled: (parseInt(a, 16) & 1) == 1
         };
     }
-    function hi(e, t) {
+    function gi(e, t) {
         if (!e || !t || t.length === 0) return !1;
         let n;
         if (e instanceof URL) n = e;
@@ -7886,7 +7886,7 @@ Resources:`;
         }
         for (let e of t)try {
             if (typeof e == `string`) {
-                if (gi(n.hostname, e)) return !0;
+                if (_i(n.hostname, e)) return !0;
             } else if (e instanceof RegExp) {
                 if (e.test(n.hostname)) return !0;
             } else if (typeof e == `function` && e(n)) return !0;
@@ -7895,7 +7895,7 @@ Resources:`;
         }
         return !1;
     }
-    function gi(e, t) {
+    function _i(e, t) {
         if (t === e) return !0;
         if (t.startsWith(`*.`)) {
             let n = t.slice(2);
@@ -7903,7 +7903,7 @@ Resources:`;
         }
         return !1;
     }
-    function _i(e) {
+    function vi(e) {
         let t = [];
         try {
             let n = new URL(e);
@@ -7911,37 +7911,37 @@ Resources:`;
         } catch  {}
         return t.push(`*.supabase.co`, `*.supabase.in`), t.push(`localhost`, `127.0.0.1`, `[::1]`), t;
     }
-    function vi(e) {
+    function yi(e) {
         "@babel/helpers - typeof";
-        return vi = typeof Symbol == `function` && typeof Symbol.iterator == `symbol` ? function(e) {
+        return yi = typeof Symbol == `function` && typeof Symbol.iterator == `symbol` ? function(e) {
             return typeof e;
         } : function(e) {
             return e && typeof Symbol == `function` && e.constructor === Symbol && e !== Symbol.prototype ? `symbol` : typeof e;
-        }, vi(e);
+        }, yi(e);
     }
-    function yi(e, t) {
-        if (vi(e) != `object` || !e) return e;
+    function bi(e, t) {
+        if (yi(e) != `object` || !e) return e;
         var n = e[Symbol.toPrimitive];
         if (n !== void 0) {
             var r = n.call(e, t || `default`);
-            if (vi(r) != `object`) return r;
+            if (yi(r) != `object`) return r;
             throw TypeError(`@@toPrimitive must return a primitive value.`);
         }
         return (t === `string` ? String : Number)(e);
     }
-    function bi(e) {
-        var t = yi(e, `string`);
-        return vi(t) == `symbol` ? t : t + ``;
+    function xi(e) {
+        var t = bi(e, `string`);
+        return yi(t) == `symbol` ? t : t + ``;
     }
-    function xi(e, t, n) {
-        return (t = bi(t)) in e ? Object.defineProperty(e, t, {
+    function Si(e, t, n) {
+        return (t = xi(t)) in e ? Object.defineProperty(e, t, {
             value: n,
             enumerable: !0,
             configurable: !0,
             writable: !0
         }) : e[t] = n, e;
     }
-    function Si(e, t) {
+    function Ci(e, t) {
         var n = Object.keys(e);
         if (Object.getOwnPropertySymbols) {
             var r = Object.getOwnPropertySymbols(e);
@@ -7951,56 +7951,56 @@ Resources:`;
         }
         return n;
     }
-    function Q(e) {
+    function Z(e) {
         for(var t = 1; t < arguments.length; t++){
             var n = arguments[t] == null ? {} : arguments[t];
-            t % 2 ? Si(Object(n), !0).forEach(function(t) {
-                xi(e, t, n[t]);
-            }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(n)) : Si(Object(n)).forEach(function(t) {
+            t % 2 ? Ci(Object(n), !0).forEach(function(t) {
+                Si(e, t, n[t]);
+            }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(n)) : Ci(Object(n)).forEach(function(t) {
                 Object.defineProperty(e, t, Object.getOwnPropertyDescriptor(n, t));
             });
         }
         return e;
     }
-    var Ci = (e)=>e ? (...t)=>e(...t) : (...e)=>fetch(...e), wi = ()=>Headers, Ti = (e, t, n, r, i)=>{
-        let a = Ci(r), o = wi(), s = i?.enabled === !0, c = i?.respectSamplingDecision !== !1, l = s ? _i(t) : null;
+    var wi = (e)=>e ? (...t)=>e(...t) : (...e)=>fetch(...e), Ti = ()=>Headers, Ei = (e, t, n, r, i)=>{
+        let a = wi(r), o = Ti(), s = i?.enabled === !0, c = i?.respectSamplingDecision !== !1, l = s ? vi(t) : null;
         return async (t, r)=>{
             let i = await n() ?? e, s = new o(r?.headers);
             if (s.has(`apikey`) || s.set(`apikey`, e), s.has(`Authorization`) || s.set(`Authorization`, `Bearer ${i}`), l) {
-                let e = await Ei(t, l, c);
+                let e = await Di(t, l, c);
                 e && (e.traceparent && !s.has(`traceparent`) && s.set(`traceparent`, e.traceparent), e.tracestate && !s.has(`tracestate`) && s.set(`tracestate`, e.tracestate), e.baggage && !s.has(`baggage`) && s.set(`baggage`, e.baggage));
             }
-            return a(t, Q(Q({}, r), {}, {
+            return a(t, Z(Z({}, r), {}, {
                 headers: s
             }));
         };
     };
-    async function Ei(e, t, n) {
-        if (!hi(typeof e == `string` || e instanceof URL ? e : e.url, t)) return null;
-        let r = await pi();
+    async function Di(e, t, n) {
+        if (!gi(typeof e == `string` || e instanceof URL ? e : e.url, t)) return null;
+        let r = await mi();
         if (!r || !r.traceparent) return null;
         if (n) {
-            let e = mi(r.traceparent);
+            let e = hi(r.traceparent);
             if (e && !e.isSampled) return null;
         }
         return r;
     }
-    function Di(e) {
+    function Oi(e) {
         return typeof e == `boolean` ? {
             enabled: e
         } : e;
     }
-    function Oi(e) {
+    function ki(e) {
         return e.endsWith(`/`) ? e : e + `/`;
     }
-    function ki(e, t) {
-        let { db: n, auth: r, realtime: i, global: a } = e, { db: o, auth: s, realtime: c, global: l } = t, u = Di(e.tracePropagation), d = Di(t.tracePropagation), f = {
-            db: Q(Q({}, o), n),
-            auth: Q(Q({}, s), r),
-            realtime: Q(Q({}, c), i),
+    function Ai(e, t) {
+        let { db: n, auth: r, realtime: i, global: a } = e, { db: o, auth: s, realtime: c, global: l } = t, u = Oi(e.tracePropagation), d = Oi(t.tracePropagation), f = {
+            db: Z(Z({}, o), n),
+            auth: Z(Z({}, s), r),
+            realtime: Z(Z({}, c), i),
             storage: {},
-            global: Q(Q(Q({}, l), a), {}, {
-                headers: Q(Q({}, l?.headers ?? {}), a?.headers ?? {})
+            global: Z(Z(Z({}, l), a), {}, {
+                headers: Z(Z({}, l?.headers ?? {}), a?.headers ?? {})
             }),
             tracePropagation: {
                 enabled: u?.enabled ?? d?.enabled ?? !1,
@@ -8010,40 +8010,40 @@ Resources:`;
         };
         return e.accessToken ? f.accessToken = e.accessToken : delete f.accessToken, f;
     }
-    function Ai(e) {
+    function ji(e) {
         let t = e?.trim();
         if (!t) throw Error(`supabaseUrl is required.`);
         if (!t.match(/^https?:\/\//i)) throw Error(`Invalid supabaseUrl: Must be a valid HTTP or HTTPS URL.`);
         try {
-            return new URL(Oi(t));
+            return new URL(ki(t));
         } catch  {
             throw Error(`Invalid supabaseUrl: Provided URL is malformed.`);
         }
     }
-    var ji = class extends Yr {
+    var Mi = class extends Xr {
         constructor(e){
             super(e);
         }
-    }, Mi = class {
+    }, Ni = class {
         constructor(e, t, n){
             this.supabaseUrl = e, this.supabaseKey = t;
-            let r = Ai(e);
+            let r = ji(e);
             if (!t) throw Error(`supabaseKey is required.`);
             this.realtimeUrl = new URL(`realtime/v1`, r), this.realtimeUrl.protocol = this.realtimeUrl.protocol.replace(`http`, `ws`), this.authUrl = new URL(`auth/v1`, r), this.storageUrl = new URL(`storage/v1`, r), this.functionsUrl = new URL(`functions/v1`, r);
             let i = `sb-${r.hostname.split(`.`)[0]}-auth-token`, a = {
-                db: ai,
-                realtime: si,
-                auth: Q(Q({}, oi), {}, {
+                db: oi,
+                realtime: ci,
+                auth: Z(Z({}, si), {}, {
                     storageKey: i
                 }),
-                global: ii,
-                tracePropagation: ci
-            }, o = ki(n ?? {}, a);
+                global: ai,
+                tracePropagation: li
+            }, o = Ai(n ?? {}, a);
             this.settings = o, this.storageKey = o.auth.storageKey ?? ``, this.headers = o.global.headers ?? {}, o.accessToken ? (this.accessToken = o.accessToken, this.auth = new Proxy({}, {
                 get: (e, t)=>{
                     throw Error(`@supabase/supabase-js: Supabase Client is configured with the accessToken option, accessing supabase.auth.${String(t)} is not possible`);
                 }
-            })) : this.auth = this._initSupabaseAuthClient(o.auth ?? {}, this.headers, o.global.fetch), this.fetch = Ti(t, e, this._getAccessToken.bind(this), o.global.fetch, o.tracePropagation), this.realtime = this._initRealtimeClient(Q({
+            })) : this.auth = this._initSupabaseAuthClient(o.auth ?? {}, this.headers, o.global.fetch), this.fetch = Ei(t, e, this._getAccessToken.bind(this), o.global.fetch, o.tracePropagation), this.realtime = this._initRealtimeClient(Z({
                 headers: this.headers,
                 accessToken: this._getAccessToken.bind(this),
                 fetch: this.fetch
@@ -8099,9 +8099,9 @@ Resources:`;
                 Authorization: `Bearer ${this.supabaseKey}`,
                 apikey: `${this.supabaseKey}`
             };
-            return new ji({
+            return new Mi({
                 url: this.authUrl.href,
-                headers: Q(Q({}, h), p),
+                headers: Z(Z({}, h), p),
                 storageKey: a,
                 autoRefreshToken: e,
                 persistSession: t,
@@ -8120,8 +8120,8 @@ Resources:`;
             });
         }
         _initRealtimeClient(e) {
-            return new ft(this.realtimeUrl.href, Q(Q({}, e), {}, {
-                params: Q(Q({}, {
+            return new ft(this.realtimeUrl.href, Z(Z({}, e), {}, {
+                params: Z(Z({}, {
                     apikey: this.supabaseKey
                 }), e?.params)
             }));
@@ -8134,8 +8134,8 @@ Resources:`;
         _handleTokenChanged(e, t, n) {
             (e === `TOKEN_REFRESHED` || e === `SIGNED_IN`) && this.changedAccessToken !== n ? (this.changedAccessToken = n, this.realtime.setAuth(n)) : e === `SIGNED_OUT` && (this.realtime.setAuth(), t == `STORAGE` && this.auth.signOut(), this.changedAccessToken = void 0);
         }
-    }, Ni = (e, t, n)=>new Mi(e, t, n);
-    function Pi() {
+    }, Pi = (e, t, n)=>new Ni(e, t, n);
+    function Fi() {
         if (typeof window < `u`) return !1;
         let e = globalThis.process;
         if (!e) return !1;
@@ -8144,9 +8144,9 @@ Resources:`;
         let n = t.match(/^v(\d+)\./);
         return n ? parseInt(n[1], 10) <= 18 : !1;
     }
-    Pi() && console.warn(`⚠️  Node.js 18 and below are deprecated and will no longer be supported in future versions of @supabase/supabase-js. Please upgrade to Node.js 20 or later. For more information, visit: https://github.com/orgs/supabase/discussions/37217`);
+    Fi() && console.warn(`⚠️  Node.js 18 and below are deprecated and will no longer be supported in future versions of @supabase/supabase-js. Please upgrade to Node.js 20 or later. For more information, visit: https://github.com/orgs/supabase/discussions/37217`);
     let Li;
-    Fi = {
+    Q = {
         id: `binding_2026_01`,
         name: `The Binding`,
         regOpen: `2026-10-22T00:00:00.000Z`,
@@ -8246,8 +8246,15 @@ Resources:`;
     zi = function() {
         return !0;
     };
-    var Bi = `https://eyahboeaekejmcgknsty.supabase.co`, Vi = `eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImV5YWhib2VhZWtlam1jZ2tuc3R5Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzMyNjQ2NDIsImV4cCI6MjA4ODg0MDY0Mn0.utkttOZq0ilQgpd-6Shl3aH7dscaTwygzpl1G1krOPk`, $ = Ni(Bi, Vi);
-    Hi = async function(e, t, n, r, i, a, o) {
+    Bi = function(e = Date.now()) {
+        let t = e;
+        if (t < Date.parse(Q.regOpen)) return `upcoming`;
+        if (t <= Date.parse(Q.regClose)) return `registration`;
+        let n = new Date(t).toISOString().slice(0, 10);
+        return n < Q.weekStart ? `closed` : n <= Q.weekEnd ? `week` : n === Q.finalDay ? `final` : `ended`;
+    };
+    var Vi = `https://eyahboeaekejmcgknsty.supabase.co`, Hi = `eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImV5YWhib2VhZWtlam1jZ2tuc3R5Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzMyNjQ2NDIsImV4cCI6MjA4ODg0MDY0Mn0.utkttOZq0ilQgpd-6Shl3aH7dscaTwygzpl1G1krOPk`, $ = Pi(Vi, Hi);
+    Ui = async function(e, t, n, r, i, a, o) {
         let { error: s } = await $.from(`corsair_scores`).insert({
             wallet_address: e,
             username: o ?? null,
@@ -8259,13 +8266,13 @@ Resources:`;
         });
         return !s;
     };
-    Ui = async function() {
+    Wi = async function() {
         let { data: e, error: t } = await $.from(`corsair_scores`).select(`*`).order(`score`, {
             ascending: !1
         }).limit(20);
         return t ? [] : e;
     };
-    function Wi(e) {
+    function Gi(e) {
         let t = Ri(e);
         for (let e of Li){
             if (Ri(e.a.wallet) === t) return e.a.username;
@@ -8273,27 +8280,27 @@ Resources:`;
         }
         return null;
     }
-    Gi = async function(e) {
+    Ki = async function(e) {
         let { data: t, error: n } = await $.from(`corsair_daily_scores`).select(`id, wallet_address, username, score, date, submitted_at`).eq(`date`, e).order(`score`, {
             ascending: !1
         }).limit(20);
         return n ? (console.warn(`[daily board]`, n.message), []) : (t ?? []).map((e)=>({
                 ...e,
                 seed: null,
-                username: e.username || Wi(e.wallet_address)
+                username: e.username || Gi(e.wallet_address)
             }));
     };
-    Ki = async function() {
+    qi = async function() {
         let { data: e, error: t } = await $.from(`starktember_board`).select(`rank, wallet_address, username, total, days_played, best_day`).limit(50);
         return t ? (console.warn(`[starktember]`, t.message), []) : e ?? [];
     };
-    qi = async function(e) {
+    Ji = async function(e) {
         try {
             return await (await fetch(`https://eyahboeaekejmcgknsty.supabase.co/functions/v1/check-nft-conditions`, {
                 method: `POST`,
                 headers: {
                     "Content-Type": `application/json`,
-                    Authorization: `Bearer ${Vi}`
+                    Authorization: `Bearer ${Hi}`
                 },
                 body: JSON.stringify(e)
             })).json();
@@ -8303,8 +8310,8 @@ Resources:`;
             };
         }
     };
-    var Ji = `0x06c8b06fb6a94f3ae9b26c87b1baacc4a7a1f2e0184870c957728b5d17bd0202`;
-    Yi = async function() {
+    var Yi = `0x06c8b06fb6a94f3ae9b26c87b1baacc4a7a1f2e0184870c957728b5d17bd0202`;
+    Xi = async function() {
         let e = await $.from(`nft_mints`).select(`id, wallet_address, nft_name, nft_id, status, tx_hash, token_id, run_id`).order(`id`, {
             ascending: !1
         });
@@ -8315,23 +8322,23 @@ Resources:`;
         });
         return n ? (console.warn(`[admin] getPendingMints:`, n.message), []) : t ?? [];
     };
-    var Xi = new Set([
+    var Zi = new Set([
         `brother_eli`,
         `lil_duckie`
     ]);
-    Zi = async function() {
+    Qi = async function() {
         let { data: e, error: t } = await $.from(`nft_conditions`).select(`name, minted, max_supply`).order(`name`, {
             ascending: !0
         });
-        return t ? (console.warn(`[admin] getSupply:`, t.message), []) : (e ?? []).filter((e)=>!Xi.has(e.name));
+        return t ? (console.warn(`[admin] getSupply:`, t.message), []) : (e ?? []).filter((e)=>!Zi.has(e.name));
     };
-    function Qi() {
+    function $i() {
         let e = localStorage.getItem(`corsair_admin_secret`);
         return e || (console.warn(`[admin] cle admin absente — localStorage.setItem("corsair_admin_secret", "...")`), alert(`Admin secret missing. In the console run:
 localStorage.setItem("corsair_admin_secret", "YOUR_SECRET")`)), e;
     }
-    async function $i(e) {
-        let t = Qi();
+    async function ea(e) {
+        let t = $i();
         if (!t) return {
             ok: !1,
             error: `no secret`
@@ -8351,51 +8358,51 @@ localStorage.setItem("corsair_admin_secret", "YOUR_SECRET")`)), e;
         }
         return i;
     }
-    ea = async function(e, t, n, r) {
+    ta = async function(e, t, n, r) {
         let i = {
             action: `mark`,
             id: e,
             tx_hash: t,
             nft_name: n
         };
-        return r != null && r > 0 && (i.token_id = r), $i(i);
+        return r != null && r > 0 && (i.token_id = r), ea(i);
     };
-    ta = async function(e) {
-        return $i({
+    na = async function(e) {
+        return ea({
             action: `resync`,
             id: e
         });
     };
-    na = async function() {
-        return $i({
+    ra = async function() {
+        return ea({
             action: `audit`
         });
     };
-    ra = async function() {
-        return $i({
+    ia = async function() {
+        return ea({
             action: `sync_supply`
         });
     };
-    ia = function(e) {
+    aa = function(e) {
         return `https://eyahboeaekejmcgknsty.supabase.co/functions/v1/nft-metadata/${e}`;
     };
-    aa = function(e, t) {
+    oa = function(e, t) {
         return `sncast --account corsair_deployer_mainnet invoke \\
-  --contract-address ${Ji} \\
+  --contract-address ${Yi} \\
   --function mint \\
   --arguments '${e}' \\
   --network mainnet`;
     };
-    var oa = (e)=>`0x` + e.toLowerCase().replace(/^0x0*/, ``);
-    sa = async function(e) {
+    var sa = (e)=>`0x` + e.toLowerCase().replace(/^0x0*/, ``);
+    ca = async function(e) {
         let { data: t, error: n } = await $.from(`nft_mints`).select(`nft_name, wallet_address, status, token_id`).in(`status`, [
             `pending`,
             `minted`
         ]);
         if (n || !t) return [];
-        let r = oa(e), i = new Map;
+        let r = sa(e), i = new Map;
         for (let e of t){
-            if (oa(e.wallet_address) !== r) continue;
+            if (sa(e.wallet_address) !== r) continue;
             let t = e.status === `minted` ? `minted` : `pending`, n = i.get(e.nft_name);
             (!n || t === `minted` && n.status !== `minted`) && i.set(e.nft_name, {
                 nft_name: e.nft_name,
@@ -8407,10 +8414,10 @@ localStorage.setItem("corsair_admin_secret", "YOUR_SECRET")`)), e;
             ...i.values()
         ];
     };
-    async function ca(e) {
-        return (await sa(e)).map((e)=>e.nft_name);
+    async function la(e) {
+        return (await ca(e)).map((e)=>e.nft_name);
     }
-    la = async function(e) {
+    ua = async function(e) {
         try {
             let { error: t } = await $.functions.invoke(`player-write`, {
                 body: {
@@ -8423,7 +8430,7 @@ localStorage.setItem("corsair_admin_secret", "YOUR_SECRET")`)), e;
             console.warn(`[runs] start:`, e?.message ?? e);
         }
     };
-    ua = async function(e, t) {
+    da = async function(e, t) {
         try {
             let { error: n } = await $.functions.invoke(`player-write`, {
                 body: {
@@ -8437,7 +8444,7 @@ localStorage.setItem("corsair_admin_secret", "YOUR_SECRET")`)), e;
             console.warn(`[runs] heartbeat:`, e?.message ?? e);
         }
     };
-    da = async function(e, t) {
+    fa = async function(e, t) {
         try {
             let { error: n } = await $.functions.invoke(`player-write`, {
                 body: {
@@ -8451,7 +8458,7 @@ localStorage.setItem("corsair_admin_secret", "YOUR_SECRET")`)), e;
             console.warn(`[runs] finish:`, e?.message ?? e);
         }
     };
-    fa = async function(e) {
+    pa = async function(e) {
         try {
             let { data: t, error: n } = await $.functions.invoke(`get-run-replay`, {
                 body: e
@@ -8470,13 +8477,13 @@ localStorage.setItem("corsair_admin_secret", "YOUR_SECRET")`)), e;
             };
         }
     };
-    pa = async function(e) {
+    ma = async function(e) {
         let { error: t } = await $.from(`corsair_run_logs`).insert(e);
         if (!t) return;
         let n = `${t.code ?? ``} ${t.message ?? ``}`;
         if (!/23505|duplicate|unique/i.test(n)) throw console.warn(`[runlog]`, t.message), Error(t.message || `saveRunLog failed`);
     };
-    ma = async function(e) {
+    ha = async function(e) {
         if (e.length === 0) return {};
         let { data: t, error: n } = await $.from(`corsair_run_verdicts`).select(`run_id, verified, replay_score, final_score`).in(`run_id`, e);
         if (n || !t) return console.warn(`[verdicts]`, n?.message), {};
@@ -8484,7 +8491,7 @@ localStorage.setItem("corsair_admin_secret", "YOUR_SECRET")`)), e;
         for (let e of t)r[e.run_id] = e;
         return r;
     };
-    ha = async function(e) {
+    ga = async function(e) {
         try {
             let { data: t, error: n } = await $.functions.invoke(`issue-seed`, {
                 body: {
@@ -8501,7 +8508,7 @@ localStorage.setItem("corsair_admin_secret", "YOUR_SECRET")`)), e;
             return console.warn(`[seed] emission impossible`), null;
         }
     };
-    ga = async function(e, t, n = `default`) {
+    _a = async function(e, t, n = `default`) {
         try {
             let { data: r, error: i } = await $.functions.invoke(`reveal-cells`, {
                 body: {
@@ -8518,7 +8525,7 @@ localStorage.setItem("corsair_admin_secret", "YOUR_SECRET")`)), e;
             return console.warn(`[fair-fog] reveal failed`, e), null;
         }
     };
-    _a = async function(e) {
+    va = async function(e) {
         let [t, n] = await Promise.all([
             $.from(`player_feats`).select(`feat_id`).eq(`wallet_address`, e),
             $.from(`player_titles`).select(`title`).eq(`wallet_address`, e).maybeSingle()
@@ -8528,8 +8535,8 @@ localStorage.setItem("corsair_admin_secret", "YOUR_SECRET")`)), e;
             title: n.data?.title ?? null
         };
     };
-    va = async function(e, t) {};
-    ya = async function(e, t) {
+    ya = async function(e, t) {};
+    ba = async function(e, t) {
         try {
             let { error: n } = await $.functions.invoke(`player-write`, {
                 body: {
@@ -8543,7 +8550,7 @@ localStorage.setItem("corsair_admin_secret", "YOUR_SECRET")`)), e;
             console.warn(`[title]`, e?.message ?? e);
         }
     };
-    ba = async function(e) {
+    xa = async function(e) {
         try {
             let [t, n, r] = await Promise.all([
                 $.from(`corsair_scores`).select(`score, zone, turn`).eq(`wallet_address`, e),
@@ -8551,7 +8558,7 @@ localStorage.setItem("corsair_admin_secret", "YOUR_SECRET")`)), e;
                     count: `exact`,
                     head: !0
                 }).eq(`wallet_address`, e),
-                ca(e)
+                la(e)
             ]), i = t.data ?? [], a = 0, o = 1, s = 0;
             for (let e of i)e.score > a && (a = e.score), (e.zone ?? 1) > o && (o = e.zone ?? 1), (e.turn ?? 0) > s && (s = e.turn ?? 0);
             let c = n.count ?? 0, l = r.length;
@@ -8566,13 +8573,13 @@ localStorage.setItem("corsair_admin_secret", "YOUR_SECRET")`)), e;
             return null;
         }
     };
-    xa = async function(e, t) {
+    Sa = async function(e, t) {
         if (t.length !== 8) return !1;
         let n = `${t.slice(0, 4)}-${t.slice(4, 6)}-${t.slice(6, 8)}`, { data: r, error: i } = await $.from(`corsair_daily_scores`).select(`id`).eq(`wallet_address`, e).eq(`date`, n).maybeSingle();
         return i ? !1 : !!r;
     };
-    Sa = async function(e, t) {};
-    Ca = async function(e) {
+    Ca = async function(e, t) {};
+    wa = async function(e) {
         let { data: t, error: n } = await $.functions.invoke(`approve-run`, {
             body: {
                 run_id: e
@@ -8582,4 +8589,4 @@ localStorage.setItem("corsair_admin_secret", "YOUR_SECRET")`)), e;
         return t;
     };
 })();
-export { Fi as A, ya as C, la as D, pa as E, zi as M, $r as N, Hi as O, va as S, ga as T, ua as _, _a as a, ea as b, da as c, Yi as d, ma as f, xa as g, sa as h, qi as i, Ii as j, ra as k, Gi as l, Zi as m, na as n, fa as o, Ki as p, aa as r, ba as s, Ca as t, Ui as u, ha as v, ta as w, ia as x, Sa as y, __tla };
+export { Q as A, ba as C, ua as D, ma as E, Bi as M, zi as N, Ui as O, ei as P, ya as S, _a as T, da as _, va as a, ta as b, fa as c, Xi as d, ha as f, Sa as g, ca as h, Ji as i, Ii as j, ia as k, Ki as l, Qi as m, ra as n, pa as o, qi as p, oa as r, xa as s, wa as t, Wi as u, ga as v, na as w, aa as x, Ca as y, __tla };
