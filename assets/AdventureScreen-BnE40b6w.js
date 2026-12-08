@@ -1,8 +1,8 @@
 import { a as e } from "./rolldown-runtime-Cyuzqnbw.js";
 import { i as t, r as n, t as r } from "./motion-wKhEcHeU.js";
 import { n as i } from "./walletApi-DYniPf4L.js";
-import { A as a, S as o, _ as s, a as c, b as l, c as u, d, f, g as p, h as m, i as h, l as g, m as _, n as v, o as y, p as b, r as x, s as S, u as C, v as w } from "./anchor-CLYA9pvc.js";
-import { n as T, r as E, t as D, __tla as __tla_0 } from "./CorsairGame-BWE534Qb.js";
+import { A as a, S as o, _ as s, a as c, b as l, c as u, d, f, g as p, h as m, i as h, l as g, m as _, n as v, o as y, p as b, r as x, s as S, u as C, v as w } from "./anchor-pznKJUfO.js";
+import { n as T, r as E, t as D, __tla as __tla_0 } from "./CorsairGame-Bht4NZvd.js";
 let Cp;
 let __tla = Promise.all([
     (()=>{
@@ -21389,7 +21389,7 @@ void main() {
                 display: `flex`,
                 justifyContent: t ? `space-evenly` : `center`,
                 gap: t ? 0 : 72,
-                padding: t ? `2px 0 calc(6px + env(safe-area-inset-bottom))` : `10px 0 6px`,
+                padding: t ? `2px 0 max(10px, calc(8px + env(safe-area-inset-bottom)))` : `10px 0 6px`,
                 borderTop: `1px solid rgba(201,162,74,0.28)`,
                 background: `linear-gradient(180deg, rgba(7,12,20,0.92), rgba(7,12,20,0.98))`
             },
@@ -22951,7 +22951,7 @@ void main() {
                                         h && (0, k.jsx)(`div`, {
                                             className: `adv-voyage-line`,
                                             title: Ye > 0 ? rp(Ye) : `Claim a sail to start the voyage streak`,
-                                            children: Ye > 0 ? `Voyage ${Ye} · ${ep(Ye)}` : `Voyage — sail home a prize`
+                                            children: Ye > 0 ? `Voyage ${Ye} · ${ep(Ye)}` : `Voyage — claim a home sail`
                                         })
                                     ]
                                 })
@@ -23176,9 +23176,9 @@ void main() {
                                                 gridColumn: `1`,
                                                 gridRow: `1`,
                                                 ...h ? {
-                                                    flex: `0 1 34vh`,
-                                                    maxHeight: `38vh`,
-                                                    minHeight: 160
+                                                    flex: `0 1 24vh`,
+                                                    maxHeight: `26vh`,
+                                                    minHeight: 120
                                                 } : {}
                                             },
                                             children: u

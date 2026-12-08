@@ -1,8 +1,8 @@
 import { a as e } from "./rolldown-runtime-Cyuzqnbw.js";
 import { i as t, n, r, t as i } from "./motion-wKhEcHeU.js";
 import { n as a } from "./walletApi-DYniPf4L.js";
-import { A as o, E as s, F as c, I as l, M as u, O as d, T as f, a as ee, r as p, t as m, x as h, y as g } from "./anchor-CLYA9pvc.js";
-import { B as _, D as te, E as v, F as ne, G as re, H as ie, I as ae, J as oe, K as y, L as se, M as ce, N as b, O as le, P as x, R as ue, T as de, U as fe, V as pe, W as me, a as he, c as ge, d as S, et as _e, f as ve, g as ye, h as C, i as be, j as xe, k as Se, l as w, m as Ce, n as we, nt as T, o as Te, p as Ee, r as De, rt as Oe, s as ke, t as Ae, tt as E, u as D, y as je, z as Me } from "./ReplayScreen-DDcyndv_.js";
+import { A as o, E as s, F as c, I as l, M as u, O as d, T as f, a as ee, r as p, t as m, x as h, y as g } from "./anchor-pznKJUfO.js";
+import { B as _, D as v, E as y, F as te, G as ne, H as re, I as ie, J as ae, K as b, L as oe, M as se, N as x, O as ce, P as S, R as le, T as ue, U as de, V as fe, W as pe, a as me, c as he, d as C, et as ge, f as _e, g as ve, h as w, i as ye, j as be, k as xe, l as T, m as Se, n as Ce, nt as we, o as Te, p as Ee, r as De, rt as Oe, s as ke, t as Ae, tt as E, u as D, y as je, z as Me } from "./ReplayScreen-Biv4fA75.js";
 import { D as Ne, E as Pe, T as Fe, _ as Ie, c as Le, g as Re, p as ze, t as Be, v as Ve, __tla as __tla_0 } from "./supabase-CVDwU4Rm.js";
 import { a as He, c as Ue, o as We, r as O, s as Ge } from "./nftCatalog-DcptAutt.js";
 import { l as Ke, __tla as __tla_1 } from "./wallet-DyePPSDj.js";
@@ -200,7 +200,7 @@ let __tla = Promise.all([
         `_reserved10`,
         `_reserved11`,
         `_reserved12`
-    ], I = T.upgrades.costs, St = Math.round(T.storm.hunterSurgeBonus * 100), Ct = [
+    ], I = we.upgrades.costs, St = Math.round(we.storm.hunterSurgeBonus * 100), Ct = [
         {
             id: `ghost`,
             name: `Ghost Ship`,
@@ -232,7 +232,7 @@ let __tla = Promise.all([
             id: `greed`,
             name: `Cursed Greed`,
             pros: [
-                `Gold x${T.greed.goldMultiplier} on combat.`
+                `Gold x${we.greed.goldMultiplier} on combat.`
             ],
             cons: [
                 `Cannot repair at port. Storm worsens every 200g. Pirates hit harder at 400g+. Hunter aggro at 600g+.`
@@ -351,18 +351,18 @@ let __tla = Promise.all([
         }) : null;
     }
     function Ot({ variant: e, event: t, isMobile: n, gold: r, hull: a, relics: o, upgrades: s, score: c, scoreNote: l, cellIcon: u, onboard: d, onDismissOnboard: f, onChoose: ee, canEscape: p, onSkip: m, interactive: h = !0 }) {
-        let g = (0, F.jsx)(`div`, {
+        let g = e === `scene` && n, _ = (0, F.jsx)(`div`, {
             style: {
                 display: `flex`,
                 flexDirection: n ? `column` : `row`,
                 alignItems: n ? `stretch` : void 0,
                 width: n ? `100%` : void 0,
-                gap: n ? e === `scene` ? 10 : 8 : e === `scene` ? 16 : 10,
+                gap: n ? 8 : e === `scene` ? 16 : 10,
                 justifyContent: `center`,
                 marginTop: e === `compact` ? 8 : 0
             },
             children: t.choices.map((c, l)=>{
-                let u = ft(c.risk), d = ut(c, t.cellType, s), f = !d && lt(c.desc, r) && !d, p = dt(c, t.cellType, o, a, s), m = e === `scene` ? 1.04 : 1.02, h = e === `scene` ? .96 : .98, g = d ? `rgba(120,120,140,0.45)` : f ? `${u}55` : `rgba(255,255,255,0.1)`;
+                let u = ft(c.risk), d = ut(c, t.cellType, s), f = !d && lt(c.desc, r) && !d, p = dt(c, t.cellType, o, a, s), m = e === `scene` ? 1.04 : 1.02, h = e === `scene` ? .96 : .98, _ = d ? `rgba(120,120,140,0.45)` : f ? `${u}55` : `rgba(255,255,255,0.1)`;
                 return (0, F.jsxs)(i.button, {
                     whileHover: {
                         scale: f ? m : 1
@@ -377,11 +377,11 @@ let __tla = Promise.all([
                     "aria-disabled": !f,
                     title: d ?? (f ? void 0 : `Can't afford`),
                     style: {
-                        flex: 1,
+                        flex: g ? `0 0 auto` : 1,
                         maxWidth: e === `scene` && !n ? 320 : void 0,
-                        padding: e === `scene` ? n ? `8px 12px` : `24px 28px` : `20px 24px`,
+                        padding: e === `scene` ? n ? `6px 10px` : `24px 28px` : `20px 24px`,
                         borderRadius: 16,
-                        border: `1.5px solid ${g}`,
+                        border: `1.5px solid ${_}`,
                         background: d ? `linear-gradient(135deg, rgba(12,12,18,0.9) 0%, rgba(40,40,55,0.45) 100%)` : f ? `linear-gradient(135deg, rgba(0,0,0,0.85) 0%, ${u}0f 100%)` : `rgba(0,0,0,0.5)`,
                         cursor: f ? `pointer` : `not-allowed`,
                         color: f ? `#e8e0d0` : `rgba(255,255,255,0.32)`,
@@ -394,19 +394,19 @@ let __tla = Promise.all([
                         filter: d ? `grayscale(0.85)` : void 0
                     },
                     children: [
-                        w[c.icon] ? (0, F.jsxs)(`div`, {
+                        T[c.icon] ? (0, F.jsxs)(`div`, {
                             style: {
-                                marginBottom: e === `scene` ? n ? 8 : 12 : 6,
+                                marginBottom: e === `scene` ? n ? 4 : 12 : 6,
                                 textAlign: e === `scene` ? `center` : `left`,
                                 position: `relative`
                             },
                             children: [
                                 (0, F.jsx)(`img`, {
-                                    src: w[c.icon],
+                                    src: T[c.icon],
                                     alt: ``,
                                     style: {
-                                        width: e === `scene` ? n ? 40 : 72 : 40,
-                                        height: e === `scene` ? n ? 40 : 72 : 40,
+                                        width: e === `scene` ? n ? 32 : 72 : 40,
+                                        height: e === `scene` ? n ? 32 : 72 : 40,
                                         objectFit: `contain`,
                                         opacity: d ? .45 : 1,
                                         filter: d ? `grayscale(1)` : void 0
@@ -419,7 +419,7 @@ let __tla = Promise.all([
                                         display: `flex`,
                                         alignItems: `center`,
                                         justifyContent: `center`,
-                                        fontSize: e === `scene` ? n ? 22 : 28 : 20,
+                                        fontSize: e === `scene` ? n ? 18 : 28 : 20,
                                         color: `rgba(200,180,220,0.85)`,
                                         fontWeight: 700,
                                         textShadow: `0 1px 4px rgba(0,0,0,0.9)`,
@@ -430,14 +430,14 @@ let __tla = Promise.all([
                             ]
                         }) : (0, F.jsx)(`div`, {
                             style: {
-                                fontSize: e === `scene` ? n ? 22 : 26 : 22,
+                                fontSize: e === `scene` ? n ? 18 : 26 : 22,
                                 marginBottom: 4
                             },
                             children: c.icon
                         }),
                         (0, F.jsx)(`div`, {
                             style: {
-                                fontSize: e === `scene` ? n ? 20 : 24 : 18,
+                                fontSize: e === `scene` ? n ? 18 : 24 : 18,
                                 fontWeight: e === `scene` ? 700 : 600,
                                 color: d ? `rgba(160,160,180,0.75)` : u,
                                 textAlign: e === `scene` ? `center` : `left`
@@ -446,12 +446,12 @@ let __tla = Promise.all([
                         }),
                         (0, F.jsx)(`div`, {
                             style: {
-                                fontSize: e === `scene` && n ? 16 : 20,
+                                fontSize: e === `scene` && n ? 14 : 20,
                                 color: d ? `rgba(180,170,200,0.7)` : `rgba(255,255,255,0.8)`,
                                 fontFamily: `'IM Fell English', cursive`,
-                                marginTop: e === `scene` ? n ? 4 : 8 : 2,
+                                marginTop: e === `scene` ? n ? 2 : 8 : 2,
                                 textAlign: e === `scene` ? `center` : `left`,
-                                lineHeight: 1.35
+                                lineHeight: 1.3
                             },
                             children: p
                         }),
@@ -480,7 +480,7 @@ let __tla = Promise.all([
                     ]
                 }, l);
             })
-        }), _ = p && m ? (0, F.jsxs)(i.button, {
+        }), v = p && m ? (0, F.jsxs)(i.button, {
             onClick: m,
             whileHover: {
                 scale: 1.03
@@ -573,12 +573,13 @@ let __tla = Promise.all([
                 display: `flex`,
                 flexDirection: `column`,
                 alignItems: `center`,
-                justifyContent: `flex-start`,
-                padding: n ? `calc(12px + env(safe-area-inset-top)) 12px calc(20px + env(safe-area-inset-bottom))` : `24px`,
+                justifyContent: n ? `flex-end` : `flex-start`,
+                padding: n ? `calc(12px + env(safe-area-inset-top)) 12px max(28px, calc(16px + env(safe-area-inset-bottom)))` : `24px`,
                 paddingBottom: n ? void 0 : 64,
                 overflowY: `auto`,
                 WebkitOverflowScrolling: `touch`,
-                pointerEvents: h ? `auto` : `none`
+                pointerEvents: h ? `auto` : `none`,
+                boxSizing: `border-box`
             },
             children: [
                 D[t.cellType] && (0, F.jsx)(`div`, {
@@ -706,16 +707,17 @@ let __tla = Promise.all([
                         maxWidth: 700,
                         width: `100%`,
                         textAlign: `center`,
-                        marginTop: `auto`
+                        marginTop: n ? 0 : `auto`,
+                        paddingBottom: n ? 4 : 0
                     },
                     children: [
                         d && f && (0, F.jsx)(`div`, {
                             style: {
                                 display: `flex`,
                                 justifyContent: `center`,
-                                marginBottom: 12
+                                marginBottom: n ? 8 : 12
                             },
-                            children: (0, F.jsx)(C, {
+                            children: (0, F.jsx)(w, {
                                 tip: d,
                                 isMobile: n,
                                 onDismiss: f
@@ -724,13 +726,13 @@ let __tla = Promise.all([
                         (0, F.jsx)(`div`, {
                             style: {
                                 alignSelf: `flex-start`,
-                                marginBottom: n ? 10 : 16,
+                                marginBottom: n ? 8 : 16,
                                 paddingLeft: 8,
-                                marginTop: n ? 52 : 8
+                                marginTop: n ? 48 : 8
                             },
                             children: (0, F.jsx)(`div`, {
                                 style: {
-                                    fontSize: n ? 26 : 42,
+                                    fontSize: n ? 24 : 42,
                                     fontWeight: 700,
                                     color: `#e8e0d0`,
                                     fontFamily: `'Pirata One', cursive`,
@@ -738,15 +740,15 @@ let __tla = Promise.all([
                                     textShadow: `0 2px 20px rgba(0,0,0,0.9), 0 0 40px rgba(0,0,0,0.7)`,
                                     lineHeight: 1.1
                                 },
-                                children: S[t.cellType] ?? t.cellType
+                                children: C[t.cellType] ?? t.cellType
                             })
                         }),
-                        g,
-                        _ && (0, F.jsx)(`div`, {
+                        _,
+                        v && (0, F.jsx)(`div`, {
                             style: {
                                 marginTop: 4
                             },
-                            children: _
+                            children: v
                         })
                     ]
                 })
@@ -800,13 +802,13 @@ let __tla = Promise.all([
                                 },
                                 children: t.cellType.charAt(0).toUpperCase() + t.cellType.slice(1).replace(`_`, ` `)
                             }),
-                            d && f && (0, F.jsx)(C, {
+                            d && f && (0, F.jsx)(w, {
                                 tip: d,
                                 isMobile: n,
                                 onDismiss: f
                             }),
-                            g,
-                            _
+                            _,
+                            v
                         ]
                     })
                 ]
@@ -1156,7 +1158,7 @@ let __tla = Promise.all([
         });
     }
     function Ft({ duel: e, ship: t, isMobile: r, log: a, notoriety: o = 0, onAction: s }) {
-        let c = e.kind ?? `pirate`, l = kt[c], u = e.enemyMaxHull > 0 ? Math.max(0, e.enemyHull / e.enemyMaxHull) : 0, d = t.maxHull > 0 ? Math.max(0, t.hull / t.maxHull) : 0, f = At[c][e.intent], ee = L[c], p = D[c] ?? D.pirate, m = ve[c], h = e.phase === `choose`, g = e.phase === `player_result` || e.phase === `enemy_result` || e.phase === `victory` || e.phase === `fled`, _ = e.phase === `victory`, te = e.enemyPower >= 4, v = !!e.enraged, ne = u > 0 && u <= .25, re = d > 0 && d <= .3, ie = E(c, e.intent, o, t.gold), ae = e.phase === `player_result` && e.lastCounter ? {
+        let c = e.kind ?? `pirate`, l = kt[c], u = e.enemyMaxHull > 0 ? Math.max(0, e.enemyHull / e.enemyMaxHull) : 0, d = t.maxHull > 0 ? Math.max(0, t.hull / t.maxHull) : 0, f = At[c][e.intent], ee = L[c], p = D[c] ?? D.pirate, m = _e[c], h = e.phase === `choose`, g = e.phase === `player_result` || e.phase === `enemy_result` || e.phase === `victory` || e.phase === `fled`, _ = e.phase === `victory`, v = e.enemyPower >= 4, y = !!e.enraged, te = u > 0 && u <= .25, ne = d > 0 && d <= .3, re = E(c, e.intent, o, t.gold), ie = e.phase === `player_result` && e.lastCounter ? {
             x: [
                 0,
                 -3,
@@ -1194,21 +1196,21 @@ let __tla = Promise.all([
         } : {
             x: 0,
             y: 0
-        }, oe = (0, A.useRef)(s);
-        oe.current = s;
-        let y = (0, A.useRef)(null);
+        }, ae = (0, A.useRef)(s);
+        ae.current = s;
+        let b = (0, A.useRef)(null);
         (0, A.useEffect)(()=>{
             let e = (e)=>{
                 if (e.metaKey || e.ctrlKey || e.altKey) return;
                 let t = e.target?.tagName;
-                t === `INPUT` || t === `TEXTAREA` || (h ? e.key === `1` ? (e.preventDefault(), oe.current(0)) : e.key === `2` ? (e.preventDefault(), oe.current(1)) : e.key === `3` && (e.preventDefault(), oe.current(2)) : g && (e.key === ` ` || e.key === `Enter`) && (e.preventDefault(), oe.current(3)));
+                t === `INPUT` || t === `TEXTAREA` || (h ? e.key === `1` ? (e.preventDefault(), ae.current(0)) : e.key === `2` ? (e.preventDefault(), ae.current(1)) : e.key === `3` && (e.preventDefault(), ae.current(2)) : g && (e.key === ` ` || e.key === `Enter`) && (e.preventDefault(), ae.current(3)));
             };
             return window.addEventListener(`keydown`, e), ()=>window.removeEventListener(`keydown`, e);
         }, [
             h,
             g
         ]), (0, A.useEffect)(()=>{
-            let e = y.current;
+            let e = b.current;
             e && (g || _ ? e.play().catch(()=>{}) : e.pause());
         }, [
             g,
@@ -1217,7 +1219,7 @@ let __tla = Promise.all([
             e.round,
             e.phase
         ]);
-        let se = c === `pirate` ? `Loot claimed. The ${e.enemyName.toLowerCase()} scatter into the fog.` : c === `hunter` ? `${e.enemyName} is driven into the fog — for now.` : `${e.enemyName} sinks beneath the black water.`, ce = _ ? l.victoryBorder : v ? `rgba(255,80,120,0.9)` : te ? `rgba(255,140,80,0.85)` : l.border, b = _ ? `THE SEA YIELDS` : e.phase === `fled` ? `RETREAT` : e.phase === `player_result` ? `ROUND ${e.round} · STEP 1 OF 2` : e.phase === `enemy_result` ? `ROUND ${e.round} · STEP 2 OF 2` : `${jt[c]} · ROUND ${e.round}`, le = e.phase === `player_result` && e.lastPlayerHit > 0 ? `YOU hit for −${e.lastPlayerHit}` : e.phase === `enemy_result` && e.lastEnemyHit > 0 ? `THEY hit for −${e.lastEnemyHit}` : e.phase === `enemy_result` && e.lastEnemyHit === 0 ? `THEY miss — no hull lost` : null;
+        let oe = c === `pirate` ? `Loot claimed. The ${e.enemyName.toLowerCase()} scatter into the fog.` : c === `hunter` ? `${e.enemyName} is driven into the fog — for now.` : `${e.enemyName} sinks beneath the black water.`, se = _ ? l.victoryBorder : y ? `rgba(255,80,120,0.9)` : v ? `rgba(255,140,80,0.85)` : l.border, x = _ ? `THE SEA YIELDS` : e.phase === `fled` ? `RETREAT` : e.phase === `player_result` ? `ROUND ${e.round} · STEP 1 OF 2` : e.phase === `enemy_result` ? `ROUND ${e.round} · STEP 2 OF 2` : `${jt[c]} · ROUND ${e.round}`, ce = e.phase === `player_result` && e.lastPlayerHit > 0 ? `YOU hit for −${e.lastPlayerHit}` : e.phase === `enemy_result` && e.lastEnemyHit > 0 ? `THEY hit for −${e.lastEnemyHit}` : e.phase === `enemy_result` && e.lastEnemyHit === 0 ? `THEY miss — no hull lost` : null;
         return (0, F.jsxs)(i.div, {
             initial: {
                 opacity: 0,
@@ -1226,7 +1228,7 @@ let __tla = Promise.all([
             animate: {
                 opacity: 1,
                 scale: 1,
-                ...ae
+                ...ie
             },
             transition: {
                 duration: e.phase === `player_result` || e.phase === `enemy_result` ? .45 : .25
@@ -1239,8 +1241,8 @@ let __tla = Promise.all([
                 borderRadius: r ? 14 : 18,
                 overflow: r ? `visible` : `hidden`,
                 maxHeight: r ? `calc(100dvh - 20px - env(safe-area-inset-top) - env(safe-area-inset-bottom))` : void 0,
-                border: `2px solid ${ce}`,
-                boxShadow: _ ? `0 16px 48px rgba(0,0,0,0.65), 0 0 70px ${l.glow}` : v ? `0 0 0 1px rgba(0,0,0,0.6), 0 16px 48px rgba(0,0,0,0.65), 0 0 70px rgba(255,40,80,0.45)` : `0 0 0 1px rgba(0,0,0,0.6), 0 16px 48px rgba(0,0,0,0.65), 0 0 60px ${te ? `rgba(255,120,40,0.4)` : l.glow}`,
+                border: `2px solid ${se}`,
+                boxShadow: _ ? `0 16px 48px rgba(0,0,0,0.65), 0 0 70px ${l.glow}` : y ? `0 0 0 1px rgba(0,0,0,0.6), 0 16px 48px rgba(0,0,0,0.65), 0 0 70px rgba(255,40,80,0.45)` : `0 0 0 1px rgba(0,0,0,0.6), 0 16px 48px rgba(0,0,0,0.65), 0 0 60px ${v ? `rgba(255,120,40,0.4)` : l.glow}`,
                 display: `flex`,
                 flexDirection: `column`,
                 background: `#08060a`
@@ -1261,7 +1263,7 @@ let __tla = Promise.all([
                     }
                 }),
                 m && !r && (0, F.jsx)(`video`, {
-                    ref: y,
+                    ref: b,
                     "aria-hidden": !0,
                     src: m,
                     muted: !0,
@@ -1317,7 +1319,7 @@ let __tla = Promise.all([
                                 textAlign: `center`,
                                 marginBottom: 2
                             },
-                            children: b
+                            children: x
                         }),
                         (0, F.jsx)(`div`, {
                             style: {
@@ -1376,7 +1378,7 @@ let __tla = Promise.all([
                                         })
                                     ]
                                 }),
-                                v && (0, F.jsx)(`span`, {
+                                y && (0, F.jsx)(`span`, {
                                     style: {
                                         fontFamily: `'Cinzel', serif`,
                                         fontSize: 9,
@@ -1389,7 +1391,7 @@ let __tla = Promise.all([
                                     },
                                     children: `ENRAGED`
                                 }),
-                                ne && !_ && (0, F.jsx)(`span`, {
+                                te && !_ && (0, F.jsx)(`span`, {
                                     style: {
                                         fontFamily: `'Cinzel', serif`,
                                         fontSize: 9,
@@ -1402,7 +1404,7 @@ let __tla = Promise.all([
                                     },
                                     children: `FINISH IT`
                                 }),
-                                re && h && (0, F.jsx)(`span`, {
+                                ne && h && (0, F.jsx)(`span`, {
                                     style: {
                                         fontFamily: `'Cinzel', serif`,
                                         fontSize: 9,
@@ -1418,7 +1420,7 @@ let __tla = Promise.all([
                             ]
                         }),
                         (0, F.jsx)(n, {
-                            children: (le || e.phase === `player_result` && (e.lastCounter || e.lastPunished)) && (0, F.jsxs)(i.div, {
+                            children: (ce || e.phase === `player_result` && (e.lastCounter || e.lastPunished)) && (0, F.jsxs)(i.div, {
                                 initial: {
                                     opacity: 0,
                                     scale: .85,
@@ -1455,7 +1457,7 @@ let __tla = Promise.all([
                                             e.lastCrit ? ` CRIT!` : ``
                                         ]
                                     }),
-                                    le && (0, F.jsx)(`div`, {
+                                    ce && (0, F.jsx)(`div`, {
                                         style: {
                                             fontFamily: `'Pirata One', cursive`,
                                             fontSize: r ? 22 : 26,
@@ -1464,7 +1466,7 @@ let __tla = Promise.all([
                                             textShadow: `0 2px 12px rgba(0,0,0,0.85)`,
                                             marginTop: 2
                                         },
-                                        children: le
+                                        children: ce
                                     })
                                 ]
                             }, `${e.phase}-${e.lastCounter}-${e.lastPunished}-${e.lastPlayerHit}-${e.lastEnemyHit}`)
@@ -1484,13 +1486,13 @@ let __tla = Promise.all([
                                 textAlign: `center`,
                                 padding: r ? `10px 12px 8px` : `14px 16px 12px`,
                                 borderRadius: r ? 12 : 14,
-                                border: `1.5px solid ${v ? `#ff6688` : f.color}99`,
-                                background: v ? `linear-gradient(135deg, rgba(180,20,60,0.4), rgba(0,0,0,0.6))` : `linear-gradient(135deg, ${f.color}28, rgba(0,0,0,0.6))`,
-                                boxShadow: `0 0 28px ${v ? `rgba(255,60,100,0.35)` : f.color + `33`}`
+                                border: `1.5px solid ${y ? `#ff6688` : f.color}99`,
+                                background: y ? `linear-gradient(135deg, rgba(180,20,60,0.4), rgba(0,0,0,0.6))` : `linear-gradient(135deg, ${f.color}28, rgba(0,0,0,0.6))`,
+                                boxShadow: `0 0 28px ${y ? `rgba(255,60,100,0.35)` : f.color + `33`}`
                             },
                             children: [
-                                w[f.icon] && (0, F.jsx)(`img`, {
-                                    src: w[f.icon],
+                                T[f.icon] && (0, F.jsx)(`img`, {
+                                    src: T[f.icon],
                                     alt: ``,
                                     style: {
                                         width: r ? 56 : 72,
@@ -1510,7 +1512,7 @@ let __tla = Promise.all([
                                         color: `rgba(255,255,255,0.45)`,
                                         marginBottom: 2
                                     },
-                                    children: v ? `THE ELDER` : l.telegraph
+                                    children: y ? `THE ELDER` : l.telegraph
                                 }),
                                 (0, F.jsx)(`div`, {
                                     style: {
@@ -1518,7 +1520,7 @@ let __tla = Promise.all([
                                         fontSize: r ? 28 : 32,
                                         letterSpacing: 1,
                                         lineHeight: 1,
-                                        color: v ? `#ff6688` : f.color,
+                                        color: y ? `#ff6688` : f.color,
                                         textShadow: `0 2px 16px ${f.color}66`
                                     },
                                     children: f.title
@@ -1557,7 +1559,7 @@ let __tla = Promise.all([
                                     children: `FLEE COSTS MORE · PICK A HIT`
                                 })
                             ]
-                        }, `${e.intent}-${v}`),
+                        }, `${e.intent}-${y}`),
                         _ && (0, F.jsxs)(i.div, {
                             initial: {
                                 opacity: 0,
@@ -1691,7 +1693,7 @@ let __tla = Promise.all([
                                     float: e.phase === `enemy_result` ? e.lastEnemyHit : 0,
                                     floatBad: !0,
                                     pulse: e.phase === `enemy_result`,
-                                    warn: re
+                                    warn: ne
                                 }),
                                 (0, F.jsx)(`div`, {
                                     style: {
@@ -1713,7 +1715,7 @@ let __tla = Promise.all([
                                     float: e.phase === `player_result` || _ ? e.lastPlayerHit : 0,
                                     floatBad: !1,
                                     pulse: e.phase === `player_result`,
-                                    warn: ne && !_
+                                    warn: te && !_
                                 })
                             ]
                         }),
@@ -1773,7 +1775,7 @@ let __tla = Promise.all([
                                     textShadow: `0 1px 6px rgba(0,0,0,0.85)`,
                                     padding: `0 4px`
                                 },
-                                children: _ ? se : a
+                                children: _ ? oe : a
                             }, a + e.phase)
                         }),
                         h && (0, F.jsx)(`div`, {
@@ -1836,8 +1838,8 @@ let __tla = Promise.all([
                                                 gap: r ? 10 : 8
                                             },
                                             children: [
-                                                w[t.icon] && (0, F.jsx)(`img`, {
-                                                    src: w[t.icon],
+                                                T[t.icon] && (0, F.jsx)(`img`, {
+                                                    src: T[t.icon],
                                                     alt: ``,
                                                     style: {
                                                         width: r ? 28 : 36,
@@ -1903,7 +1905,7 @@ let __tla = Promise.all([
                                                                 marginTop: r ? 2 : 4,
                                                                 color: n ? `#88eebb` : a || o ? `#ff8899` : `rgba(255,255,255,0.45)`
                                                             },
-                                                            children: t.id === 2 && r ? `${c} · ${ie}` : c
+                                                            children: t.id === 2 && r ? `${c} · ${re}` : c
                                                         }),
                                                         t.id === 2 && !r && (0, F.jsxs)(`div`, {
                                                             style: {
@@ -1915,7 +1917,7 @@ let __tla = Promise.all([
                                                             },
                                                             children: [
                                                                 `Cost · `,
-                                                                ie
+                                                                re
                                                             ]
                                                         }),
                                                         t.id !== 2 && !r && (0, F.jsxs)(`div`, {
@@ -2178,7 +2180,7 @@ let __tla = Promise.all([
                                     })
                                 ]
                             }),
-                            u && d && (0, F.jsx)(C, {
+                            u && d && (0, F.jsx)(w, {
                                 tip: u,
                                 isMobile: t,
                                 onDismiss: d
@@ -2642,7 +2644,7 @@ let __tla = Promise.all([
                                         boxShadow: l ? `0 0 20px rgba(200,160,48,0.2)` : void 0
                                     },
                                     children: [
-                                        (0, F.jsx)(v, {
+                                        (0, F.jsx)(y, {
                                             name: `anchor`,
                                             size: 22,
                                             style: {
@@ -2903,7 +2905,7 @@ let __tla = Promise.all([
                             color: `#88ddff`
                         },
                         children: [
-                            (0, F.jsx)(v, {
+                            (0, F.jsx)(y, {
                                 name: `sun`,
                                 size: 18
                             }),
@@ -3106,23 +3108,23 @@ let __tla = Promise.all([
             }
         });
     }
-    function Kt({ open: e, state: t, isMobile: r, isDailyRun: a, personalBest: o, isNewRecord: c, newFeats: l, nearFeats: u, submitStatus: d, onRetrySubmit: f, nftMinted: ee, walletAddress: p, account: m, onChainDone: g, setOnChainDone: _, submitting: te, setSubmitting: ne, connecting: ie, onConnect: ae, showGuestDailyCta: oe, onPlayDaily: y, rangMois: se, harborDown: ce, restarting: b, onRestart: le, onHome: ue, onWatchReplay: de }) {
-        let [fe, pe] = (0, A.useState)(!1), me = s(), he = me <= 1, ge = !a && !xe() && !!y && !!p, S = oe || ge, _e = Ye(t.log), ve = !h(p)?.dogBayClear, ye = {
+    function Kt({ open: e, state: t, isMobile: r, isDailyRun: a, personalBest: o, isNewRecord: c, newFeats: l, nearFeats: u, submitStatus: d, onRetrySubmit: f, nftMinted: ee, walletAddress: p, account: m, onChainDone: g, setOnChainDone: _, submitting: v, setSubmitting: te, connecting: re, onConnect: ie, showGuestDailyCta: ae, onPlayDaily: b, rangMois: oe, harborDown: se, restarting: x, onRestart: ce, onHome: le, onWatchReplay: ue }) {
+        let [de, fe] = (0, A.useState)(!1), pe = s(), me = pe <= 1, he = !a && !be() && !!b && !!p, C = ae || he, ge = Ye(t.log), _e = !h(p)?.dogBayClear, ve = {
             padding: r ? `16px 36px` : `18px 48px`,
             borderRadius: 14,
-            border: S ? `2px solid rgba(136,221,255,0.85)` : `2px solid rgba(200,160,48,0.85)`,
-            background: S ? `linear-gradient(135deg, rgba(30,90,120,0.85) 0%, rgba(20,50,70,0.9) 100%)` : `linear-gradient(135deg, rgba(120,90,20,0.75) 0%, rgba(60,45,10,0.9) 100%)`,
-            color: S ? `#a8e8ff` : `#f0d878`,
-            cursor: b && !S ? `wait` : `pointer`,
+            border: C ? `2px solid rgba(136,221,255,0.85)` : `2px solid rgba(200,160,48,0.85)`,
+            background: C ? `linear-gradient(135deg, rgba(30,90,120,0.85) 0%, rgba(20,50,70,0.9) 100%)` : `linear-gradient(135deg, rgba(120,90,20,0.75) 0%, rgba(60,45,10,0.9) 100%)`,
+            color: C ? `#a8e8ff` : `#f0d878`,
+            cursor: x && !C ? `wait` : `pointer`,
             fontSize: r ? 22 : 26,
             fontWeight: 700,
             letterSpacing: 3,
             fontFamily: `'Pirata One', cursive`,
-            boxShadow: S ? `0 0 28px rgba(80,180,220,0.35)` : `0 0 28px rgba(200,160,48,0.35)`,
-            opacity: b && !S ? .7 : 1,
+            boxShadow: C ? `0 0 28px rgba(80,180,220,0.35)` : `0 0 28px rgba(200,160,48,0.35)`,
+            opacity: x && !C ? .7 : 1,
             width: r ? `min(92vw, 360px)` : void 0,
             textAlign: `center`
-        }, C = {
+        }, w = {
             padding: `10px 22px`,
             borderRadius: 10,
             border: `1px solid rgba(255,255,255,0.18)`,
@@ -3206,7 +3208,7 @@ let __tla = Promise.all([
                                     marginBottom: 4,
                                     filter: `drop-shadow(0 0 30px rgba(220,30,30,0.8))`
                                 },
-                                children: (0, F.jsx)(v, {
+                                children: (0, F.jsx)(y, {
                                     name: `skull`,
                                     size: r ? 72 : 100
                                 })
@@ -3287,7 +3289,7 @@ let __tla = Promise.all([
                                         },
                                         children: [
                                             `Sunk by `,
-                                            _e.name
+                                            ge.name
                                         ]
                                     }),
                                     (0, F.jsx)(`div`, {
@@ -3298,11 +3300,11 @@ let __tla = Promise.all([
                                             textAlign: `center`,
                                             lineHeight: 1.35
                                         },
-                                        children: _e.tip
+                                        children: ge.tip
                                     })
                                 ]
                             }),
-                            ve && (0, F.jsx)(i.div, {
+                            _e && (0, F.jsx)(i.div, {
                                 initial: {
                                     opacity: 0
                                 },
@@ -3396,7 +3398,7 @@ let __tla = Promise.all([
                                     })
                                 ]
                             }),
-                            he && (0, F.jsx)(i.div, {
+                            me && (0, F.jsx)(i.div, {
                                 initial: {
                                     opacity: 0
                                 },
@@ -3438,7 +3440,7 @@ let __tla = Promise.all([
                                     width: `100%`
                                 },
                                 children: [
-                                    ce && (0, F.jsx)(`div`, {
+                                    se && (0, F.jsx)(`div`, {
                                         style: {
                                             fontSize: 12,
                                             color: `rgba(238,100,100,0.85)`,
@@ -3448,15 +3450,15 @@ let __tla = Promise.all([
                                         },
                                         children: `Harbor unreachable — try again when you're online`
                                     }),
-                                    S && y ? (0, F.jsx)(i.button, {
+                                    C && b ? (0, F.jsx)(i.button, {
                                         whileHover: {
                                             scale: 1.03
                                         },
                                         whileTap: {
                                             scale: .97
                                         },
-                                        onClick: y,
-                                        style: ye,
+                                        onClick: b,
+                                        style: ve,
                                         children: `PLAY DAILY · 1 TRY`
                                     }) : (0, F.jsx)(i.button, {
                                         whileHover: {
@@ -3465,10 +3467,10 @@ let __tla = Promise.all([
                                         whileTap: {
                                             scale: .97
                                         },
-                                        onClick: le,
-                                        disabled: b,
-                                        style: ye,
-                                        children: b ? `PREPARING…` : `SAIL AGAIN`
+                                        onClick: ce,
+                                        disabled: x,
+                                        style: ve,
+                                        children: x ? `PREPARING…` : `SAIL AGAIN`
                                     }),
                                     (0, F.jsxs)(`div`, {
                                         style: {
@@ -3479,28 +3481,28 @@ let __tla = Promise.all([
                                             alignItems: `center`
                                         },
                                         children: [
-                                            S && (0, F.jsx)(i.button, {
+                                            C && (0, F.jsx)(i.button, {
                                                 whileHover: {
                                                     scale: 1.04
                                                 },
                                                 whileTap: {
                                                     scale: .97
                                                 },
-                                                onClick: le,
-                                                disabled: b,
-                                                style: C,
-                                                children: b ? `…` : `Sail free run`
+                                                onClick: ce,
+                                                disabled: x,
+                                                style: w,
+                                                children: x ? `…` : `Sail free run`
                                             }),
-                                            !S && ge && y && (0, F.jsx)(i.button, {
+                                            !C && he && b && (0, F.jsx)(i.button, {
                                                 whileHover: {
                                                     scale: 1.04
                                                 },
                                                 whileTap: {
                                                     scale: .97
                                                 },
-                                                onClick: y,
+                                                onClick: b,
                                                 style: {
-                                                    ...C,
+                                                    ...w,
                                                     borderColor: `rgba(136,221,255,0.4)`,
                                                     color: `#88ddff`
                                                 },
@@ -3513,25 +3515,25 @@ let __tla = Promise.all([
                                                 whileTap: {
                                                     scale: .97
                                                 },
-                                                onClick: ae,
-                                                disabled: ie,
+                                                onClick: ie,
+                                                disabled: re,
                                                 style: {
-                                                    ...C,
+                                                    ...w,
                                                     borderColor: `rgba(200,160,48,0.4)`,
                                                     color: `#c8a030`
                                                 },
-                                                children: ie ? `…` : `Connect wallet`
+                                                children: re ? `…` : `Connect wallet`
                                             }),
-                                            de && (0, F.jsx)(i.button, {
+                                            ue && (0, F.jsx)(i.button, {
                                                 whileHover: {
                                                     scale: 1.04
                                                 },
                                                 whileTap: {
                                                     scale: .97
                                                 },
-                                                onClick: de,
+                                                onClick: ue,
                                                 style: {
-                                                    ...C,
+                                                    ...w,
                                                     borderColor: `rgba(136,221,255,0.35)`,
                                                     color: `#88ddff`
                                                 },
@@ -3544,9 +3546,9 @@ let __tla = Promise.all([
                                                 whileTap: {
                                                     scale: .97
                                                 },
-                                                onClick: ue,
+                                                onClick: le,
                                                 style: {
-                                                    ...C,
+                                                    ...w,
                                                     border: `none`,
                                                     color: `rgba(255,255,255,0.28)`
                                                 },
@@ -3592,7 +3594,7 @@ let __tla = Promise.all([
                                             gap: 10
                                         },
                                         children: [
-                                            (0, F.jsx)(v, {
+                                            (0, F.jsx)(y, {
                                                 name: e.icon,
                                                 size: 22
                                             }),
@@ -3700,7 +3702,7 @@ let __tla = Promise.all([
                             }),
                             (0, F.jsx)(`button`, {
                                 type: `button`,
-                                onClick: ()=>pe((e)=>!e),
+                                onClick: ()=>fe((e)=>!e),
                                 style: {
                                     marginTop: 18,
                                     padding: `8px 16px`,
@@ -3713,10 +3715,10 @@ let __tla = Promise.all([
                                     fontFamily: `'Cinzel', serif`,
                                     cursor: `pointer`
                                 },
-                                children: fe ? `▲ HIDE DETAILS` : `▼ VOYAGE DETAILS`
+                                children: de ? `▲ HIDE DETAILS` : `▼ VOYAGE DETAILS`
                             }),
                             (0, F.jsx)(n, {
-                                children: fe && (0, F.jsxs)(i.div, {
+                                children: de && (0, F.jsxs)(i.div, {
                                     initial: {
                                         opacity: 0,
                                         height: 0
@@ -3776,7 +3778,7 @@ let __tla = Promise.all([
                                                 },
                                                 {
                                                     label: `VOYAGES`,
-                                                    val: me,
+                                                    val: pe,
                                                     color: `#88ddff`
                                                 }
                                             ].map((e)=>(0, F.jsxs)(`div`, {
@@ -3976,7 +3978,7 @@ let __tla = Promise.all([
                                                 marginBottom: 12,
                                                 textAlign: `center`
                                             },
-                                            children: a ? x() ? `Seed ${t.seed} · Daily ${Se()}` : `Blind daily — seed at 00:00 UTC` : `Seed ${t.seed}`
+                                            children: a ? S() ? `Seed ${t.seed} · Daily ${xe()}` : `Blind daily — seed at 00:00 UTC` : `Seed ${t.seed}`
                                         }),
                                         m && !g && (0, F.jsxs)(`div`, {
                                             style: {
@@ -3991,15 +3993,15 @@ let __tla = Promise.all([
                                                     whileHover: {
                                                         scale: 1.04
                                                     },
-                                                    disabled: te,
+                                                    disabled: v,
                                                     onClick: async ()=>{
-                                                        ne(!0);
+                                                        te(!0);
                                                         try {
                                                             await Vt(m, t.score, t.seed, t.turn, t.currentZone ?? 1, t.runTitle);
                                                         } catch (e) {
                                                             console.warn(`On-chain submit failed:`, e);
                                                         }
-                                                        _(!0), ne(!1);
+                                                        _(!0), te(!1);
                                                     },
                                                     style: {
                                                         padding: `10px 24px`,
@@ -4012,9 +4014,9 @@ let __tla = Promise.all([
                                                         cursor: `pointer`,
                                                         fontFamily: `'Pirata One', cursive`
                                                     },
-                                                    children: te ? `ENGRAVING...` : (0, F.jsxs)(F.Fragment, {
+                                                    children: v ? `ENGRAVING...` : (0, F.jsxs)(F.Fragment, {
                                                         children: [
-                                                            (0, F.jsx)(v, {
+                                                            (0, F.jsx)(y, {
                                                                 name: `anchor`,
                                                                 size: 14,
                                                                 style: {
@@ -4044,7 +4046,7 @@ let __tla = Promise.all([
                                                 legendary: 3,
                                                 rare: 2,
                                                 common: 1
-                                            }, i = (t.relics ?? []).map((e)=>re(e)).filter((e)=>!!e).sort((e, t)=>(n[t.rarity] ?? 0) - (n[e.rarity] ?? 0))[0], o = i ? `\nFound the ${i.name} relic along the way.` : ``, s = se ? `\n⚔️ #${se.rank} in Starktember — ${se.total.toLocaleString()} pts across the month.` : ``, c = a ? `☀️ Daily Challenge — ${e} — ${t.score} pts before the storm claimed me.\nSame sea for every captain today. Can you beat me?${s}${o}\n⚓ @PlayCorsair\nhttps://playcorsair.xyz/\n\n#Tideborn #Starknet` : `🏴\u200d☠️ ${t.runTitle} — ${t.score} pts before the storm claimed me.\n${t.turn} turns · ${t.ship.gold} gold · No mercy.${o}\nSame waters, seed ${t.seed}. Dare to sail further? ⚓ @PlayCorsair\nhttps://playcorsair.xyz/\n\n#Tideborn #Starknet`;
+                                            }, i = (t.relics ?? []).map((e)=>ne(e)).filter((e)=>!!e).sort((e, t)=>(n[t.rarity] ?? 0) - (n[e.rarity] ?? 0))[0], o = i ? `\nFound the ${i.name} relic along the way.` : ``, s = oe ? `\n⚔️ #${oe.rank} in Starktember — ${oe.total.toLocaleString()} pts across the month.` : ``, c = a ? `☀️ Daily Challenge — ${e} — ${t.score} pts before the storm claimed me.\nSame sea for every captain today. Can you beat me?${s}${o}\n⚓ @PlayCorsair\nhttps://playcorsair.xyz/\n\n#Tideborn #Starknet` : `🏴\u200d☠️ ${t.runTitle} — ${t.score} pts before the storm claimed me.\n${t.turn} turns · ${t.ship.gold} gold · No mercy.${o}\nSame waters, seed ${t.seed}. Dare to sail further? ⚓ @PlayCorsair\nhttps://playcorsair.xyz/\n\n#Tideborn #Starknet`;
                                             return (0, F.jsx)(Ht, {
                                                 isMobile: r,
                                                 onShare: ()=>{
@@ -4056,7 +4058,7 @@ let __tla = Promise.all([
                                                     gold: t.ship.gold,
                                                     runTitle: t.runTitle,
                                                     seed: t.seed,
-                                                    deathName: _e.name,
+                                                    deathName: ge.name,
                                                     isDaily: a,
                                                     text: c
                                                 }
@@ -4411,7 +4413,7 @@ let __tla = Promise.all([
         });
     }
     function Jt({ cinematic: e, isMobile: t, muted: r, zone: a, passThrough: o = !1, onClose: s, onDeathEnd: c }) {
-        let l = !!(e && (ve[e] || D[e] || e === `death`)), u = !!(l && e && !t && ve[e]), d = e ? e === `death` ? Ee[a] ?? D.storm : D[e] ?? null : null, f = ()=>{
+        let l = !!(e && (_e[e] || D[e] || e === `death`)), u = !!(l && e && !t && _e[e]), d = e ? e === `death` ? Ee[a] ?? D.storm : D[e] ?? null : null, f = ()=>{
             e === `death` && c(), s();
         };
         return (0, F.jsx)(n, {
@@ -4439,7 +4441,7 @@ let __tla = Promise.all([
                 },
                 children: [
                     u ? (0, F.jsx)(i.video, {
-                        src: ve[e],
+                        src: _e[e],
                         autoPlay: !0,
                         muted: r,
                         playsInline: !0,
@@ -4512,7 +4514,7 @@ let __tla = Promise.all([
                                     letterSpacing: 3,
                                     textShadow: `0 2px 30px rgba(0,0,0,0.95)`
                                 },
-                                children: S[e] ?? ``
+                                children: C[e] ?? ``
                             }),
                             (0, F.jsx)(`div`, {
                                 style: {
@@ -4649,39 +4651,39 @@ let __tla = Promise.all([
             })
         });
     }
-    var Xt = `/assets/score-DnnSqbJU.png`, Zt = `/icons/gold.png`, Qt = (e, t = 14)=>(0, F.jsx)(v, {
+    var Xt = `/assets/score-DnnSqbJU.png`, Zt = `/icons/gold.png`, Qt = (e, t = 14)=>(0, F.jsx)(y, {
             name: e === `frenzy` ? `lightning` : e === `stalking` ? `eye` : e === `searching` ? `mist` : `compass`,
             size: t,
             style: {
                 marginRight: 5
             }
         });
-    $t = function({ walletAddress: e, account: t, username: r, onHome: s, onPlayDaily: h, dailySeed: x, isDaily: C, seedToken: w, shipId: E, resumeState: He, resumeRunId: Ue, resumeActions: We, adventure: O }) {
-        let { connect: Ge, connecting: Ke } = a(), k = !!O, [j, M] = (0, A.useState)(()=>He || (O ? ce(O.seed, E ?? `corsair`, {
+    $t = function({ walletAddress: e, account: t, username: r, onHome: s, onPlayDaily: h, dailySeed: S, isDaily: w, seedToken: T, shipId: E, resumeState: He, resumeRunId: Ue, resumeActions: We, adventure: O }) {
+        let { connect: Ge, connecting: Ke } = a(), k = !!O, [j, M] = (0, A.useState)(()=>He || (O ? se(O.seed, E ?? `corsair`, {
                 adventureBuff: O.buff,
                 adventureDifficulty: O.mission.difficulty
-            }) : w && !C && x != null ? b(x, E ?? `default`, `pending`, []) : ce(x, E ?? `default`))), [N, Xe] = (0, A.useState)(!1), [Ze, Qe] = (0, A.useState)(!1), [et, tt] = (0, A.useState)(!1), [nt, rt] = (0, A.useState)(()=>!!O?.coach), ct = (0, A.useRef)(!1), lt = (0, A.useRef)(!1), ut = (0, A.useRef)(!e), [dt, ft] = (0, A.useState)(()=>!xe()), [pt, mt] = (0, A.useState)(null), [ht, gt] = (0, A.useState)(null), [_t, vt] = (0, A.useState)(!1), [yt, I] = (0, A.useState)([]), [St, Tt] = (0, A.useState)([]), [Dt, kt] = (0, A.useState)([]), At = (0, A.useRef)(0), [L, jt] = (0, A.useState)(null), Mt = (0, A.useRef)((j.relics ?? []).length), [Nt, Pt] = (0, A.useState)(!1), [It, R] = (0, A.useState)({
+            }) : T && !w && S != null ? x(S, E ?? `default`, `pending`, []) : se(S, E ?? `default`))), [N, Xe] = (0, A.useState)(!1), [Ze, Qe] = (0, A.useState)(!1), [et, tt] = (0, A.useState)(!1), [nt, rt] = (0, A.useState)(()=>!!O?.coach), ct = (0, A.useRef)(!1), lt = (0, A.useRef)(!1), ut = (0, A.useRef)(!e), [dt, ft] = (0, A.useState)(()=>!be()), [pt, mt] = (0, A.useState)(null), [ht, gt] = (0, A.useState)(null), [_t, vt] = (0, A.useState)(!1), [yt, I] = (0, A.useState)([]), [St, Tt] = (0, A.useState)([]), [Dt, kt] = (0, A.useState)([]), At = (0, A.useRef)(0), [L, jt] = (0, A.useState)(null), Mt = (0, A.useRef)((j.relics ?? []).length), [Nt, Pt] = (0, A.useState)(!1), [It, R] = (0, A.useState)({
             kind: `idle`
         }), [Vt, Ht] = (0, A.useState)(!1), Ut = (0, A.useRef)(!1), [Wt, z] = (0, A.useState)([]), [Gt, $t] = (0, A.useState)([]), [B, en] = (0, A.useState)(null), [tn, nn] = (0, A.useState)(0), [rn, an] = (0, A.useState)(()=>f()), [on, sn] = (0, A.useState)(!1), [V, cn] = (0, A.useState)(()=>it()), [H, ln] = (0, A.useState)(()=>ot()), un = (0, A.useRef)(H);
         un.current = H;
-        let [dn, fn] = (0, A.useState)(!1), [U, pn] = (0, A.useState)(()=>o()), W = (0, A.useRef)(C === !0), G = W.current, mn = (0, A.useRef)(w), hn = (0, A.useRef)(!1), gn = (0, A.useRef)(!1), [_n, vn] = (0, A.useState)(!1), [yn, bn] = (0, A.useState)(!1), [xn, Sn] = (0, A.useState)(()=>!!w && !He && !C);
+        let [dn, fn] = (0, A.useState)(!1), [U, pn] = (0, A.useState)(()=>o()), W = (0, A.useRef)(w === !0), G = W.current, mn = (0, A.useRef)(T), hn = (0, A.useRef)(!1), gn = (0, A.useRef)(!1), [_n, vn] = (0, A.useState)(!1), [yn, bn] = (0, A.useState)(!1), [xn, Sn] = (0, A.useState)(()=>!!T && !He && !w);
         (0, A.useEffect)(()=>{
-            if (!w || He || C || x == null) {
+            if (!T || He || w || S == null) {
                 Sn(!1);
                 return;
             }
             let e = !1;
             return (async ()=>{
-                let t = await Fe(w, [], E ?? `default`);
-                e || (t?.reveals?.length ? M(b(x, E ?? `default`, t.map_commitment, t.reveals)) : M(ce(x, E ?? `default`)), Sn(!1));
+                let t = await Fe(T, [], E ?? `default`);
+                e || (t?.reveals?.length ? M(x(S, E ?? `default`, t.map_commitment, t.reveals)) : M(se(S, E ?? `default`)), Sn(!1));
             })(), ()=>{
                 e = !0;
             };
         }, [
-            w,
+            T,
             He,
-            C,
-            x,
+            w,
+            S,
             E
         ]), (0, A.useEffect)(()=>{
             if (k) {
@@ -4712,18 +4714,18 @@ let __tla = Promise.all([
             rt(!1);
         };
         (0, A.useEffect)(()=>{
-            G && (ae(), e && Se());
+            G && (ie(), e && xe());
         }, []), (0, A.useEffect)(()=>{
             if (!e) {
-                ft(!xe());
+                ft(!be());
                 return;
             }
-            Re(e, Se()).then((e)=>{
+            Re(e, xe()).then((e)=>{
                 if (e) {
                     ft(!1);
                     return;
                 }
-                xe() && le(), ft(!0);
+                be() && ce(), ft(!0);
             });
         }, [
             e
@@ -4764,7 +4766,7 @@ let __tla = Promise.all([
                 username: r ?? null,
                 seed: j.seed,
                 is_daily: G,
-                seed_token: w ?? null
+                seed_token: T ?? null
             }));
         }, []), (0, A.useEffect)(()=>{
             !e || j.gameOver || j.turn - En.current < 3 || (En.current = j.turn, Ie(K.current, {
@@ -4818,15 +4820,15 @@ let __tla = Promise.all([
                     if (Pt(!0), R({
                         kind: `ok`,
                         daily: W.current
-                    }), W.current && ae(), t.nft?.minted?.length) {
+                    }), W.current && ie(), t.nft?.minted?.length) {
                         let e = t.nft.minted.map((e)=>typeof e == `string` ? e : e.nft).filter(Boolean);
                         z(e), $t(e);
                     }
                 } else console.warn(`[approve] refuse :`, t?.raison ?? t), R({
                     kind: `rejected`,
                     raison: t?.raison ?? void 0
-                }), W.current && Re(e, Se()).then((e)=>{
-                    e || le();
+                }), W.current && Re(e, xe()).then((e)=>{
+                    e || ce();
                 });
             } catch (e) {
                 console.warn(`[approve]`, e), c(`approve`, {
@@ -4896,7 +4898,7 @@ let __tla = Promise.all([
                 !t?.run_id || t.run_id !== K.current || t.approved && (Pt(!0), R({
                     kind: `ok`,
                     daily: G
-                }), G && ae());
+                }), G && ie());
             };
             return window.addEventListener(`corsair-sync`, e), ()=>window.removeEventListener(`corsair-sync`, e);
         }, [
@@ -4936,7 +4938,7 @@ let __tla = Promise.all([
                 x: j.ship.x,
                 y: j.ship.y
             }, t === 0 && n === 0 || Math.abs(t) > 1 || Math.abs(n) > 1) return;
-            let r = ye(j.ship.vision, U), i = .8;
+            let r = ve(j.ship.vision, U), i = .8;
             Ln({
                 x: t * r * i,
                 y: n * r * i,
@@ -4979,7 +4981,7 @@ let __tla = Promise.all([
         (0, A.useEffect)(()=>{
             if (H || k || j.gameOver) return;
             let e = j.event?.cellType;
-            e && (!ve[e] && !D[e] || Mn.current.has(e) || X(e));
+            e && (!_e[e] && !D[e] || Mn.current.has(e) || X(e));
         }, [
             j.event?.cellType,
             j.gameOver,
@@ -5062,7 +5064,7 @@ let __tla = Promise.all([
         ]), (0, A.useEffect)(()=>{
             if (j.gameOver) {
                 if (k) return;
-                let e = oe(j);
+                let e = ae(j);
                 e.length > 0 && (Tt(e), P(`streak`));
                 let t = d({
                     score: j.score,
@@ -5116,7 +5118,7 @@ let __tla = Promise.all([
             Bn
         ]), (0, A.useEffect)(()=>{
             if (j.log?.includes(`⚡ Storm surge`) && qn(`rgba(100,150,255,0.35)`), j.log?.includes(`Storm Rider surfs`) && qn(`rgba(50,200,160,0.32)`), j.event?.cellType === `ancient_kraken` ? qn(`rgba(200,160,48,0.4)`) : j.event?.cellType === `kraken` && qn(`rgba(150,0,255,0.3)`), j.hunter?.active) {
-                let e = ge(j);
+                let e = he(j);
                 Gn(e === `critical` ? .78 : e === `danger` ? .48 : e === `watch` ? .26 : .12);
             } else Gn(0);
         }, [
@@ -5154,11 +5156,11 @@ let __tla = Promise.all([
                     Tn(e), M((e)=>{
                         let n = t({
                             ...e,
-                            grid: _e(e.grid, r.reveals)
+                            grid: ge(e.grid, r.reveals)
                         });
-                        return fe({
+                        return de({
                             ...n,
-                            grid: _e(n.grid, r.reveals),
+                            grid: ge(n.grid, r.reveals),
                             fairFog: e.fairFog
                         });
                     });
@@ -5167,7 +5169,7 @@ let __tla = Promise.all([
                 }
             }
         }, or = (e, t)=>{
-            N || Ze || ar(e === -1 ? 0 : e === 1 ? 2 : 1, (n)=>se(n, e, t));
+            N || Ze || ar(e === -1 ? 0 : e === 1 ? 2 : 1, (n)=>oe(n, e, t));
         }, sr = (e)=>{
             N || Ze || (Y && Y !== `death` && (Mn.current.add(Y), X(null)), ar(10 + e, (t)=>{
                 let n = _(t, e);
@@ -5177,13 +5179,13 @@ let __tla = Promise.all([
             N || Ze || hn.current || (hn.current = !0, window.setTimeout(()=>{
                 hn.current = !1;
             }, 280), ar(80 + e, (t)=>{
-                let n = pe(t, e);
+                let n = fe(t, e);
                 return n.ship.hull < t.ship.hull && Kn(), n;
             }));
         }, lr = ()=>{
-            Y && Y !== `death` && (Mn.current.add(Y), X(null)), ar(20, (e)=>ie(e));
+            Y && Y !== `death` && (Mn.current.add(Y), X(null)), ar(20, (e)=>re(e));
         }, ur = (e)=>{
-            ar(e === `hull` ? 30 : e === `weapon` ? 31 : 32, (t)=>me(t, e));
+            ar(e === `hull` ? 30 : e === `weapon` ? 31 : 32, (t)=>pe(t, e));
         }, dr = async ()=>{
             if (e) {
                 bn(!0), vn(!1);
@@ -5195,10 +5197,10 @@ let __tla = Promise.all([
                 W.current = !1, mn.current = t.seed_token, q.current = [], J.current = [], En.current = 0, K.current = crypto.randomUUID(), Ut.current = !1, Pt(!1), R({
                     kind: `idle`
                 }), Ht(!1), z([]), $t([]);
-                let n = ce(t.seed, E ?? `default`);
+                let n = se(t.seed, E ?? `default`);
                 if (t.fair_fog) {
                     let e = await Fe(t.seed_token, [], E ?? `default`);
-                    e?.reveals?.length && (n = b(t.seed, E ?? `default`, e.map_commitment || t.map_commitment || ``, e.reveals));
+                    e?.reveals?.length && (n = x(t.seed, E ?? `default`, e.map_commitment || t.map_commitment || ``, e.reveals));
                 }
                 Ne({
                     run_id: K.current,
@@ -5211,7 +5213,7 @@ let __tla = Promise.all([
                 return;
             }
             W.current = !1;
-            let t = ce(void 0, E ?? `default`);
+            let t = se(void 0, E ?? `default`);
             q.current = [], J.current = [], En.current = 0, K.current = crypto.randomUUID(), Ut.current = !1, Pt(!1), R({
                 kind: `idle`
             }), Ht(!1), z([]), $t([]), M(t);
@@ -5267,7 +5269,7 @@ let __tla = Promise.all([
             };
             let n = (j.relics ?? []).length;
             if (n > Mt.current) {
-                let e = (j.relics ?? [])[n - 1], t = re(e);
+                let e = (j.relics ?? [])[n - 1], t = ne(e);
                 t && (jt(t), P(`streak`));
             }
             Mt.current = n;
@@ -5482,7 +5484,7 @@ let __tla = Promise.all([
                                         },
                                         children: [
                                             (0, F.jsx)(`img`, {
-                                                src: de(e.id),
+                                                src: ue(e.id),
                                                 alt: ``,
                                                 style: {
                                                     width: 24,
@@ -5746,7 +5748,7 @@ let __tla = Promise.all([
                         flexWrap: `wrap`
                     },
                     children: ($.relics ?? []).map((e)=>{
-                        let t = re(e);
+                        let t = ne(e);
                         return t ? (0, F.jsx)(`div`, {
                             title: `${t.name} — ${t.desc}`,
                             style: {
@@ -5758,7 +5760,7 @@ let __tla = Promise.all([
                                 border: `1px solid rgba(200,160,48,0.35)`
                             },
                             children: (0, F.jsx)(`img`, {
-                                src: y(e),
+                                src: b(e),
                                 alt: ``,
                                 style: {
                                     width: 18,
@@ -5771,7 +5773,7 @@ let __tla = Promise.all([
                     })
                 }),
                 U && $.hunter?.active && !$.pirateDuel && (()=>{
-                    let e = he($), t = ge($), n = be($);
+                    let e = me($), t = he($), n = ye($);
                     return (0, F.jsxs)(`div`, {
                         style: {
                             display: `flex`,
@@ -5789,7 +5791,7 @@ let __tla = Promise.all([
                                     gap: 8
                                 },
                                 children: [
-                                    (0, F.jsx)(v, {
+                                    (0, F.jsx)(y, {
                                         name: `kraken`,
                                         size: 15,
                                         style: {
@@ -5853,7 +5855,7 @@ let __tla = Promise.all([
                                                 height: 3,
                                                 borderRadius: 2,
                                                 width: `${$.hunter.awareness}%`,
-                                                background: $.hunter.awareness >= T.hunter.frenzyAwareness ? `#ee4444` : $.hunter.awareness >= T.hunter.stalkingAwareness ? `#cc44ee` : `#7744aa`,
+                                                background: $.hunter.awareness >= we.hunter.frenzyAwareness ? `#ee4444` : $.hunter.awareness >= we.hunter.stalkingAwareness ? `#cc44ee` : `#7744aa`,
                                                 transition: `width 0.5s`
                                             }
                                         })
@@ -5927,7 +5929,7 @@ let __tla = Promise.all([
                                                 fontFamily: `'Cinzel', serif`
                                             },
                                             children: [
-                                                (0, F.jsx)(v, {
+                                                (0, F.jsx)(y, {
                                                     name: `storm`,
                                                     size: 13
                                                 }),
@@ -5985,7 +5987,7 @@ let __tla = Promise.all([
                                     ]
                                 }),
                                 $.hunter?.active && (()=>{
-                                    let e = he($), t = ge($), n = be($), r = t === `critical` || t === `danger`;
+                                    let e = me($), t = he($), n = ye($), r = t === `critical` || t === `danger`;
                                     return (0, F.jsxs)(`div`, {
                                         style: {
                                             background: t === `critical` ? `rgba(180,20,40,0.28)` : r ? `rgba(180,30,60,0.18)` : `rgba(180,30,180,0.08)`,
@@ -6006,7 +6008,7 @@ let __tla = Promise.all([
                                                     fontFamily: `'Cinzel', serif`
                                                 },
                                                 children: [
-                                                    (0, F.jsx)(v, {
+                                                    (0, F.jsx)(y, {
                                                         name: `kraken`,
                                                         size: 13
                                                     }),
@@ -6082,7 +6084,7 @@ let __tla = Promise.all([
                                                             style: {
                                                                 height: 3,
                                                                 borderRadius: 2,
-                                                                background: $.hunter.awareness >= T.hunter.frenzyAwareness ? `#ee4444` : $.hunter.awareness >= T.hunter.stalkingAwareness ? `#cc44ee` : `#7744aa`
+                                                                background: $.hunter.awareness >= we.hunter.frenzyAwareness ? `#ee4444` : $.hunter.awareness >= we.hunter.stalkingAwareness ? `#cc44ee` : `#7744aa`
                                                             }
                                                         })
                                                     }),
@@ -6182,7 +6184,7 @@ let __tla = Promise.all([
                                         gap: 5
                                     },
                                     children: [
-                                        (0, F.jsx)(v, {
+                                        (0, F.jsx)(y, {
                                             name: `star`,
                                             size: 12
                                         }),
@@ -6381,7 +6383,7 @@ let __tla = Promise.all([
                                 })
                             ]
                         }),
-                        (0, F.jsx)(we, {
+                        (0, F.jsx)(Ce, {
                             state: $,
                             isMobile: U,
                             slide: In,
@@ -6626,7 +6628,7 @@ let __tla = Promise.all([
                                     marginBottom: 28,
                                     filter: `drop-shadow(0 0 28px rgba(136,102,255,0.55))`
                                 },
-                                children: (0, F.jsx)(v, {
+                                children: (0, F.jsx)(y, {
                                     name: `vortex`,
                                     size: U ? 72 : 96
                                 })
@@ -6820,7 +6822,7 @@ let __tla = Promise.all([
                                             }
                                         }),
                                         (0, F.jsx)(`img`, {
-                                            src: y(L.id),
+                                            src: b(L.id),
                                             alt: ``,
                                             style: {
                                                 position: `relative`,
@@ -6975,7 +6977,7 @@ let __tla = Promise.all([
                         canEscape: !!Xn,
                         onSkip: lr,
                         interactive: !0
-                    }, r = !!S[e.cellType], i = !!e.cellType && !D[e.cellType];
+                    }, r = !!C[e.cellType], i = !!e.cellType && !D[e.cellType];
                     return (0, F.jsxs)(F.Fragment, {
                         children: [
                             (0, F.jsx)(n, {
@@ -6990,7 +6992,7 @@ let __tla = Promise.all([
                                 children: i && (0, F.jsx)(Ot, {
                                     variant: `compact`,
                                     ...t,
-                                    cellIcon: Ce[e.cellType]
+                                    cellIcon: Se[e.cellType]
                                 }, `event-compact`)
                             })
                         ]
@@ -7013,14 +7015,14 @@ let __tla = Promise.all([
                     },
                     freeReroll: $.shipType === `merchant` && !!$.merchantFreeReroll,
                     onRepair: (e, t, n)=>{
-                        Tn(n), M((n)=>ue(n, e, t));
+                        Tn(n), M((n)=>le(n, e, t));
                     },
                     onSetSail: ()=>{
                         for (let e of yt)Tn(50 + xt.indexOf(e));
                         Tn(70), M((e)=>{
                             let t = e;
-                            for (let e of yt)t = te(t, e);
-                            return ne(t);
+                            for (let e of yt)t = v(t, e);
+                            return te(t);
                         }), I([]);
                     }
                 }),
@@ -7399,7 +7401,7 @@ let __tla = Promise.all([
                                         alignItems: `center`,
                                         justifyContent: `center`
                                     },
-                                    children: (0, F.jsx)(v, {
+                                    children: (0, F.jsx)(y, {
                                         name: `anchor`,
                                         size: 22
                                     })
@@ -7423,7 +7425,7 @@ let __tla = Promise.all([
                                         alignItems: `center`,
                                         justifyContent: `center`
                                     },
-                                    children: (0, F.jsx)(v, {
+                                    children: (0, F.jsx)(y, {
                                         name: `swords`,
                                         size: 22
                                     })
@@ -7587,7 +7589,7 @@ let __tla = Promise.all([
                                                     gap: 5
                                                 },
                                                 children: [
-                                                    (0, F.jsx)(v, {
+                                                    (0, F.jsx)(y, {
                                                         name: `star`,
                                                         size: 12
                                                     }),
