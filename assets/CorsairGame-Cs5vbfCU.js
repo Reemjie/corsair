@@ -7,7 +7,7 @@ import { D as Ae, E as je, T as Me, _ as Ne, c as Pe, g as Fe, p as Ie, t as Le,
 import { a as ze, c as Be, o as Ve, r as A, s as He } from "./nftCatalog-DcptAutt.js";
 import { l as Ue, __tla as __tla_1 } from "./wallet-DyePPSDj.js";
 import { t as j } from "./rpc-BQNg8r_c.js";
-let Ke, Xt;
+let Bt, Ke, Xt;
 let __tla = Promise.all([
     (()=>{
         try {
@@ -2830,7 +2830,7 @@ let __tla = Promise.all([
             ]
         });
     }
-    async function Bt(e) {
+    Bt = async function(e) {
         try {
             if (typeof navigator < `u` && navigator.share) {
                 await navigator.share({
@@ -2840,7 +2840,7 @@ let __tla = Promise.all([
             }
         } catch  {}
         window.open(`https://x.com/intent/post?text=${encodeURIComponent(e)}`, `_blank`);
-    }
+    };
     function Vt({ status: e, onRetry: t }) {
         if (e.kind === `idle`) return null;
         if (e.kind === `local`) return (0, L.jsx)(V, {
@@ -7753,4 +7753,4 @@ let __tla = Promise.all([
         });
     };
 });
-export { Ke as n, Xt as t, __tla };
+export { Bt as n, Ke as r, Xt as t, __tla };
