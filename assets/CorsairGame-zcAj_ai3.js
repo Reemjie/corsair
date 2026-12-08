@@ -1,8 +1,8 @@
 import { a as e } from "./rolldown-runtime-Cyuzqnbw.js";
 import { i as t, n, r, t as i } from "./motion-wKhEcHeU.js";
 import { n as a } from "./walletApi-DYniPf4L.js";
-import { B as o, E as s, G as c, U as l, V as u, X as d, Z as f, q as ee, r as p, s as m, t as h, w as g } from "./anchor-BqVbbzN0.js";
-import { B as _, D as v, E as y, F as te, G as ne, H as re, I as ie, J as ae, K as b, L as oe, M as se, N as x, O as ce, P as S, R as le, T as ue, U as de, V as fe, W as pe, a as me, c as he, d as C, et as ge, f as _e, g as ve, h as w, i as ye, j as be, k as xe, l as T, m as Se, n as Ce, nt as we, o as Te, p as Ee, r as De, rt as Oe, s as ke, t as Ae, tt as E, u as D, y as je, z as Me } from "./ReplayScreen-DKeXGlw-.js";
+import { B as o, E as s, G as c, U as l, V as u, X as d, Z as f, q as ee, r as p, s as m, t as h, w as g } from "./anchor-BhFVfPgS.js";
+import { B as _, D as v, E as y, F as te, G as ne, H as re, I as ie, J as ae, K as b, L as oe, M as se, N as x, O as ce, P as S, R as le, T as ue, U as de, V as fe, W as pe, a as me, c as he, d as C, et as ge, f as _e, g as ve, h as w, i as ye, j as be, k as xe, l as T, m as Se, n as Ce, nt as we, o as Te, p as Ee, r as De, rt as Oe, s as ke, t as Ae, tt as E, u as D, y as je, z as Me } from "./ReplayScreen-D6kZ_WNB.js";
 import { D as Ne, E as Pe, T as Fe, _ as Ie, c as Le, g as Re, p as ze, t as Be, v as Ve, __tla as __tla_0 } from "./supabase-CVDwU4Rm.js";
 import { a as He, c as Ue, o as We, r as O, s as Ge } from "./nftCatalog-DcptAutt.js";
 import { l as Ke, __tla as __tla_1 } from "./wallet-DyePPSDj.js";
@@ -4706,6 +4706,16 @@ let __tla = Promise.all([
             j.stormDistance,
             j.gameOver,
             j.pirateDuel?.phase
+        ]), (0, A.useEffect)(()=>{
+            if (!(!O || !nt)) {
+                try {
+                    localStorage.setItem(p, `1`);
+                } catch  {}
+                rt(!1);
+            }
+        }, [
+            O,
+            nt
         ]);
         let Cn = ()=>{
             pt && (qe(pt.id), mt(null));
@@ -4970,16 +4980,7 @@ let __tla = Promise.all([
             vt(!0), setTimeout(()=>vt(!1), 400);
         }, qn = (e)=>{
             Un(e), setTimeout(()=>Un(null), 150);
-        }, $ = j, Jn = Math.min(100, (1 - $.stormDistance / 10) * 100), Yn = $.ship.hull <= 5 ? `#ee4444` : $.ship.hull <= 10 ? `#ee8844` : `#44cc88`, Xn = !$.escapeUsed && $.ship.upgrades.includes(`escape`) && $.event && $.event.choices[0].risk !== `safe`, Zn = O ? g(O.mission) : null, Qn = nt && O ? {
-            id: `orders`,
-            title: `ORDERS`,
-            text: [
-                `Sail Ahead, Port, or Starboard — this pin is the water.`,
-                `The pin asks: ${O.mission.brief}`,
-                `Claim charts the pin. Retreat leaves it uncharted.`
-            ].join(`
-`)
-        } : null, $n = et ? Ye($.log ?? ``) : null;
+        }, $ = j, Jn = Math.min(100, (1 - $.stormDistance / 10) * 100), Yn = $.ship.hull <= 5 ? `#ee4444` : $.ship.hull <= 10 ? `#ee8844` : `#44cc88`, Xn = !$.escapeUsed && $.ship.upgrades.includes(`escape`) && $.event && $.event.choices[0].risk !== `safe`, Zn = O ? g(O.mission) : null, Qn = et ? Ye($.log ?? ``) : null;
         (0, A.useEffect)(()=>{
             if (H || k || j.gameOver) return;
             let e = j.event?.cellType;
@@ -4990,11 +4991,11 @@ let __tla = Promise.all([
             H,
             k
         ]);
-        let er = (0, A.useRef)(new Set);
+        let $n = (0, A.useRef)(new Set);
         (0, A.useEffect)(()=>{
             if (!k || j.gameOver) return;
             let e = j.event?.cellType;
-            if (e !== `pirate` && e !== `storm` || er.current.has(e)) return;
+            if (e !== `pirate` && e !== `storm` || $n.current.has(e)) return;
             let t = {};
             try {
                 let e = JSON.parse(localStorage.getItem(`corsair-adventure-stings`) || `{}`);
@@ -5003,10 +5004,10 @@ let __tla = Promise.all([
                 t = {};
             }
             if (t[e]) {
-                er.current.add(e);
+                $n.current.add(e);
                 return;
             }
-            er.current.add(e), t[e] = !0;
+            $n.current.add(e), t[e] = !0;
             try {
                 localStorage.setItem(m, JSON.stringify(t));
             } catch  {}
@@ -5027,11 +5028,11 @@ let __tla = Promise.all([
             Y,
             U
         ]);
-        let tr = (0, A.useRef)(1);
+        let er = (0, A.useRef)(1);
         (0, A.useEffect)(()=>{
             let e = j.currentZone ?? 1;
-            if (e > tr.current) {
-                let t = tr.current, n = Oe[e], r = Oe[t]?.transitionText ?? [], i = r.length > 0 ? [
+            if (e > er.current) {
+                let t = er.current, n = Oe[e], r = Oe[t]?.transitionText ?? [], i = r.length > 0 ? [
                     ...r,
                     ``,
                     `You have entered:`,
@@ -5043,7 +5044,7 @@ let __tla = Promise.all([
                 H || (en({
                     lines: i,
                     zone: e
-                }), nn(0)), tr.current = e;
+                }), nn(0)), er.current = e;
             }
         }, [
             j.currentZone,
@@ -5082,7 +5083,7 @@ let __tla = Promise.all([
                     An((e)=>e || !0), X(null);
                 }, 2200);
                 else {
-                    let e = nr.current ? 8e3 : 0;
+                    let e = tr.current ? 8e3 : 0;
                     setTimeout(()=>{
                         Z(!1), X(`death`), jn.current = setTimeout(()=>{
                             An((e)=>e || !0), X(null);
@@ -5094,10 +5095,10 @@ let __tla = Promise.all([
             j.gameOver,
             U
         ]);
-        let nr = (0, A.useRef)(!1), rr = (0, A.useRef)(-99), ir = (0, A.useRef)(null);
+        let tr = (0, A.useRef)(!1), nr = (0, A.useRef)(-99), rr = (0, A.useRef)(null);
         (0, A.useEffect)(()=>{
-            H || j.log?.includes(`Tentacles rake the hull`) && (j.turn - rr.current < 3 || (rr.current = j.turn, ir.current && clearTimeout(ir.current), nr.current = !0, Z(!0), ir.current = setTimeout(()=>{
-                nr.current = !1, Z(!1);
+            H || j.log?.includes(`Tentacles rake the hull`) && (j.turn - nr.current < 3 || (nr.current = j.turn, rr.current && clearTimeout(rr.current), tr.current = !0, Z(!0), rr.current = setTimeout(()=>{
+                tr.current = !1, Z(!1);
             }, U ? 2e3 : 7200)));
         }, [
             j.log,
@@ -5105,13 +5106,13 @@ let __tla = Promise.all([
             U,
             H
         ]), (0, A.useEffect)(()=>{
-            H && (Y && Y !== `death` && (Mn.current.add(Y), X(null)), Y === `death` && (X(null), An(!0)), en(null), nr.current = !1, Z(!1));
+            H && (Y && Y !== `death` && (Mn.current.add(Y), X(null)), Y === `death` && (X(null), An(!0)), en(null), tr.current = !1, Z(!1));
         }, [
             H
         ]), (0, A.useEffect)(()=>{
             if (!Bn) return;
             let e = ()=>{
-                nr.current = !1, Z(!1);
+                tr.current = !1, Z(!1);
             };
             return window.addEventListener(`mousedown`, e), window.addEventListener(`keydown`, e), window.addEventListener(`touchstart`, e), ()=>{
                 window.removeEventListener(`mousedown`, e), window.removeEventListener(`keydown`, e), window.removeEventListener(`touchstart`, e);
@@ -5129,7 +5130,7 @@ let __tla = Promise.all([
             let e = (e)=>{
                 if (j.gameOver || j.event || j.pirateDuel || j.showPort) return;
                 let t = e.target;
-                t && (t.tagName === `INPUT` || t.tagName === `TEXTAREA`) || ((e.key === `ArrowLeft` || e.code === `KeyA`) && or(-1, 0), (e.key === `ArrowUp` || e.code === `KeyW`) && or(0, -1), (e.key === `ArrowRight` || e.code === `KeyD`) && or(1, 0));
+                t && (t.tagName === `INPUT` || t.tagName === `TEXTAREA`) || ((e.key === `ArrowLeft` || e.code === `KeyA`) && ar(-1, 0), (e.key === `ArrowUp` || e.code === `KeyW`) && ar(0, -1), (e.key === `ArrowRight` || e.code === `KeyD`) && ar(1, 0));
             };
             return window.addEventListener(`keydown`, e), ()=>window.removeEventListener(`keydown`, e);
         }, [
@@ -5139,7 +5140,7 @@ let __tla = Promise.all([
             j.showPort,
             j.turn
         ]);
-        let ar = async (e, t)=>{
+        let ir = async (e, t)=>{
             if (!j.fairFog || !mn.current) {
                 Tn(e), M(t);
                 return;
@@ -5170,25 +5171,25 @@ let __tla = Promise.all([
                     gn.current = !1;
                 }
             }
-        }, or = (e, t)=>{
-            N || Ze || ar(e === -1 ? 0 : e === 1 ? 2 : 1, (n)=>oe(n, e, t));
-        }, sr = (e)=>{
-            N || Ze || (Y && Y !== `death` && (Mn.current.add(Y), X(null)), ar(10 + e, (t)=>{
+        }, ar = (e, t)=>{
+            N || Ze || ir(e === -1 ? 0 : e === 1 ? 2 : 1, (n)=>oe(n, e, t));
+        }, or = (e)=>{
+            N || Ze || (Y && Y !== `death` && (Mn.current.add(Y), X(null)), ir(10 + e, (t)=>{
                 let n = _(t, e);
                 return n.ship.hull < t.ship.hull && Kn(), n;
             }));
-        }, cr = (e)=>{
+        }, sr = (e)=>{
             N || Ze || hn.current || (hn.current = !0, window.setTimeout(()=>{
                 hn.current = !1;
-            }, 280), ar(80 + e, (t)=>{
+            }, 280), ir(80 + e, (t)=>{
                 let n = fe(t, e);
                 return n.ship.hull < t.ship.hull && Kn(), n;
             }));
-        }, lr = ()=>{
-            Y && Y !== `death` && (Mn.current.add(Y), X(null)), ar(20, (e)=>re(e));
-        }, ur = (e)=>{
-            ar(e === `hull` ? 30 : e === `weapon` ? 31 : 32, (t)=>pe(t, e));
-        }, dr = async ()=>{
+        }, cr = ()=>{
+            Y && Y !== `death` && (Mn.current.add(Y), X(null)), ir(20, (e)=>re(e));
+        }, lr = (e)=>{
+            ir(e === `hull` ? 30 : e === `weapon` ? 31 : 32, (t)=>pe(t, e));
+        }, ur = async ()=>{
             if (e) {
                 bn(!0), vn(!1);
                 let t = await Ve(e);
@@ -5219,23 +5220,23 @@ let __tla = Promise.all([
             q.current = [], J.current = [], En.current = 0, K.current = crypto.randomUUID(), Ut.current = !1, Pt(!1), R({
                 kind: `idle`
             }), Ht(!1), z([]), $t([]), M(t);
-        }, fr = (0, A.useRef)(null);
+        }, dr = (0, A.useRef)(null);
         (0, A.useEffect)(()=>{
             let e = !1, t = ()=>{
                 if (e) return;
                 e = !0;
                 let n = new Audio(`/sounds/ambient.mp3`);
-                n.loop = !0, n.volume = .4, n.muted = it(), n.play().catch(()=>{}), fr.current = n, window.removeEventListener(`pointerdown`, t), window.removeEventListener(`keydown`, t);
+                n.loop = !0, n.volume = .4, n.muted = it(), n.play().catch(()=>{}), dr.current = n, window.removeEventListener(`pointerdown`, t), window.removeEventListener(`keydown`, t);
             };
             return window.addEventListener(`pointerdown`, t, {
                 once: !0
             }), window.addEventListener(`keydown`, t, {
                 once: !0
             }), ()=>{
-                window.removeEventListener(`pointerdown`, t), window.removeEventListener(`keydown`, t), fr.current && (fr.current.pause(), fr.current.currentTime = 0);
+                window.removeEventListener(`pointerdown`, t), window.removeEventListener(`keydown`, t), dr.current && (dr.current.pause(), dr.current.currentTime = 0);
             };
         }, []), (0, A.useEffect)(()=>{
-            fr.current && (fr.current.muted = V), $e(V), at(V);
+            dr.current && (dr.current.muted = V), $e(V), at(V);
         }, [
             V
         ]), (0, A.useEffect)(()=>{
@@ -5243,7 +5244,7 @@ let __tla = Promise.all([
         }, [
             H
         ]);
-        let pr = ()=>cn((e)=>!e), mr = ()=>ln((e)=>!e), hr = (0, A.useRef)({
+        let fr = ()=>cn((e)=>!e), pr = ()=>ln((e)=>!e), mr = (0, A.useRef)({
             gold: j.ship.gold,
             hull: j.ship.hull,
             zone: j.currentZone ?? 1,
@@ -5253,14 +5254,14 @@ let __tla = Promise.all([
             storm: j.stormDistance
         });
         return (0, A.useEffect)(()=>{
-            let e = hr.current, t = !!j.log?.includes(`Tentacles rake`);
+            let e = mr.current, t = !!j.log?.includes(`Tentacles rake`);
             if (j.gameOver && !e.over) P(`death`);
             else if (!j.gameOver) {
                 j.ship.gold > e.gold && P(`gold`), j.ship.gold < e.gold && j.showPort && P(`buy`), t ? P(`hunter_attack`) : j.ship.hull < e.hull && P(`damage`), (j.currentZone ?? 1) !== e.zone && P(`zone`), (j.scoreMultiplier ?? 1) > e.mult && P(`streak`);
                 let n = j.hunter?.mode ?? ``;
                 n !== e.hmode && (n === `stalking` || n === `frenzy`) && P(`hunter_near`), j.stormDistance < e.storm && j.stormDistance <= 4 && j.stormDistance > 0 && (P(`thunder`), Kn());
             }
-            hr.current = {
+            mr.current = {
                 gold: j.ship.gold,
                 hull: j.ship.hull,
                 zone: j.currentZone ?? 1,
@@ -5699,7 +5700,7 @@ let __tla = Promise.all([
                                     ]
                                 }),
                                 (0, F.jsx)(`button`, {
-                                    onClick: pr,
+                                    onClick: fr,
                                     "aria-label": V ? `Unmute sound` : `Mute sound`,
                                     title: V ? `Unmute sound` : `Mute sound`,
                                     style: {
@@ -5718,7 +5719,7 @@ let __tla = Promise.all([
                                     children: V ? `MUTE` : U ? `SND` : `SOUND`
                                 }),
                                 (0, F.jsx)(`button`, {
-                                    onClick: mr,
+                                    onClick: pr,
                                     "aria-label": H ? `Play cinematics` : `Skip cinematics`,
                                     title: H ? `Cinematics off — click to restore` : `Skip scene / portal / death videos`,
                                     style: {
@@ -6392,11 +6393,11 @@ let __tla = Promise.all([
                             lurch: Rn,
                             onboard: pt,
                             onDismissOnboard: Cn,
-                            coach: Qn,
+                            coach: null,
                             onDismissCoach: wn,
                             placeLine: Zn,
                             scoreNote: k ? `THIS SAIL` : null,
-                            onMove: or
+                            onMove: ar
                         }),
                         (0, F.jsxs)(`div`, {
                             style: {
@@ -6960,7 +6961,7 @@ let __tla = Promise.all([
                             isMobile: U,
                             log: $.log,
                             notoriety: $.notoriety ?? 0,
-                            onAction: cr
+                            onAction: sr
                         })
                     }, `pirate-duel`)
                 }),
@@ -6975,9 +6976,9 @@ let __tla = Promise.all([
                         upgrades: $.ship.upgrades,
                         onboard: pt,
                         onDismissOnboard: Cn,
-                        onChoose: sr,
+                        onChoose: or,
                         canEscape: !!Xn,
-                        onSkip: lr,
+                        onSkip: cr,
                         interactive: !0
                     }, r = !!C[e.cellType], i = !!e.cellType && !D[e.cellType];
                     return (0, F.jsxs)(F.Fragment, {
@@ -7011,7 +7012,7 @@ let __tla = Promise.all([
                     setCart: I,
                     onboard: pt,
                     onDismissOnboard: Cn,
-                    onUpgradeComponent: ur,
+                    onUpgradeComponent: lr,
                     onReroll: ()=>{
                         Tn(40), M((e)=>Me(e));
                     },
@@ -7113,15 +7114,23 @@ let __tla = Promise.all([
                                 })
                             ]
                         }),
-                        !U && (0, F.jsx)(`div`, {
+                        (0, F.jsxs)(`div`, {
                             style: {
                                 fontFamily: `'IM Fell English', cursive`,
-                                fontSize: 14,
+                                fontSize: U ? 12 : 14,
                                 fontStyle: `italic`,
                                 color: `rgba(255,255,255,0.75)`,
-                                marginTop: 6
+                                marginTop: U ? 4 : 6,
+                                lineHeight: 1.25,
+                                display: `-webkit-box`,
+                                WebkitLineClamp: U ? 2 : 3,
+                                WebkitBoxOrient: `vertical`,
+                                overflow: `hidden`
                             },
-                            children: O.mission.brief
+                            children: [
+                                O.mission.brief,
+                                U ? ` · Retreat leaves the pin uncharted.` : ``
+                            ]
                         })
                     ]
                 }),
@@ -7211,7 +7220,7 @@ let __tla = Promise.all([
                     }, `adv-claim`)
                 }),
                 (0, F.jsx)(n, {
-                    children: O && et && $n && !N && !Ze && (0, F.jsx)(i.div, {
+                    children: O && et && Qn && !N && !Ze && (0, F.jsx)(i.div, {
                         initial: {
                             opacity: 0
                         },
@@ -7253,7 +7262,7 @@ let __tla = Promise.all([
                                     },
                                     children: [
                                         `SUNK BY `,
-                                        $n.name.toUpperCase()
+                                        Qn.name.toUpperCase()
                                     ]
                                 }),
                                 (0, F.jsx)(`div`, {
@@ -7274,7 +7283,7 @@ let __tla = Promise.all([
                                         marginBottom: 8,
                                         lineHeight: 1.45
                                     },
-                                    children: $n.tip
+                                    children: Qn.tip
                                 }),
                                 (0, F.jsxs)(`div`, {
                                     style: {
@@ -7339,7 +7348,7 @@ let __tla = Promise.all([
                     rangMois: Nn,
                     harborDown: _n,
                     restarting: yn,
-                    onRestart: dr,
+                    onRestart: ur,
                     onHome: s,
                     onWatchReplay: q.current.length > 0 ? ()=>{
                         gt({
@@ -7368,7 +7377,7 @@ let __tla = Promise.all([
                     isMobile: U,
                     muted: V,
                     onClose: ()=>{
-                        nr.current = !1, Z(!1);
+                        tr.current = !1, Z(!1);
                     }
                 }),
                 U && (0, F.jsxs)(F.Fragment, {
