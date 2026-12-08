@@ -23135,7 +23135,7 @@ void main() {
                             hold: L.hold,
                             crew: L.crew
                         }, c = {
-                            flex: `1 1 auto`,
+                            flex: `1 1 0%`,
                             minHeight: 0,
                             overflow: `hidden`
                         }, u = (0, k.jsx)(Bf, {
@@ -23267,11 +23267,11 @@ void main() {
                                                             children: [
                                                                 (0, k.jsx)(`div`, {
                                                                     style: {
-                                                                        ...c,
+                                                                        flex: `1 1 0%`,
+                                                                        minHeight: 0,
                                                                         display: `flex`,
                                                                         flexDirection: `column`,
                                                                         overflow: h ? `auto` : void 0,
-                                                                        minHeight: 0,
                                                                         paddingBottom: h ? 4 : void 0,
                                                                         WebkitOverflowScrolling: h ? `touch` : void 0
                                                                     },
@@ -23388,12 +23388,12 @@ void main() {
                                                             children: [
                                                                 (0, k.jsx)(`div`, {
                                                                     style: {
-                                                                        ...c,
+                                                                        flex: `1 1 0%`,
+                                                                        minHeight: 0,
                                                                         display: `flex`,
                                                                         flexDirection: `column`,
                                                                         gap: 3,
                                                                         overflow: h ? `auto` : void 0,
-                                                                        minHeight: 0,
                                                                         WebkitOverflowScrolling: h ? `touch` : void 0
                                                                     },
                                                                     children: e.map((e)=>{
