@@ -1,9 +1,9 @@
 import { a as e } from "./rolldown-runtime-Cyuzqnbw.js";
 import { i as t, r as n, t as r } from "./motion-wKhEcHeU.js";
 import { n as i } from "./walletApi-DYniPf4L.js";
-import { A as a, C as o, D as s, F as c, G as l, I as u, L as d, M as f, N as p, O as m, P as h, S as g, T as _, _ as v, a as y, b, c as x, d as S, f as C, g as w, h as T, i as E, j as D, k as O, l as k, m as A, n as j, o as ee, p as M, r as te, s as ne, u as re, v as ie, x as ae, y as oe } from "./anchor-BhFVfPgS.js";
-import { n as se, r as ce, t as le, __tla as __tla_0 } from "./CorsairGame-zcAj_ai3.js";
-let Vp;
+import { A as a, C as o, D as s, F as c, G as l, I as u, L as d, M as f, N as p, O as m, P as h, S as g, T as _, _ as v, a as y, b, c as x, d as S, f as C, g as w, h as T, i as E, j as D, k as O, l as k, m as A, n as j, o as ee, p as M, r as te, s as ne, u as re, v as ie, x as ae, y as oe } from "./anchor-SqSjlgs8.js";
+import { n as se, r as ce, t as le, __tla as __tla_0 } from "./CorsairGame-BrlccDXk.js";
+let Hp;
 let __tla = Promise.all([
     (()=>{
         try {
@@ -20450,11 +20450,11 @@ void main() {
             hook: `Steady nerves`
         }
     ], Pf = {
-        hull: 20,
-        guns: 15,
-        sails: 15,
-        hold: 12,
-        crew: 8
+        hull: 26,
+        guns: 20,
+        sails: 20,
+        hold: 16,
+        crew: 11
     }, Ff = [
         {
             id: `iron_keel`,
@@ -20465,8 +20465,8 @@ void main() {
             ],
             cons: [],
             craft: {
-                wood: 55,
-                gold: 28
+                wood: 70,
+                gold: 36
             }
         },
         {
@@ -20478,9 +20478,9 @@ void main() {
             ],
             cons: [],
             craft: {
-                canvas: 40,
-                bone: 30,
-                gold: 50
+                canvas: 50,
+                bone: 38,
+                gold: 65
             }
         },
         {
@@ -20488,15 +20488,15 @@ void main() {
             name: `Greed Keel`,
             slot: `keel`,
             pros: [
-                `Clear loot ×1.2`
+                `Clear loot ×1.15`
             ],
             cons: [
                 `Heavier fail tax`
             ],
             craft: {
-                wood: 60,
-                powder: 40,
-                gold: 60
+                wood: 75,
+                powder: 50,
+                gold: 75
             }
         },
         {
@@ -20508,9 +20508,9 @@ void main() {
             ],
             cons: [],
             craft: {
-                powder: 40,
-                wood: 25,
-                gold: 28
+                powder: 52,
+                wood: 32,
+                gold: 36
             }
         },
         {
@@ -20522,9 +20522,9 @@ void main() {
             ],
             cons: [],
             craft: {
-                wood: 32,
-                bone: 16,
-                gold: 25
+                wood: 30,
+                bone: 18,
+                gold: 28
             }
         },
         {
@@ -20536,8 +20536,8 @@ void main() {
             ],
             cons: [],
             craft: {
-                powder: 55,
-                gold: 20
+                powder: 70,
+                gold: 28
             }
         },
         {
@@ -20549,9 +20549,9 @@ void main() {
             ],
             cons: [],
             craft: {
-                canvas: 28,
-                wood: 12,
-                gold: 18
+                canvas: 32,
+                wood: 14,
+                gold: 22
             }
         },
         {
@@ -20563,9 +20563,9 @@ void main() {
             ],
             cons: [],
             craft: {
-                canvas: 35,
-                bone: 12,
-                gold: 25
+                canvas: 42,
+                bone: 16,
+                gold: 32
             }
         },
         {
@@ -20577,8 +20577,8 @@ void main() {
             ],
             cons: [],
             craft: {
-                canvas: 40,
-                gold: 30
+                canvas: 48,
+                gold: 38
             }
         },
         {
@@ -20586,12 +20586,12 @@ void main() {
             name: `Deep Hold`,
             slot: `cargo`,
             pros: [
-                `Victory gold +20%`
+                `Victory gold +15%`
             ],
             cons: [],
             craft: {
-                wood: 55,
-                gold: 30
+                wood: 68,
+                gold: 38
             }
         },
         {
@@ -20603,9 +20603,9 @@ void main() {
             ],
             cons: [],
             craft: {
-                wood: 30,
-                bone: 18,
-                gold: 35
+                wood: 38,
+                bone: 22,
+                gold: 42
             }
         },
         {
@@ -20617,9 +20617,9 @@ void main() {
             ],
             cons: [],
             craft: {
-                bone: 28,
-                canvas: 20,
-                gold: 30
+                bone: 36,
+                canvas: 26,
+                gold: 38
             }
         },
         {
@@ -20631,9 +20631,9 @@ void main() {
             ],
             cons: [],
             craft: {
-                bone: 50,
-                powder: 40,
-                gold: 80
+                bone: 65,
+                powder: 50,
+                gold: 100
             }
         },
         {
@@ -20645,9 +20645,9 @@ void main() {
             ],
             cons: [],
             craft: {
-                canvas: 55,
-                bone: 20,
-                gold: 45
+                canvas: 70,
+                bone: 28,
+                gold: 58
             }
         },
         {
@@ -20655,13 +20655,13 @@ void main() {
             name: `Ossuary Hold`,
             slot: `cargo`,
             pros: [
-                `Victory gold +35%`
+                `Victory gold +25%`
             ],
             cons: [],
             craft: {
-                bone: 45,
-                wood: 40,
-                gold: 50
+                bone: 58,
+                wood: 50,
+                gold: 65
             }
         },
         {
@@ -20673,9 +20673,9 @@ void main() {
             ],
             cons: [],
             craft: {
-                powder: 70,
-                wood: 35,
-                gold: 55
+                powder: 90,
+                wood: 45,
+                gold: 70
             }
         },
         {
@@ -20687,9 +20687,9 @@ void main() {
             ],
             cons: [],
             craft: {
-                canvas: 50,
-                bone: 25,
-                gold: 40
+                canvas: 65,
+                bone: 32,
+                gold: 52
             }
         },
         {
@@ -20701,9 +20701,9 @@ void main() {
             ],
             cons: [],
             craft: {
-                wood: 80,
-                bone: 35,
-                gold: 70
+                wood: 100,
+                bone: 45,
+                gold: 90
             }
         },
         {
@@ -20715,9 +20715,9 @@ void main() {
             ],
             cons: [],
             craft: {
-                bone: 70,
-                powder: 55,
-                gold: 120
+                bone: 90,
+                powder: 70,
+                gold: 150
             }
         }
     ], If = p(), Lf = O().map((e)=>({
@@ -21314,45 +21314,45 @@ void main() {
         canvas: 5,
         bone: 8,
         gold: 25
-    }, ap = 20, op = 3, sp = y, cp = [
+    }, ap = 16, op = 26, sp = 3, cp = y, lp = [
         ee,
         `corsair-adventure-v5`,
         `corsair-adventure-proto-v4`,
         `corsair-adventure-proto-v3`,
         `corsair-adventure-proto-v2`,
         `corsair-adventure-proto-v1`
-    ], lp = [
+    ], up = [
         `swift_sheets`,
         `deep_hold`,
         `boarding_hooks`
-    ], up = [
+    ], dp = [
         `wood`,
         `powder`,
         `canvas`,
         `bone`,
         `gold`
     ];
-    function dp(e = new Date) {
+    function fp(e = new Date) {
         return `${e.getFullYear()}-${String(e.getMonth() + 1).padStart(2, `0`)}-${String(e.getDate()).padStart(2, `0`)}`;
     }
-    function fp(e) {
+    function pp(e) {
         let t = /^(\d{4})-(\d{2})-(\d{2})$/.exec(e);
         if (!t) return null;
         let n = Number(t[1]), r = Number(t[2]), i = Number(t[3]), a = Date.UTC(n, r - 1, i), o = new Date(a);
         return o.getUTCFullYear() !== n || o.getUTCMonth() !== r - 1 || o.getUTCDate() !== i ? null : a;
     }
-    function pp(e, t) {
-        let n = fp(e), r = fp(t);
+    function mp(e, t) {
+        let n = pp(e), r = pp(t);
         return n == null || r == null ? null : Math.round((r - n) / 864e5);
     }
-    function mp(e, t, n = dp()) {
+    function hp(e, t, n = fp()) {
         let r = Number.isFinite(e) ? Math.max(0, Math.floor(e)) : 0;
         if (t === n) return {
             voyageStreak: r > 0 ? r : 1,
             lastVoyageDate: n,
             bumped: r <= 0
         };
-        if (t && pp(t, n) === 1) {
+        if (t && mp(t, n) === 1) {
             let e = Math.min(9999, r + 1);
             return {
                 voyageStreak: e,
@@ -21366,55 +21366,55 @@ void main() {
             bumped: !0
         };
     }
-    function hp(e, t, n = dp()) {
+    function gp(e, t, n = fp()) {
         let r = Number.isFinite(e) ? Math.max(0, Math.floor(e)) : 0;
         if (!t || r <= 0) return 0;
         if (t === n) return r;
-        let i = pp(t, n);
+        let i = mp(t, n);
         return i === 1 ? r : i != null && i > 1 ? 0 : r;
     }
-    function gp(e) {
+    function _p(e) {
         return 1 + Math.min(.25, (Number.isFinite(e) ? Math.max(0, Math.floor(e)) : 0) * .05);
     }
-    function _p(e) {
-        let t = Math.round((gp(e) - 1) * 100);
+    function vp(e) {
+        let t = Math.round((_p(e) - 1) * 100);
         return t > 0 ? `+${t}% loot` : `no tide yet`;
     }
-    function vp(e, t) {
-        let n = gp(t);
+    function yp(e, t) {
+        let n = _p(t);
         if (n <= 1) return e;
         let r = {
             ...e
         };
-        for (let t of up){
+        for (let t of dp){
             let i = e[t] ?? 0;
             i <= 0 || (r[t] = Math.max(i, Math.floor(i * n)));
         }
         return r;
     }
-    function yp(e) {
+    function bp(e) {
         return e < 2 ? 0 : 5 * Math.min(Math.floor(e), 5);
     }
-    function bp(e) {
+    function xp(e) {
         let t = [
-            _p(e)
-        ], n = yp(e);
+            vp(e)
+        ], n = bp(e);
         return n > 0 && t.push(`dawn +${n}`), e >= 4 && t.push(`+1 sail at dawn`), e >= 3 && t.push(`raises −10% gold`), t.join(` · `);
     }
-    function xp(e, t) {
+    function Sp(e, t) {
         if (e <= 0) return `Voyage streak starts when a sail comes home`;
-        let n = yp(e), r = [
+        let n = bp(e), r = [
             `Voyage ${e}`,
-            _p(e),
+            vp(e),
             n > 0 ? `dawn gift +${n} wood & gold` : `dawn gift at voyage 2`,
             e >= 4 ? t ? `curse holds the extra sail` : `+1 sail at dawn` : `extra sail at voyage 4`
         ];
         return e >= 3 && r.push(`raises −10% gold`), r.join(` · `);
     }
-    function Sp(e, t) {
+    function Cp(e, t) {
         return t < 3 || e <= 0 ? e : Math.max(1, Math.floor(e * .9));
     }
-    var Cp = {
+    var wp = {
         1: {
             title: `First Lanterns`,
             promise: `Dog Bay. Calm Bay → Lantern Reach. Yard opens after the first claim.`,
@@ -21441,16 +21441,16 @@ void main() {
             unlockThrough: 18
         }
     };
-    function wp(e, t, n) {
+    function Tp(e, t, n) {
         for(let r = t; r <= n; r++)if (!e.includes(r)) return r;
         return n;
     }
-    function Tp(e, t = []) {
+    function Ep(e, t = []) {
         if (t.includes(k)) {
             if (!t.includes(S)) return {
                 title: `Myth Waters`,
                 promise: `Beyond the Meridian. Black Ledger → Tide Remembers.`,
-                unlockThrough: wp(t, re, S)
+                unlockThrough: Tp(t, re, S)
             };
             let n = [
                 {
@@ -21474,24 +21474,24 @@ void main() {
         return t.includes(j) ? {
             title: `Gale Meridian`,
             promise: `Beyond the Crown path. Ten waters of gale.`,
-            unlockThrough: wp(t, 49, k)
+            unlockThrough: Tp(t, 49, k)
         } : t.includes(M) ? {
             title: `Ivory Dark`,
             promise: `Ivory Gulf. Two wakes, then the Crown.`,
-            unlockThrough: wp(t, 39, j)
+            unlockThrough: Tp(t, 39, j)
         } : t.includes(A) ? {
             title: `Race Current`,
             promise: `Shadow Race. Darker than the shelf.`,
-            unlockThrough: wp(t, 29, M)
+            unlockThrough: Tp(t, 29, M)
         } : t.includes(C) ? {
             title: `Siren Song`,
             promise: `Siren Bank. Outer water · the Leviathan waits.`,
-            unlockThrough: wp(t, 19, A)
+            unlockThrough: Tp(t, 19, A)
         } : t.includes(x) ? {
             title: `Iron Roadstead`,
             promise: `Iron Roadstead. From the Fort to the Frigate.`,
-            unlockThrough: wp(t, 9, C)
-        } : Cp[e] ? Cp[e] : e >= 5 ? {
+            unlockThrough: Tp(t, 9, C)
+        } : wp[e] ? wp[e] : e >= 5 ? {
             title: `The bay closes`,
             promise: `Finish Dog Mouth — Iron Roadstead opens after.`,
             unlockThrough: x
@@ -21501,31 +21501,31 @@ void main() {
             unlockThrough: Math.min(x, 2 + e)
         };
     }
-    function Ep(e, t = []) {
-        let n = T.filter((e)=>t.includes(e)).length;
-        return n >= 5 ? 36 : n >= 4 ? 32 : n >= 3 ? 26 : n >= 2 ? 22 : n >= 1 ? 18 : t.includes(1) ? e <= 1 ? 4 : e <= 2 ? 7 : e <= 3 ? 10 : e <= 4 ? 12 : e <= 5 ? 14 : ap : 2;
+    function Dp(e, t = []) {
+        let n = t.length, r = T.filter((e)=>t.includes(e)).length;
+        return t.includes(1) ? r === 0 ? n <= 1 ? 4 : n <= 3 ? 6 : n <= 5 ? 8 : 10 : r === 1 ? 13 : r === 2 ? 17 : r === 3 ? 21 : r === 4 ? op : 30 : 2;
     }
-    function Dp(e, t) {
+    function Op(e, t) {
         let n = If.find((t)=>t.id === e);
         return n ? n.unlockAfter == null ? !0 : t.includes(n.unlockAfter) : !1;
     }
-    function Op(e) {
+    function kp(e) {
         let t = (t)=>t.needs.length === 0 ? !0 : Rf.has(t.id) ? t.needs.some((t)=>e.includes(t)) : t.needs.every((t)=>e.includes(t));
         return [
-            ...Vf.filter((n)=>!e.includes(n.id) && Dp(n.place, e) && t(n))
+            ...Vf.filter((n)=>!e.includes(n.id) && Op(n.place, e) && t(n))
         ].sort((e, t)=>e.id - t.id)[0] ?? null;
     }
-    function kp(e, t) {
-        return Tp(e, t).unlockThrough;
+    function Ap(e, t) {
+        return Ep(e, t).unlockThrough;
     }
-    function Ap(e) {
+    function jp(e) {
         try {
             e && b(e);
-            let t = w(e), n = localStorage.getItem(t) ?? (e ? localStorage.getItem(sp) ?? null : localStorage.getItem(sp) ?? cp.map((e)=>localStorage.getItem(e)).find(Boolean) ?? null);
+            let t = w(e), n = localStorage.getItem(t) ?? (e ? localStorage.getItem(cp) ?? null : localStorage.getItem(cp) ?? lp.map((e)=>localStorage.getItem(e)).find(Boolean) ?? null);
             if (!n) return null;
             let r = JSON.parse(n);
             if (!r || typeof r != `object` || typeof r.day != `number` || !r.axes || !r.stock) return null;
-            let i = jp(), a = (e, t, n, r)=>Math.min(n, Math.max(t, typeof e == `number` && Number.isFinite(e) ? Math.floor(e) : r)), o = (Array.isArray(r.cleared) ? r.cleared : []).filter((e)=>typeof e == `number` && Number.isInteger(e)), s = o.some((e)=>!Lf.some((t)=>t.id === e)) ? D(o) : o, c = [
+            let i = Mp(), a = (e, t, n, r)=>Math.min(n, Math.max(t, typeof e == `number` && Number.isFinite(e) ? Math.floor(e) : r)), o = (Array.isArray(r.cleared) ? r.cleared : []).filter((e)=>typeof e == `number` && Number.isInteger(e)), s = o.some((e)=>!Lf.some((t)=>t.id === e)) ? D(o) : o, c = [
                 ...new Set(s.filter((e)=>e >= 1 && e <= E))
             ].sort((e, t)=>e - t), l = [];
             {
@@ -21537,7 +21537,7 @@ void main() {
                     (n.needs.length === 0 || (r ? n.needs.some((t)=>e.has(t)) : n.needs.every((t)=>e.has(t)))) && (e.add(t), l.push(t));
                 }
             }
-            let u = 5 + If.filter((e)=>Dp(e.id, l)).length, d = [
+            let u = 5 + If.filter((e)=>Op(e.id, l)).length, d = [
                 `hull`,
                 `guns`,
                 `sails`,
@@ -21553,18 +21553,18 @@ void main() {
             Object.keys(i.stock).forEach((e)=>{
                 m[e] = a(r.stock?.[e], 0, p, i.stock[e]);
             });
-            let h = new Set(Ff.map((e)=>e.id)), g = new Set(lp);
+            let h = new Set(Ff.map((e)=>e.id)), g = new Set(up);
             for (let e of l){
                 let t = ae(e).plan;
                 t && h.has(t) && g.add(t), e === 18 && g.add(`ghost_keel`);
             }
             let _ = (Array.isArray(r.plans) ? r.plans : i.plans).filter((e)=>typeof e == `string` && g.has(e)), v = _.length > 0 || Array.isArray(r.plans) && r.plans.length === 0 ? [
                 ...new Set([
-                    ...lp,
+                    ...up,
                     ..._
                 ])
             ] : [
-                ...lp
+                ...up
             ], y = (Array.isArray(r.crafted) ? r.crafted : []).filter((e)=>typeof e == `string` && v.includes(e)), x = {}, S = r.equipped && typeof r.equipped == `object` ? r.equipped : {};
             for (let e of Hf){
                 let t = S[e.id];
@@ -21578,7 +21578,7 @@ void main() {
                 sailsLeft: a(r.sailsLeft, 0, 4, i.sailsLeft),
                 streak: a(r.streak, 1, 999, i.streak),
                 voyageStreak: a(r.voyageStreak, 0, 9999, 0),
-                lastVoyageDate: typeof r.lastVoyageDate == `string` && fp(r.lastVoyageDate) != null ? r.lastVoyageDate : null,
+                lastVoyageDate: typeof r.lastVoyageDate == `string` && pp(r.lastVoyageDate) != null ? r.lastVoyageDate : null,
                 axes: f,
                 stock: m,
                 plans: v,
@@ -21592,10 +21592,10 @@ void main() {
             return null;
         }
     }
-    function jp() {
+    function Mp() {
         return {
             day: 1,
-            sailsLeft: op,
+            sailsLeft: sp,
             streak: 1,
             axes: {
                 hull: 1,
@@ -21608,7 +21608,7 @@ void main() {
                 ...ip
             },
             plans: [
-                ...lp
+                ...up
             ],
             crafted: [],
             equipped: {},
@@ -21619,19 +21619,19 @@ void main() {
             lastVoyageDate: null
         };
     }
-    var Mp = {
+    var Np = {
         border: `1px solid rgba(196,154,90,0.34)`,
         background: `linear-gradient(180deg, rgba(48,32,18,0.78), rgba(20,12,8,0.82))`,
         boxShadow: `inset 0 1px 0 rgba(255,220,160,0.08)`
     };
-    function Np(e, t, n = 0) {
+    function Pp(e, t, n = 0) {
         return {
             res: Nf.find((t)=>t.id === e).res,
             amount: Pf[e] * t,
-            gold: Sp(5 * t, n)
+            gold: Cp(8 * t, n)
         };
     }
-    function Pp(e, t, n, r, i) {
+    function Fp(e, t, n, r, i) {
         return {
             axes: e,
             equipped: t,
@@ -21640,14 +21640,14 @@ void main() {
             hasKeelFit: i
         };
     }
-    function Fp(e, t, n, r, i, a) {
+    function Ip(e, t, n, r, i, a) {
         let o = f(e.id);
-        return o ? u(o.gate, Pp(t, r, n, i, a)) : null;
+        return o ? u(o.gate, Fp(t, r, n, i, a)) : null;
     }
-    function Ip(e) {
+    function Lp(e) {
         return o(e ? Nf.find((t)=>t.id === e).res : null);
     }
-    function Lp(e, t) {
+    function Rp(e, t) {
         if (t <= 0) return e;
         let n = 1 + t * .2, r = {};
         return Object.keys(e).forEach((t)=>{
@@ -21655,13 +21655,13 @@ void main() {
             i && (r[t] = Math.round(i * n));
         }), r;
     }
-    function Rp(e) {
+    function zp(e) {
         return Hf.flatMap((t)=>e[t.id] ?? []);
     }
-    function zp(e, t) {
+    function Bp(e, t) {
         return Object.keys(t).every((n)=>e[n] >= (t[n] ?? 0));
     }
-    function Bp(e, t) {
+    function Vp(e, t) {
         let n = {
             ...e
         };
@@ -21669,11 +21669,11 @@ void main() {
             n[e] -= t[e] ?? 0;
         }), n;
     }
-    Vp = function({ onClose: e }) {
+    Hp = function({ onClose: e }) {
         let { address: t } = i(), n = (0, N.useMemo)(()=>typeof window > `u` ? !1 : new URLSearchParams(window.location.search).has(`rich`), []), r = (0, N.useMemo)(()=>n ? {
-                ...jp(),
+                ...Mp(),
                 day: 18,
-                sailsLeft: op,
+                sailsLeft: sp,
                 streak: 1,
                 patrolsToday: 0,
                 axes: {
@@ -21691,31 +21691,31 @@ void main() {
                     gold: 5e3
                 },
                 plans: [
-                    ...lp
+                    ...up
                 ],
                 crafted: [],
                 equipped: {},
                 cleared: [],
                 curse: 0
-            } : Ap(t) ?? jp(), [
+            } : jp(t) ?? Mp(), [
             n
         ]), [a, o] = (0, N.useState)(()=>typeof window < `u` && l()), [u, p] = (0, N.useState)(!1);
         (0, N.useEffect)(()=>{
             let e = ()=>o(l());
             return window.addEventListener(`resize`, e), ()=>window.removeEventListener(`resize`, e);
         }, []);
-        let [m, y] = (0, N.useState)(n ? `ship` : `map`), [E, D] = (0, N.useState)(r.day), [O, ee] = (0, N.useState)(r.sailsLeft), [se, ue] = (0, N.useState)(r.streak ?? 1), [de, fe] = (0, N.useState)(r.voyageStreak ?? 0), [me, he] = (0, N.useState)(r.lastVoyageDate ?? null), [ge, _e] = (0, N.useState)(r.patrolsToday ?? 0), [F, ve] = (0, N.useState)(r.axes), [ye, be] = (0, N.useState)(r.stock), [xe, Se] = (0, N.useState)(r.plans), [Ce, we] = (0, N.useState)(r.crafted), [I, Te] = (0, N.useState)(r.equipped), [L, Ee] = (0, N.useState)(r.cleared), [R, De] = (0, N.useState)(null), [Oe, ke] = (0, N.useState)(()=>Op(r.cleared)?.id ?? 1), [Ae, je] = (0, N.useState)(null), [z, B] = (0, N.useState)(`axes`), [V, H] = (0, N.useState)(`hull`), [U, Me] = (0, N.useState)(`overview`), [W, Ne] = (0, N.useState)(null), [G, Pe] = (0, N.useState)(null), [Fe, Ie] = (0, N.useState)(0), [Le, Re] = (0, N.useState)(!1), [ze, Be] = (0, N.useState)(!1), [Ve, He] = (0, N.useState)(!1), [Ue, We] = (0, N.useState)(!1), [Ge, Ke] = (0, N.useState)(null), [qe, Je] = (0, N.useState)(null), [Ye, Xe] = (0, N.useState)(()=>{
-            let e = Op(r.cleared);
+        let [m, y] = (0, N.useState)(n ? `ship` : `map`), [E, D] = (0, N.useState)(r.day), [O, ee] = (0, N.useState)(r.sailsLeft), [se, ue] = (0, N.useState)(r.streak ?? 1), [de, fe] = (0, N.useState)(r.voyageStreak ?? 0), [me, he] = (0, N.useState)(r.lastVoyageDate ?? null), [ge, _e] = (0, N.useState)(r.patrolsToday ?? 0), [F, ve] = (0, N.useState)(r.axes), [ye, be] = (0, N.useState)(r.stock), [xe, Se] = (0, N.useState)(r.plans), [Ce, we] = (0, N.useState)(r.crafted), [I, Te] = (0, N.useState)(r.equipped), [L, Ee] = (0, N.useState)(r.cleared), [R, De] = (0, N.useState)(null), [Oe, ke] = (0, N.useState)(()=>kp(r.cleared)?.id ?? 1), [Ae, je] = (0, N.useState)(null), [z, B] = (0, N.useState)(`axes`), [V, H] = (0, N.useState)(`hull`), [U, Me] = (0, N.useState)(`overview`), [W, Ne] = (0, N.useState)(null), [G, Pe] = (0, N.useState)(null), [Fe, Ie] = (0, N.useState)(0), [Le, Re] = (0, N.useState)(!1), [ze, Be] = (0, N.useState)(!1), [Ve, He] = (0, N.useState)(!1), [Ue, We] = (0, N.useState)(!1), [Ge, Ke] = (0, N.useState)(null), [qe, Je] = (0, N.useState)(null), [Ye, Xe] = (0, N.useState)(()=>{
+            let e = kp(r.cleared);
             return e ? e.place : [
                 ...If
-            ].reverse().find((e)=>Dp(e.id, r.cleared))?.id ?? `baie`;
-        }), [Ze, Qe] = (0, N.useState)(r.curse ?? 0), $e = n ? 40 : Ep(E, L), et = kp(E, L), tt = (0, N.useMemo)(()=>Object.values(F).reduce((e, t)=>e + t, 0), [
+            ].reverse().find((e)=>Op(e.id, r.cleared))?.id ?? `baie`;
+        }), [Ze, Qe] = (0, N.useState)(r.curse ?? 0), $e = n ? 40 : Dp(E, L), et = Ap(E, L), tt = (0, N.useMemo)(()=>Object.values(F).reduce((e, t)=>e + t, 0), [
             F
-        ]), nt = If.filter((e)=>Dp(e.id, L)).length, rt = hp(de, me);
+        ]), nt = If.filter((e)=>Op(e.id, L)).length, rt = gp(de, me);
         (0, N.useEffect)(()=>{
             let e = ()=>{
                 if (!me || de <= 0) return;
-                let e = pp(me, dp());
+                let e = mp(me, fp());
                 e != null && e > 1 && (fe(0), he(null));
             };
             return e(), window.addEventListener(`focus`, e), document.addEventListener(`visibilitychange`, e), ()=>{
@@ -21734,9 +21734,9 @@ void main() {
             } else if (it.current === e) return;
             else it.current = e;
             t && b(t);
-            let r = Ap(t) ?? jp();
+            let r = jp(t) ?? Mp();
             D(r.day), ee(r.sailsLeft), ue(r.streak ?? 1), fe(r.voyageStreak ?? 0), he(r.lastVoyageDate ?? null), _e(r.patrolsToday ?? 0), ve(r.axes), be(r.stock), Se(r.plans), we(r.crafted), Te(r.equipped), Ee(r.cleared), Qe(r.curse ?? 0);
-            let i = Op(r.cleared);
+            let i = kp(r.cleared);
             ke(i?.id ?? 1), i && Xe(i.place);
         }, [
             t,
@@ -21759,7 +21759,7 @@ void main() {
                 lastVoyageDate: me
             }, r = w(t);
             try {
-                localStorage.setItem(r, JSON.stringify(e)), t && localStorage.setItem(sp, JSON.stringify(e));
+                localStorage.setItem(r, JSON.stringify(e)), t && localStorage.setItem(cp, JSON.stringify(e));
             } catch  {}
         }, [
             n,
@@ -21778,16 +21778,16 @@ void main() {
             de,
             me
         ]);
-        let at = (I.combat?.length ?? 0) > 0, ot = (I.keel?.length ?? 0) > 0, st = 5 + nt, ct = Pp(F, I, Ce, at, ot), lt = (e)=>{
+        let at = (I.combat?.length ?? 0) > 0, ot = (I.keel?.length ?? 0) > 0, st = 5 + nt, ct = Fp(F, I, Ce, at, ot), lt = (e)=>{
             let t = f(e.id);
             return t ? c(t.gate, ct) : !0;
-        }, ut = (e)=>Dp(e.place, L) ? e.id > et : !0, dt = (e)=>e.needs.length === 0 ? !0 : Rf.has(e.id) ? e.needs.some((e)=>L.includes(e)) : e.needs.every((e)=>L.includes(e)), ft = (e)=>!ut(e) && dt(e) && lt(e), pt = (e)=>{
+        }, ut = (e)=>Op(e.place, L) ? e.id > et : !0, dt = (e)=>e.needs.length === 0 ? !0 : Rf.has(e.id) ? e.needs.some((e)=>L.includes(e)) : e.needs.every((e)=>L.includes(e)), ft = (e)=>!ut(e) && dt(e) && lt(e), pt = (e)=>{
             if (L.includes(e.id)) return {
                 label: `ALREADY CHARTED`,
                 detail: `Charted`
             };
             let t = If.find((t)=>t.id === e.place);
-            if (t && !Dp(e.place, L)) {
+            if (t && !Op(e.place, L)) {
                 let e = t.unlockAfter == null ? null : Vf.find((e)=>e.id === t.unlockAfter)?.name;
                 return {
                     label: `SEA CLOSED`,
@@ -21834,16 +21834,16 @@ void main() {
         ]), gt = (0, N.useMemo)(()=>Vf.filter((e)=>e.id <= et && !L.includes(e.id) && dt(e)).length, [
             L,
             et
-        ]), _t = ht ? Fp(ht, F, Ce, I, at, ot) : null, vt = _t ? (()=>{
-            let e = Np(_t, F[_t] + 1, rt);
+        ]), _t = ht ? Ip(ht, F, Ce, I, at, ot) : null, vt = _t ? (()=>{
+            let e = Pp(_t, F[_t] + 1, rt);
             return {
                 [e.res]: e.amount,
                 gold: e.gold
             };
-        })() : null, yt = !!ht && !!vt && !zp(ye, vt), bt = !!ht && !!_t && tt >= $e, xt = ht ? d(f(ht.id)?.gate ?? null, ct) : null, St = xt === `combat`, Ct = xt === `keel`, wt = xt === `glass`, Tt = xt === `legend`, Et = xt === `crown`, Dt = xt === `heavy`, Ot = xt === `twin`, kt = !!xt, At = O > 0 && ge < 3 && (gt === 0 || yt || bt || kt || mt === null && !!ht && (yt || bt || kt)), jt = !!ht && !!_t && !!vt && zp(ye, vt), Mt = O <= 0 || mt === null && !At && !jt && !kt || mt === null && !ht && !At;
+        })() : null, yt = !!ht && !!vt && !Bp(ye, vt), bt = !!ht && !!_t && tt >= $e, xt = ht ? d(f(ht.id)?.gate ?? null, ct) : null, St = xt === `combat`, Ct = xt === `keel`, wt = xt === `glass`, Tt = xt === `legend`, Et = xt === `crown`, Dt = xt === `heavy`, Ot = xt === `twin`, kt = !!xt, At = O > 0 && ge < 3 && (gt === 0 || yt || bt || kt || mt === null && !!ht && (yt || bt || kt)), jt = !!ht && !!_t && !!vt && Bp(ye, vt), Mt = O <= 0 || mt === null && !At && !jt && !kt || mt === null && !ht && !At;
         (0, N.useEffect)(()=>{
             if (Oe != null && !L.includes(Oe)) return;
-            let e = mt ?? ht ?? Op(L);
+            let e = mt ?? ht ?? kp(L);
             !e || e.id === Oe || (ke(e.id), Xe(e.place));
         }, [
             L,
@@ -21861,7 +21861,7 @@ void main() {
             if (Dt) return `Need: fit Heavy Cannons (Guns 2) · then ${ht.name}`;
             if (Ot) return `Need: fit Twin Broadsides · then ${ht.name}`;
             if (!_t || !vt) return null;
-            let e = Np(_t, F[_t] + 1, rt), t = ye[e.res], n = ye.gold, r = t < e.amount, i = n < e.gold, a = Nf.find((e)=>e.id === _t).label;
+            let e = Pp(_t, F[_t] + 1, rt), t = ye[e.res], n = ye.gold, r = t < e.amount, i = n < e.gold, a = Nf.find((e)=>e.id === _t).label;
             if (!r && !i) return `Need: raise ${a} · then sail ${ht.name}`;
             let o = [];
             return r && o.push(`${e.amount - t} ${Kf[e.res]}`), i && o.push(`${e.gold - n} Gold`), `Need: ${o.join(` + `)} to raise ${a} · or Patrol`;
@@ -21886,17 +21886,17 @@ void main() {
             _t
         ]);
         let Pt = (0, N.useMemo)(()=>{
-            let e = Tp(E + 1, L), t = Vf.find((t)=>t.id === e.unlockThrough && !L.includes(t.id));
+            let e = Ep(E + 1, L), t = Vf.find((t)=>t.id === e.unlockThrough && !L.includes(t.id));
             return t ? t.name : e.title;
         }, [
             L,
             E
-        ]), Ft = (0, N.useMemo)(()=>Ff.filter((e)=>!(!xe.includes(e.id) || Ce.includes(e.id) || !zp(ye, e.craft) || L.length === 0 && lp.includes(e.id))), [
+        ]), Ft = (0, N.useMemo)(()=>Ff.filter((e)=>!(!xe.includes(e.id) || Ce.includes(e.id) || !Bp(ye, e.craft) || L.length === 0 && up.includes(e.id))), [
             xe,
             Ce,
             ye,
             L
-        ]), It = Rp(I), Lt = (0, N.useMemo)(()=>L.includes(j) ? If.find((e)=>e.id === (L.includes(re) ? `myth` : `abysse`)) ?? If[0] : L.includes(M) ? If.find((e)=>e.id === `abysse`) ?? If[0] : L.includes(A) ? If.find((e)=>e.id === `raz`) ?? If[0] : L.includes(C) ? If.find((e)=>e.id === `sirene`) ?? If[0] : L.includes(x) ? If.find((e)=>e.id === `rade`) ?? If[0] : If[0], [
+        ]), It = zp(I), Lt = (0, N.useMemo)(()=>L.includes(j) ? If.find((e)=>e.id === (L.includes(re) ? `myth` : `abysse`)) ?? If[0] : L.includes(M) ? If.find((e)=>e.id === `abysse`) ?? If[0] : L.includes(A) ? If.find((e)=>e.id === `raz`) ?? If[0] : L.includes(C) ? If.find((e)=>e.id === `sirene`) ?? If[0] : L.includes(x) ? If.find((e)=>e.id === `rade`) ?? If[0] : If[0], [
             L
         ]), Rt = (0, N.useMemo)(()=>{
             let e = T.filter((e)=>L.includes(e)).length;
@@ -21986,12 +21986,12 @@ void main() {
             let t = F[e];
             if (t >= st) return zt(`Maximum level ${st}`);
             if (tt >= $e && !(ht && _t === e)) return zt(nt >= 4 ? `Cap ${$e} — the abyss still wants timber` : $e >= ap ? `Cap ${$e} — harder waters ahead` : `Day ${E} · cap ${$e} — the yard opens tomorrow`);
-            let n = hp(de, me), r = Np(e, t + 1, n), i = {
+            let n = gp(de, me), r = Pp(e, t + 1, n), i = {
                 [r.res]: r.amount,
                 gold: r.gold
             };
-            if (!zp(ye, i)) return zt(`Not enough resources`);
-            be(Bp(ye, i)), ve({
+            if (!Bp(ye, i)) return zt(`Not enough resources`);
+            be(Vp(ye, i)), ve({
                 ...F,
                 [e]: t + 1
             }), Me(e), B(`axes`), H(e), je(e), window.setTimeout(()=>je(null), 700), zt(`${Nf.find((t)=>t.id === e).label} ↑${t + 1}`);
@@ -21999,8 +21999,8 @@ void main() {
             if (Bt) return zt(`Chart Calm Bay first — then the Yard opens`);
             if (Ce.includes(e.id)) return;
             if (!xe.includes(e.id)) return zt(`Missing plan — sail for it`);
-            if (!zp(ye, e.craft)) return zt(`Not enough to craft`);
-            be(Bp(ye, e.craft)), we([
+            if (!Bp(ye, e.craft)) return zt(`Not enough to craft`);
+            be(Vp(ye, e.craft)), we([
                 ...Ce,
                 e.id
             ]);
@@ -22060,13 +22060,13 @@ void main() {
                 ]
             }), zt(`${e.name} fitted`);
         }, Ht = (e)=>{
-            let t = T.filter((e)=>L.includes(e)).length, n = ae(e, t), r = v(F, Rp(I));
+            let t = T.filter((e)=>L.includes(e)).length, n = ae(e, t), r = v(F, zp(I));
             Pe({
                 missionId: e,
                 seed: g(e, E, Fe, se + L.length + 1),
                 mission: e === `patrol` ? {
                     ...n,
-                    grant: Lp(Ip(_t), t)
+                    grant: Rp(Lp(_t), t)
                 } : n,
                 buff: r,
                 phase: `brief`
@@ -22082,12 +22082,12 @@ void main() {
             ee((e)=>Math.max(0, e - 1)), r && _e((e)=>e + 1);
             let o = {}, s, c = !1, l, u = e && n.mission.check(t);
             if (e && !u && zt(`Objective not met — no chart reward`), u) {
-                let e = mp(de, me);
-                if ((e.bumped || e.lastVoyageDate !== me) && (fe(e.voyageStreak), he(e.lastVoyageDate)), e.bumped && (l = `Voyage streak ${e.voyageStreak} · ${bp(e.voyageStreak)}`), o = {
+                let e = hp(de, me);
+                if ((e.bumped || e.lastVoyageDate !== me) && (fe(e.voyageStreak), he(e.lastVoyageDate)), e.bumped && (l = `Voyage streak ${e.voyageStreak} · ${xp(e.voyageStreak)}`), o = {
                     ...n.mission.grant
                 }, It.includes(`greed_keel`) && Object.keys(o).forEach((e)=>{
-                    o[e] = Math.round((o[e] ?? 0) * 1.2);
-                }), It.includes(`ossuary_hold`) && o.gold ? o.gold = Math.round(o.gold * 1.35) : It.includes(`deep_hold`) && o.gold && (o.gold = Math.round(o.gold * 1.2)), o = vp(o, e.voyageStreak), be((e)=>{
+                    o[e] = Math.round((o[e] ?? 0) * 1.15);
+                }), It.includes(`ossuary_hold`) && o.gold ? o.gold = Math.round(o.gold * 1.25) : It.includes(`deep_hold`) && o.gold && (o.gold = Math.round(o.gold * 1.15)), o = yp(o, e.voyageStreak), be((e)=>{
                     let t = {
                         ...e
                     };
@@ -22119,7 +22119,7 @@ void main() {
                             18,
                             20,
                             24
-                        ].includes(e.id) ? e.needs.some((e)=>t.includes(e)) : e.needs.every((e)=>t.includes(e)), a = Vf.filter((e)=>t.includes(e.id) || !Dp(e.place, t) || e.id > kp(E, t) ? !1 : r(e, t)), o = a.filter((e)=>lt(e)).sort((e, t)=>e.id - t.id)[0] ?? [
+                        ].includes(e.id) ? e.needs.some((e)=>t.includes(e)) : e.needs.every((e)=>t.includes(e)), a = Vf.filter((e)=>t.includes(e.id) || !Op(e.place, t) || e.id > Ap(E, t) ? !1 : r(e, t)), o = a.filter((e)=>lt(e)).sort((e, t)=>e.id - t.id)[0] ?? [
                         ...a
                     ].sort((e, t)=>e.id - t.id)[0] ?? null;
                     if (o ? (ke(o.id), Xe(o.place)) : i.id === C ? (Xe(`sirene`), ke(19)) : i.id === A ? (Xe(`raz`), ke(29)) : i.id === M ? (Xe(`abysse`), ke(39)) : i.id === x && (Xe(`rade`), ke(9)), i.id === x && zt(`Dog Mouth clears — Iron Roadstead opens`), i.id === j && (Xe(`gale`), ke(49), zt(`Crown claimed — Gale Meridian opens`)), i.id === k && zt(`Meridian falls — Myth Waters open`), i.id === M && zt(`Red Fort falls — Ivory Gulf opens`), zf.has(i.id)) {
@@ -22213,16 +22213,16 @@ void main() {
             if (!At) return zt(`No patrol tonight`);
             Ht(`patrol`);
         }, Jt = ()=>{
-            let e = E + 1, t = Math.max(0, Ze - +(Ze > 0)), n = hp(de, me), r = Ze > 0 ? op - 1 : op, i = n >= 4 && Ze === 0;
+            let e = E + 1, t = Math.max(0, Ze - +(Ze > 0)), n = gp(de, me), r = Ze > 0 ? sp - 1 : sp, i = n >= 4 && Ze === 0;
             i && (r = Math.min(4, r + 1));
-            let a = yp(n);
+            let a = bp(n);
             D(e), ee(Math.max(1, r)), _e(0), ue((e)=>e + 1), Qe(t), a > 0 && be((e)=>({
                     ...e,
                     wood: e.wood + a,
                     gold: e.gold + a
                 })), Re(!1), Pe(null);
-            let o = Tp(e, L), s = a > 0 ? ` · dawn +${a} wood & gold` : ``;
-            zt(Ze > 0 ? `Day ${e} · ${o.title} · CURSED (−1 sail)${s}` : `Day ${e} · ${o.title} · cap ${Ep(e, L)}${s}${i ? ` · +1 sail` : ``}`), y(`map`);
+            let o = Ep(e, L), s = a > 0 ? ` · dawn +${a} wood & gold` : ``;
+            zt(Ze > 0 ? `Day ${e} · ${o.title} · CURSED (−1 sail)${s}` : `Day ${e} · ${o.title} · cap ${Dp(e, L)}${s}${i ? ` · +1 sail` : ``}`), y(`map`);
         };
         (0, N.useEffect)(()=>{
             let e = (e)=>{
@@ -22255,10 +22255,10 @@ void main() {
         ]);
         let Yt = ()=>{
             if (!window.confirm(`Start a new legend? All campaign progress will be wiped.`)) return;
-            let e = jp();
+            let e = Mp();
             D(e.day), ee(e.sailsLeft), ue(e.streak), fe(e.voyageStreak), he(e.lastVoyageDate), _e(0), ve(e.axes), be(e.stock), Se(e.plans), we(e.crafted), Te(e.equipped), Ee(e.cleared), Qe(0), ke(1), B(`axes`), H(`hull`), Ne(null), Pe(null), Ie(0), Re(!1), Be(!1), He(!1), We(!1);
             try {
-                localStorage.removeItem(sp), t && localStorage.removeItem(w(t)), localStorage.removeItem(te), localStorage.removeItem(ne), cp.forEach((e)=>localStorage.removeItem(e));
+                localStorage.removeItem(cp), t && localStorage.removeItem(w(t)), localStorage.removeItem(te), localStorage.removeItem(ne), lp.forEach((e)=>localStorage.removeItem(e));
             } catch  {}
             zt(`New legend · day 1`);
         }, Xt = Vf.find((e)=>e.id === Oe) ?? null, J = W ? Ff.find((e)=>e.id === W) : null, Zt = G?.phase === `playing`, Qt = Nt ?? s(_t, J?.name ?? Ft[0]?.name ?? null, mt?.name ?? ht?.name ?? Pt), $t = (e)=>{
@@ -22401,8 +22401,8 @@ void main() {
                                         }),
                                         a && (0, P.jsx)(`div`, {
                                             className: `adv-voyage-line`,
-                                            title: rt > 0 ? bp(rt) : `Claim a sail to start the voyage streak`,
-                                            children: rt > 0 ? `Voyage ${rt} · ${_p(rt)}` : `Voyage — claim a home sail`
+                                            title: rt > 0 ? xp(rt) : `Claim a sail to start the voyage streak`,
+                                            children: rt > 0 ? `Voyage ${rt} · ${vp(rt)}` : `Voyage — claim a home sail`
                                         })
                                     ]
                                 })
@@ -22429,12 +22429,12 @@ void main() {
                                 (0, P.jsx)(`i`, {}),
                                 (0, P.jsxs)(`span`, {
                                     className: `adv-voyage`,
-                                    title: rt > 0 ? bp(rt) : `Claim a sail to start the voyage streak`,
+                                    title: rt > 0 ? xp(rt) : `Claim a sail to start the voyage streak`,
                                     children: [
                                         `Voyage `,
                                         rt,
                                         (0, P.jsx)(`small`, {
-                                            children: rt > 0 ? _p(rt) : `sail home a prize`
+                                            children: rt > 0 ? vp(rt) : `sail home a prize`
                                         })
                                     ]
                                 })
@@ -22498,7 +22498,7 @@ void main() {
                         }),
                         Object.keys(Kf).map((e)=>(0, P.jsxs)(`div`, {
                                 style: {
-                                    ...Mp,
+                                    ...Np,
                                     display: `flex`,
                                     alignItems: `baseline`,
                                     gap: 8,
@@ -22731,7 +22731,7 @@ void main() {
                                                             label: `Crew`
                                                         }
                                                     ].map((e)=>{
-                                                        let t = z === e.id, n = J?.slot === e.id, r = Ff.some((t)=>t.slot === e.id && xe.includes(t.id) && !Ce.includes(t.id) && zp(ye, t.craft));
+                                                        let t = z === e.id, n = J?.slot === e.id, r = Ff.some((t)=>t.slot === e.id && xe.includes(t.id) && !Ce.includes(t.id) && Bp(ye, t.craft));
                                                         return (0, P.jsx)(`button`, {
                                                             type: `button`,
                                                             className: `adv-seg`,
@@ -22755,7 +22755,7 @@ void main() {
                                                         minHeight: 0
                                                     },
                                                     children: z === `axes` && r ? (()=>{
-                                                        let e = r, t = F[e.id], n = t < st ? Np(e.id, t + 1, rt) : null, i = n ? zp(ye, {
+                                                        let e = r, t = F[e.id], n = t < st ? Pp(e.id, t + 1, rt) : null, i = n ? Bp(ye, {
                                                             [n.res]: n.amount,
                                                             gold: n.gold
                                                         }) : !1, o = !!ht && _t === e.id, s = !Bt && !!n && i && t < st && (tt < $e || o), c = ht && !mt ? `Chart waits on ${ht.name}` : ``;
@@ -22887,7 +22887,7 @@ void main() {
                                                             ]
                                                         });
                                                     })() : n ? (()=>{
-                                                        let t = n, r = xe.includes(t.id), i = Ce.includes(t.id), o = (I[t.slot] ?? []).includes(t.id), s = zp(ye, t.craft);
+                                                        let t = n, r = xe.includes(t.id), i = Ce.includes(t.id), o = (I[t.slot] ?? []).includes(t.id), s = Bp(ye, t.craft);
                                                         return (0, P.jsxs)(P.Fragment, {
                                                             children: [
                                                                 (0, P.jsx)(`div`, {
@@ -22901,7 +22901,7 @@ void main() {
                                                                         WebkitOverflowScrolling: a ? `touch` : void 0
                                                                     },
                                                                     children: e.map((e)=>{
-                                                                        let t = xe.includes(e.id), r = Ce.includes(e.id), i = (I[e.slot] ?? []).includes(e.id), a = n?.id === e.id, o = t && !r && zp(ye, e.craft), s = W === e.id, c = i ? {
+                                                                        let t = xe.includes(e.id), r = Ce.includes(e.id), i = (I[e.slot] ?? []).includes(e.id), a = n?.id === e.id, o = t && !r && Bp(ye, e.craft), s = W === e.id, c = i ? {
                                                                             label: `ON SHIP`,
                                                                             color: `#8fbf98`
                                                                         } : r ? {
@@ -23075,11 +23075,11 @@ void main() {
                                     gap: 0
                                 },
                                 children: (()=>{
-                                    let e = If.find((e)=>e.id === Ye) ?? If[0], t = Dp(Ye, L), n = Vf.filter((e)=>e.place === Ye), r = n.filter((e)=>L.includes(e.id)).length, i = e.unlockAfter == null ? null : Vf.find((t)=>t.id === e.unlockAfter)?.name, o = mt ?? ht ?? Xt, s = Xt && Xt.place === Ye ? Xt : null, c = s ? pt(s) : null, l = s && c && c.label !== `ALREADY CHARTED` ? s : o ?? s, m = l ? pt(l) : {
+                                    let e = If.find((e)=>e.id === Ye) ?? If[0], t = Op(Ye, L), n = Vf.filter((e)=>e.place === Ye), r = n.filter((e)=>L.includes(e.id)).length, i = e.unlockAfter == null ? null : Vf.find((t)=>t.id === e.unlockAfter)?.name, o = mt ?? ht ?? Xt, s = Xt && Xt.place === Ye ? Xt : null, c = s ? pt(s) : null, l = s && c && c.label !== `ALREADY CHARTED` ? s : o ?? s, m = l ? pt(l) : {
                                         label: `SEA CLOSED`,
                                         detail: t ? `Choose a water` : `After ${i ?? `the previous sea`}`
                                     }, h = o ? pt(o) : null, g = (e)=>{
-                                        if (Xe(e.id), !Dp(e.id, L)) {
+                                        if (Xe(e.id), !Op(e.id, L)) {
                                             let t = e.unlockAfter == null ? `` : Vf.find((t)=>t.id === e.unlockAfter)?.name;
                                             zt(`${e.name} opens after ${t}`);
                                             let n = Vf.find((t)=>t.place === e.id);
@@ -23106,7 +23106,7 @@ void main() {
                                                 ].find((e)=>Ce.includes(e)) ?? `false_lantern`;
                                                 $t(`nav`), H(e), zt(Ce.includes(e) ? `Fit ${Ff.find((t)=>t.id === e)?.name ?? `glass`} for ${l.name}` : `Need glass or lantern for ${l.name}`);
                                             } else {
-                                                let e = Fp(l, F, Ce, I, at, ot) ?? _t;
+                                                let e = Ip(l, F, Ce, I, at, ot) ?? _t;
                                                 $t(`axes`), e && H(e), zt(`Raise for ${l.name}: ${l.req}`);
                                             }
                                             return;
@@ -23173,7 +23173,7 @@ void main() {
                                                             (0, P.jsx)(`div`, {
                                                                 className: `adv-rail-list adv-places`,
                                                                 children: If.map((e)=>{
-                                                                    let t = Vf.filter((t)=>t.place === e.id).length, n = Vf.filter((t)=>t.place === e.id && L.includes(t.id)).length, r = Ye === e.id, i = !Dp(e.id, L);
+                                                                    let t = Vf.filter((t)=>t.place === e.id).length, n = Vf.filter((t)=>t.place === e.id && L.includes(t.id)).length, r = Ye === e.id, i = !Op(e.id, L);
                                                                     return (0, P.jsxs)(`button`, {
                                                                         type: `button`,
                                                                         className: `adv-place`,
@@ -23844,14 +23844,14 @@ void main() {
                                     fontSize: 18,
                                     marginBottom: 6
                                 },
-                                children: Tp(E + 1, L).title
+                                children: Ep(E + 1, L).title
                             }),
                             (0, P.jsx)(`div`, {
                                 className: `adv-prose`,
                                 style: {
                                     marginBottom: 16
                                 },
-                                children: Tp(E + 1, L).promise
+                                children: Ep(E + 1, L).promise
                             }),
                             (0, P.jsxs)(`div`, {
                                 className: `adv-note`,
@@ -23870,7 +23870,7 @@ void main() {
                                             `Opens toward `,
                                             Pt,
                                             ` · Cap `,
-                                            Ep(E + 1, L),
+                                            Dp(E + 1, L),
                                             ` · Day streak `,
                                             se + 1,
                                             Ze > 0 ? ` · cursed (−1 sail)` : ``
@@ -23885,7 +23885,7 @@ void main() {
                                             letterSpacing: `0.04em`,
                                             color: `rgba(243,222,160,0.88)`
                                         },
-                                        children: xp(rt, Ze > 0)
+                                        children: Sp(rt, Ze > 0)
                                     })
                                 ]
                             }),
@@ -23935,4 +23935,4 @@ void main() {
         });
     };
 });
-export { Vp as default, __tla };
+export { Hp as default, __tla };
