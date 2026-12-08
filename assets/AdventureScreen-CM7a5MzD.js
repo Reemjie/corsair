@@ -23016,7 +23016,7 @@ void main() {
                                             return;
                                         }
                                         m.label === `SET SAIL` ? Kt(l) : zt(`${l.name} · ${m.detail}`);
-                                    }, v = Mt ? `TOMORROW` : m.label, y = Mt ? `End of day` : l?.name ?? o?.name ?? e.name, b = Mt ? `Wake for new sails` : l ? m.detail : h && h.label !== `SET SAIL` ? h.detail : o?.blurb ?? e.sub, x = ()=>{
+                                    }, v = Mt ? `WAKE NOW` : m.label, y = Mt ? `Sails spent` : l?.name ?? o?.name ?? e.name, b = Mt ? `No real wait — start the next day now` : l ? m.detail : h && h.label !== `SET SAIL` ? h.detail : o?.blurb ?? e.sub, x = ()=>{
                                         if (Mt) {
                                             Re(!0);
                                             return;
@@ -23142,7 +23142,7 @@ void main() {
                                                             (0, P.jsxs)(`button`, {
                                                                 type: `button`,
                                                                 className: `adv-next`,
-                                                                title: Mt ? `Wake for new sails` : h?.detail,
+                                                                title: Mt ? `Wake now — refill sails (no real wait)` : h?.detail,
                                                                 onClick: ()=>{
                                                                     if (Mt) {
                                                                         Re(!0);
@@ -23153,10 +23153,10 @@ void main() {
                                                                 children: [
                                                                     (0, P.jsx)(`span`, {
                                                                         className: `adv-kicker`,
-                                                                        children: Mt ? `Tomorrow` : `Next`
+                                                                        children: Mt ? `Wake now` : `Next`
                                                                     }),
                                                                     (0, P.jsx)(`strong`, {
-                                                                        children: Mt ? `End of day` : o?.name ?? `The bay`
+                                                                        children: Mt ? `Sails spent` : o?.name ?? `The bay`
                                                                     })
                                                                 ]
                                                             }),
@@ -23252,7 +23252,7 @@ void main() {
                                                                     children: [
                                                                         (0, P.jsx)(`div`, {
                                                                             className: `adv-kicker`,
-                                                                            children: Mt ? `Tomorrow` : `Objective`
+                                                                            children: Mt ? `Wake now` : `Objective`
                                                                         }),
                                                                         (0, P.jsx)(`div`, {
                                                                             className: `adv-sail-name`,
@@ -23712,25 +23712,41 @@ void main() {
                             width: `min(480px, 100%)`
                         },
                         children: [
-                            (0, P.jsx)(`div`, {
+                            (0, P.jsxs)(`div`, {
                                 className: `adv-kicker`,
                                 style: {
                                     marginBottom: 10
                                 },
-                                children: `The lanterns go out`
+                                children: [
+                                    `Day `,
+                                    E,
+                                    ` sails spent`
+                                ]
                             }),
                             (0, P.jsx)(`div`, {
                                 className: `adv-sheet-title`,
                                 style: {
-                                    marginBottom: 12
+                                    marginBottom: 8
                                 },
-                                children: `Tomorrow`
+                                children: `Wake when ready`
+                            }),
+                            (0, P.jsxs)(`div`, {
+                                className: `adv-prose`,
+                                style: {
+                                    marginBottom: 14,
+                                    color: `rgba(232,220,190,0.82)`
+                                },
+                                children: [
+                                    `No real-world wait. Wake starts day `,
+                                    E + 1,
+                                    ` now and refills your sails.`
+                                ]
                             }),
                             (0, P.jsx)(`div`, {
                                 className: `adv-prose`,
                                 style: {
                                     fontSize: 18,
-                                    marginBottom: 8
+                                    marginBottom: 6
                                 },
                                 children: Tp(E + 1, L).title
                             }),
@@ -23789,7 +23805,7 @@ void main() {
                                             width: `auto`
                                         },
                                         children: [
-                                            `WAKE · DAY `,
+                                            `WAKE NOW · DAY `,
                                             E + 1
                                         ]
                                     }),
@@ -23797,7 +23813,7 @@ void main() {
                                         type: `button`,
                                         className: `adv-ghost`,
                                         onClick: ()=>{
-                                            y(`ship`), Re(!1), zt(`Craft tonight — then wake on day ${E + 1}`);
+                                            y(`ship`), Re(!1), zt(`Yard open — wake day ${E + 1} when ready`);
                                         },
                                         children: `Yard first`
                                     })

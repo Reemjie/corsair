@@ -1,4 +1,4 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/CorsairGame-DfmRDdtK.js","assets/CorsairGame-zcAj_ai3.js","assets/rolldown-runtime-Cyuzqnbw.js","assets/supabase-CVDwU4Rm.js","assets/wallet-DyePPSDj.js","assets/motion-wKhEcHeU.js","assets/ReplayScreen-D6kZ_WNB.js","assets/anchor-BhFVfPgS.js","assets/walletApi-DYniPf4L.js","assets/nftCatalog-DcptAutt.js","assets/rpc-BQNg8r_c.js","assets/AdminPanel-CIR8-Kyn.js","assets/ReplayScreen-3jUT0557.js","assets/AdventureScreen-CBQAunnx.js","assets/cartridge-Ii5HozTY.js","assets/cartridge-o_ewi5O1.js","assets/LiveWalletBridge-C2FWIUoS.js"])))=>i.map(i=>d[i]);
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/CorsairGame-DfmRDdtK.js","assets/CorsairGame-zcAj_ai3.js","assets/rolldown-runtime-Cyuzqnbw.js","assets/supabase-CVDwU4Rm.js","assets/wallet-DyePPSDj.js","assets/motion-wKhEcHeU.js","assets/ReplayScreen-D6kZ_WNB.js","assets/anchor-BhFVfPgS.js","assets/walletApi-DYniPf4L.js","assets/nftCatalog-DcptAutt.js","assets/rpc-BQNg8r_c.js","assets/AdminPanel-CIR8-Kyn.js","assets/ReplayScreen-3jUT0557.js","assets/AdventureScreen-CM7a5MzD.js","assets/cartridge-Ii5HozTY.js","assets/cartridge-o_ewi5O1.js","assets/LiveWalletBridge-C2FWIUoS.js"])))=>i.map(i=>d[i]);
 import { a as e, t } from "./rolldown-runtime-Cyuzqnbw.js";
 import { i as n, n as r, r as i, t as a } from "./motion-wKhEcHeU.js";
 import { n as o, t as s } from "./walletApi-DYniPf4L.js";
@@ -8793,12 +8793,12 @@ Error generating stack: ` + e.message + `
                                     },
                                     {
                                         t: `SAILS / DAY`,
-                                        d: `Three sails each in-game day, then wake for Tomorrow. A soft-cap limits total raises until later days and new seas open.`,
+                                        d: `Three sails per in-game day. When they are spent, tap Wake Now — no real-world wait; the next day starts immediately. A soft-cap still limits total raises until later days and seas open.`,
                                         c: `#44cc88`
                                     },
                                     {
                                         t: `VOYAGE STREAK`,
-                                        d: `Come back on real calendar days. Claiming a sail that returns home ticks the voyage streak and pays in-game advantages.`,
+                                        d: `Separate from Wake: come back on real calendar days. Claiming a sail that returns home ticks the voyage streak and pays bonuses.`,
                                         c: `#eedd44`
                                     }
                                 ].map((e)=>(0, j.jsxs)(`div`, {
@@ -13449,7 +13449,7 @@ Error generating stack: ` + e.message + `
             }), __vite__mapDeps([11,2,3,5,9]))), mt = (0, A.lazy)(()=>pe(()=>import(`./ReplayScreen-3jUT0557.js`).then(async (m)=>{
                 await m.__tla;
                 return m;
-            }), __vite__mapDeps([12,6,2,3,5]))), ht = (0, A.lazy)(()=>pe(()=>import(`./AdventureScreen-CBQAunnx.js`).then(async (m)=>{
+            }), __vite__mapDeps([12,6,2,3,5]))), ht = (0, A.lazy)(()=>pe(()=>import(`./AdventureScreen-CM7a5MzD.js`).then(async (m)=>{
                 await m.__tla;
                 return m;
             }), __vite__mapDeps([13,2,5,1,3,4,6,7,8,9,10]))), gt = `corsair_crew_bypass`;
