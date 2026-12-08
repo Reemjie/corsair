@@ -1,8 +1,8 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/CorsairGame-DIwZcZMl.js","assets/CorsairGame-C0ODkmSs.js","assets/rolldown-runtime-Cyuzqnbw.js","assets/supabase-CVDwU4Rm.js","assets/wallet-DyePPSDj.js","assets/motion-wKhEcHeU.js","assets/ReplayScreen-DKeXGlw-.js","assets/anchor-CBolFrD1.js","assets/walletApi-DYniPf4L.js","assets/nftCatalog-DcptAutt.js","assets/rpc-BQNg8r_c.js","assets/AdminPanel-CIR8-Kyn.js","assets/ReplayScreen-CBugkHS3.js","assets/AdventureScreen-D3RevSNg.js","assets/cartridge-Ii5HozTY.js","assets/cartridge-o_ewi5O1.js","assets/LiveWalletBridge-C2FWIUoS.js"])))=>i.map(i=>d[i]);
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/CorsairGame-CdVqM9PE.js","assets/CorsairGame-BElCOMiZ.js","assets/rolldown-runtime-Cyuzqnbw.js","assets/supabase-CVDwU4Rm.js","assets/wallet-DyePPSDj.js","assets/motion-wKhEcHeU.js","assets/ReplayScreen-DKeXGlw-.js","assets/anchor-B1SHsgfC.js","assets/walletApi-DYniPf4L.js","assets/nftCatalog-DcptAutt.js","assets/rpc-BQNg8r_c.js","assets/AdminPanel-CIR8-Kyn.js","assets/ReplayScreen-CBugkHS3.js","assets/AdventureScreen-CKn-n7eF.js","assets/cartridge-Ii5HozTY.js","assets/cartridge-o_ewi5O1.js","assets/LiveWalletBridge-C2FWIUoS.js"])))=>i.map(i=>d[i]);
 import { a as e, t } from "./rolldown-runtime-Cyuzqnbw.js";
 import { i as n, n as r, r as i, t as a } from "./motion-wKhEcHeU.js";
 import { n as o, t as s } from "./walletApi-DYniPf4L.js";
-import { A as c, C as l, D as u, M as d, N as f, P as p, j as m, k as h, t as g, w as _, x as v } from "./anchor-CBolFrD1.js";
+import { E as c, G as l, H as u, J as d, K as f, R as p, W as m, Y as h, q as g, t as _, z as v } from "./anchor-B1SHsgfC.js";
 import { $ as y, A as b, C as x, E as S, O as ee, P as te, Q as C, S as ne, X as w, Y as re, Z as ie, _ as ae, b as oe, j as se, k as ce, q as T, t as E, v as le, w as ue, x as de, y as fe } from "./ReplayScreen-DKeXGlw-.js";
 import { A as D, E as O, M as pe, O as me, T as he, g as ge, h as _e, i as ve, j as ye, l as be, m as xe, o as Se, p as Ce, s as we, t as Te, u as Ee, v as De, __tla as __tla_0 } from "./supabase-CVDwU4Rm.js";
 import { i as Oe, n as ke, o as Ae, r as je, t as Me } from "./nftCatalog-DcptAutt.js";
@@ -8563,7 +8563,7 @@ Error generating stack: ` + e.message + `
         });
     }
     function Ue({ onClose: e, onPlay: t, onAdventure: n }) {
-        let r = c();
+        let r = l();
         return (0, j.jsx)(a.div, {
             initial: {
                 opacity: 0
@@ -8717,7 +8717,7 @@ Error generating stack: ` + e.message + `
                                     {
                                         t: `ADVENTURE`,
                                         c: `#c8a030`,
-                                        d: `A campaign across five seas — Dog Bay, Iron Roadstead, Siren Bank, Shadow Race, Ivory Gulf. Chart a pin, sail its deed, haul home to the Yard. Missions can still sink you, but the campaign has a finish: the Drowned Crown.`
+                                        d: `A campaign across six seas — Dog Bay through Gale Meridian — then Myth Waters. Chart a pin, sail its deed, haul home to the Yard. The Yard opens after Calm Bay. Missions can still sink you; the Drowned Crown and Meridian close the path.`
                                     }
                                 ].map((e)=>(0, j.jsxs)(`div`, {
                                         style: {
@@ -9980,17 +9980,17 @@ Error generating stack: ` + e.message + `
         });
     }
     function We({ onClose: e }) {
-        let t = new Set(w()), [n, r] = (0, A.useState)(re()), [i, s] = (0, A.useState)(()=>l()), [c, d] = (0, A.useState)(0), { address: f } = o(), p = T.filter((e)=>t.has(e.id)).length;
+        let t = new Set(w()), [n, r] = (0, A.useState)(re()), [i, s] = (0, A.useState)(()=>p()), [c, l] = (0, A.useState)(0), { address: d } = o(), f = T.filter((e)=>t.has(e.id)).length;
         return (0, A.useEffect)(()=>{
-            if (!f) {
-                s(l()), d(0);
+            if (!d) {
+                s(p()), l(0);
                 return;
             }
-            we(f).then((e)=>{
-                e ? (s(u(e)), d(e.nftCount)) : (s(l()), d(0));
+            we(d).then((e)=>{
+                e ? (s(u(e)), l(e.nftCount)) : (s(p()), l(0));
             });
         }, [
-            f
+            d
         ]), (0, j.jsx)(a.div, {
             initial: {
                 opacity: 0
@@ -10081,7 +10081,7 @@ Error generating stack: ` + e.message + `
                             marginBottom: 6
                         },
                         children: [
-                            p,
+                            f,
                             ` / `,
                             T.length,
                             ` UNLOCKED`
@@ -10116,12 +10116,12 @@ Error generating stack: ` + e.message + `
                             },
                             {
                                 label: `REACH`,
-                                val: i.bestZone > 1 ? h(i.bestZone).replace(/^The /, ``) : i.bestScore > 0 || i.runsPlayed > 0 ? `Coasts` : `—`,
+                                val: i.bestZone > 1 ? m(i.bestZone).replace(/^The /, ``) : i.bestScore > 0 || i.runsPlayed > 0 ? `Coasts` : `—`,
                                 color: i.bestZone >= 3 ? `#ee6688` : i.bestZone >= 2 ? `#cc88ff` : `#66bb88`
                             },
                             {
                                 label: `RELICS`,
-                                val: f ? String(c) : `—`,
+                                val: d ? String(c) : `—`,
                                 color: `#d4a531`
                             }
                         ].map((e)=>(0, j.jsxs)(`div`, {
@@ -11339,7 +11339,7 @@ Error generating stack: ` + e.message + `
         }
     ];
     function it({ onClose: e }) {
-        let t = typeof window < `u` && c(), n = ye() ? rt : rt.filter((e)=>e.version !== `1.2`);
+        let t = typeof window < `u` && l(), n = ye() ? rt : rt.filter((e)=>e.version !== `1.2`);
         return (0, j.jsx)(a.div, {
             initial: {
                 opacity: 0
@@ -11546,7 +11546,7 @@ Error generating stack: ` + e.message + `
     }
     var ct = window.innerWidth < 768;
     function lt({ onClose: e }) {
-        let { address: t } = o(), [n, r] = (0, A.useState)(`daily`), [i, s] = (0, A.useState)([]), [c, l] = (0, A.useState)([]), [u, d] = (0, A.useState)(!0), [f, p] = (0, A.useState)(null), [m, h] = (0, A.useState)(null), [_, v] = (0, A.useState)(null);
+        let { address: t } = o(), [n, r] = (0, A.useState)(`daily`), [i, s] = (0, A.useState)([]), [c, l] = (0, A.useState)([]), [u, d] = (0, A.useState)(!0), [f, p] = (0, A.useState)(null), [m, h] = (0, A.useState)(null), [g, v] = (0, A.useState)(null);
         (0, A.useEffect)(()=>{
             let e = !1, t = new Date().toISOString().slice(0, 10);
             return d(!0), Promise.all([
@@ -11638,7 +11638,7 @@ Error generating stack: ` + e.message + `
                                     },
                                     children: [
                                         (0, j.jsx)(`img`, {
-                                            src: g,
+                                            src: _,
                                             style: {
                                                 width: 36,
                                                 height: 36,
@@ -11708,7 +11708,7 @@ Error generating stack: ` + e.message + `
                                     })
                                 }, e))
                         }),
-                        _ && (0, j.jsx)(`div`, {
+                        g && (0, j.jsx)(`div`, {
                             style: {
                                 marginBottom: 12,
                                 fontSize: 12,
@@ -11717,7 +11717,7 @@ Error generating stack: ` + e.message + `
                                 letterSpacing: 1,
                                 textAlign: `center`
                             },
-                            children: _
+                            children: g
                         }),
                         u ? (0, j.jsx)(`div`, {
                             style: {
@@ -11984,22 +11984,22 @@ Error generating stack: ` + e.message + `
         }
     ];
     function dt({ onPlay: e, onResume: t, onAdventure: n }) {
-        let [i, s] = (0, A.useState)(null), [d, f] = (0, A.useState)([]), g = (()=>{
+        let [i, s] = (0, A.useState)(null), [d, g] = (0, A.useState)([]), _ = (()=>{
             let e = new Date;
             return e.getUTCFullYear() === 2026 && e.getUTCMonth() === 8;
         })();
         (0, A.useEffect)(()=>{
-            if (!g) return;
-            Ce().then(f);
-            let e = setInterval(()=>Ce().then(f), 12e4);
+            if (!_) return;
+            Ce().then(g);
+            let e = setInterval(()=>Ce().then(g), 12e4);
             return ()=>clearInterval(e);
         }, [
-            g
+            _
         ]);
-        let [y, te] = (0, A.useState)(()=>se()), [C, ne] = (0, A.useState)(()=>typeof window < `u` && c()), [w, re] = (0, A.useState)(()=>typeof window < `u` && m());
+        let [y, te] = (0, A.useState)(()=>se()), [C, ne] = (0, A.useState)(()=>typeof window < `u` && l()), [w, re] = (0, A.useState)(()=>typeof window < `u` && f());
         (0, A.useEffect)(()=>{
             let e = ()=>{
-                ne(c()), re(m());
+                ne(l()), re(f());
             };
             return window.addEventListener(`resize`, e), ()=>window.removeEventListener(`resize`, e);
         }, []);
@@ -12069,7 +12069,7 @@ Error generating stack: ` + e.message + `
                     te(!0);
                     return;
                 }
-                let n = p();
+                let n = h();
                 if (n?.is_daily && n.wallet_address === k && n.actions.length > 0) {
                     te(!0);
                     return;
@@ -12081,7 +12081,7 @@ Error generating stack: ` + e.message + `
         }, [
             k
         ]), (0, A.useEffect)(()=>{
-            let e = p();
+            let e = h();
             e && k && e.wallet_address === k ? s(e) : s(null);
         }, [
             k
@@ -12256,7 +12256,7 @@ Error generating stack: ` + e.message + `
                                 children: `A ROGUELITE OF NAVIGATION & SURVIVAL`
                             }),
                             (()=>{
-                                let e = l(), t = _(void 0, 1).find((e)=>e.ratio > 0) ?? null, n = v(k), r = e.runsPlayed > 0 || e.bestScore > 0 || !!t;
+                                let e = p(), t = v(void 0, 1).find((e)=>e.ratio > 0) ?? null, n = c(k), r = e.runsPlayed > 0 || e.bestScore > 0 || !!t;
                                 return !r && !n ? null : (0, j.jsxs)(a.div, {
                                     initial: {
                                         opacity: 0,
@@ -12318,7 +12318,7 @@ Error generating stack: ` + e.message + `
                                                 },
                                                 {
                                                     label: `REACH`,
-                                                    val: e.bestZone > 1 ? h(e.bestZone).replace(/^The /, ``) : e.bestScore > 0 || e.runsPlayed > 0 ? `Coasts` : `—`,
+                                                    val: e.bestZone > 1 ? m(e.bestZone).replace(/^The /, ``) : e.bestScore > 0 || e.runsPlayed > 0 ? `Coasts` : `—`,
                                                     color: e.bestZone >= 3 ? `#ee6688` : e.bestZone >= 2 ? `#cc88ff` : `#66bb88`
                                                 },
                                                 {
@@ -12506,7 +12506,7 @@ Error generating stack: ` + e.message + `
                                                 },
                                                 children: [
                                                     (()=>{
-                                                        let e = v(k), t = l(), r = t.runsPlayed > 0 || t.bestScore > 0, i = !!n && (!!e || !r), o = (0, j.jsx)(a.button, {
+                                                        let e = c(k), t = p(), r = t.runsPlayed > 0 || t.bestScore > 0, i = !!n && (!!e || !r), o = (0, j.jsx)(a.button, {
                                                             whileHover: {
                                                                 scale: 1.05,
                                                                 boxShadow: `0 0 28px rgba(200,160,48,0.4)`
@@ -12858,7 +12858,7 @@ Error generating stack: ` + e.message + `
                                                             })
                                                         ]
                                                     }),
-                                                    g && (0, j.jsxs)(`div`, {
+                                                    _ && (0, j.jsxs)(`div`, {
                                                         style: {
                                                             display: C ? `none` : `block`,
                                                             fontSize: 10,
@@ -12963,7 +12963,7 @@ Error generating stack: ` + e.message + `
                                                 }, t))
                                         ]
                                     }),
-                                    g && (0, j.jsxs)(`div`, {
+                                    _ && (0, j.jsxs)(`div`, {
                                         style: {
                                             padding: `12px 20px`,
                                             borderRadius: 12,
@@ -13440,7 +13440,7 @@ Error generating stack: ` + e.message + `
             ]
         });
     }
-    var ft = (0, A.lazy)(()=>pe(()=>import(`./CorsairGame-DIwZcZMl.js`).then(async (m)=>{
+    var ft = (0, A.lazy)(()=>pe(()=>import(`./CorsairGame-CdVqM9PE.js`).then(async (m)=>{
                 await m.__tla;
                 return m;
             }), __vite__mapDeps([0,1,2,3,4,5,6,7,8,9,10]))), pt = (0, A.lazy)(()=>pe(()=>import(`./AdminPanel-CIR8-Kyn.js`).then(async (m)=>{
@@ -13449,7 +13449,7 @@ Error generating stack: ` + e.message + `
             }), __vite__mapDeps([11,2,3,5,9]))), mt = (0, A.lazy)(()=>pe(()=>import(`./ReplayScreen-CBugkHS3.js`).then(async (m)=>{
                 await m.__tla;
                 return m;
-            }), __vite__mapDeps([12,6,2,3,5]))), ht = (0, A.lazy)(()=>pe(()=>import(`./AdventureScreen-D3RevSNg.js`).then(async (m)=>{
+            }), __vite__mapDeps([12,6,2,3,5]))), ht = (0, A.lazy)(()=>pe(()=>import(`./AdventureScreen-CKn-n7eF.js`).then(async (m)=>{
                 await m.__tla;
                 return m;
             }), __vite__mapDeps([13,2,5,1,3,4,6,7,8,9,10]))), gt = `corsair_crew_bypass`;
@@ -13478,7 +13478,7 @@ Error generating stack: ` + e.message + `
         }
     }
     function yt() {
-        let { address: e, account: t, username: n } = o(), [r, i] = (0, A.useState)(`home`), [a, s] = (0, A.useState)(void 0), [c, l] = (0, A.useState)(!1), [u, p] = (0, A.useState)(void 0), [m, h] = (0, A.useState)(void 0), [g, _] = (0, A.useState)(null), [v, x] = (0, A.useState)(void 0), [S, ee] = (0, A.useState)(0), [te] = (0, A.useState)(()=>vt()), [ne, w] = (0, A.useState)(null);
+        let { address: e, account: t, username: n } = o(), [r, i] = (0, A.useState)(`home`), [a, s] = (0, A.useState)(void 0), [c, l] = (0, A.useState)(!1), [u, f] = (0, A.useState)(void 0), [p, m] = (0, A.useState)(void 0), [h, _] = (0, A.useState)(null), [v, x] = (0, A.useState)(void 0), [S, ee] = (0, A.useState)(0), [te] = (0, A.useState)(()=>vt()), [ne, w] = (0, A.useState)(null);
         (0, A.useEffect)(()=>{
             C(e ?? null), e && y(e);
         }, [
@@ -13505,7 +13505,7 @@ Error generating stack: ` + e.message + `
             e,
             te
         ]), (0, A.useEffect)(()=>{
-            f(async (e, t)=>{
+            d(async (e, t)=>{
                 if (e === `runlog`) {
                     await O(t);
                     let e = await Te(t.run_id);
@@ -13535,13 +13535,13 @@ Error generating stack: ` + e.message + `
             return e(), window.addEventListener(`hashchange`, e), ()=>window.removeEventListener(`hashchange`, e);
         }, []);
         let re = (e, t, n, r, a, o)=>{
-            _(t ?? null), h(void 0), s(n), l(!!r), p(a), x(r ? `default` : o), ee((e)=>e + 1), i(`game`);
+            _(t ?? null), m(void 0), s(n), l(!!r), f(a), x(r ? `default` : o), ee((e)=>e + 1), i(`game`);
         };
         (0, A.useEffect)(()=>{
             let e = new URLSearchParams(window.location.search);
             e.has(`adventure`) || e.has(`guest`) && re(null, `Guest`, Math.floor(Math.random() * 999999), !1, void 0);
         }, []);
-        let ie = g ?? n, se = c ? `default` : v ?? oe();
+        let ie = h ?? n, se = c ? `default` : v ?? oe();
         return r === `admin` ? (0, j.jsx)(A.Suspense, {
             fallback: (0, j.jsx)(_t, {}),
             children: (0, j.jsx)(pt, {
@@ -13570,10 +13570,10 @@ Error generating stack: ` + e.message + `
                 dailySeed: a,
                 isDaily: c,
                 seedToken: u,
-                shipId: m ? m.run.ship_id : se,
-                resumeState: m?.state,
-                resumeRunId: m?.run.run_id,
-                resumeActions: m?.run.actions
+                shipId: p ? p.run.ship_id : se,
+                resumeState: p?.state,
+                resumeRunId: p?.run.run_id,
+                resumeActions: p?.run.actions
             }, S)
         }) : (0, j.jsxs)(j.Fragment, {
             children: [
@@ -13593,15 +13593,15 @@ Error generating stack: ` + e.message + `
                                 return;
                             }
                             if (t ||= le(e.seed, e.ship_id, e.actions), t.gameOver) {
-                                d();
+                                g();
                                 return;
                             }
-                            h({
+                            m({
                                 state: t,
                                 run: e
-                            }), l(e.is_daily), s(e.seed), p(e.is_daily ? void 0 : e.seed_token ?? void 0), x(e.ship_id), ee((e)=>e + 1), i(`game`);
+                            }), l(e.is_daily), s(e.seed), f(e.is_daily ? void 0 : e.seed_token ?? void 0), x(e.ship_id), ee((e)=>e + 1), i(`game`);
                         } catch (e) {
-                            console.warn(`Replay failed, clearing saved run:`, e), d();
+                            console.warn(`Replay failed, clearing saved run:`, e), g();
                         }
                     },
                     onAdventure: ()=>{
