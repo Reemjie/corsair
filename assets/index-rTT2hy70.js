@@ -1,4 +1,4 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/CorsairGame-BZppzMaN.js","assets/CorsairGame-CXbEAOuR.js","assets/rolldown-runtime-Cyuzqnbw.js","assets/supabase-CVDwU4Rm.js","assets/wallet-DyePPSDj.js","assets/motion-wKhEcHeU.js","assets/ReplayScreen-DyGgCKYM.js","assets/anchor-D2tTTVhx.js","assets/walletApi-DYniPf4L.js","assets/nftCatalog-DcptAutt.js","assets/rpc-BQNg8r_c.js","assets/AdminPanel-CIR8-Kyn.js","assets/ReplayScreen-9B62zl1I.js","assets/AdventureScreen-C4OQ6_pD.js","assets/cartridge-Ii5HozTY.js","assets/cartridge-o_ewi5O1.js","assets/LiveWalletBridge-C2FWIUoS.js"])))=>i.map(i=>d[i]);
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/CorsairGame-BZppzMaN.js","assets/CorsairGame-CXbEAOuR.js","assets/rolldown-runtime-Cyuzqnbw.js","assets/supabase-CVDwU4Rm.js","assets/wallet-DyePPSDj.js","assets/motion-wKhEcHeU.js","assets/ReplayScreen-DyGgCKYM.js","assets/anchor-D2tTTVhx.js","assets/walletApi-DYniPf4L.js","assets/nftCatalog-DcptAutt.js","assets/rpc-BQNg8r_c.js","assets/AdminPanel-CIR8-Kyn.js","assets/ReplayScreen-9B62zl1I.js","assets/AdventureScreen-DwUfKqh5.js","assets/cartridge-Ii5HozTY.js","assets/cartridge-o_ewi5O1.js","assets/LiveWalletBridge-C2FWIUoS.js"])))=>i.map(i=>d[i]);
 import { a as e, t } from "./rolldown-runtime-Cyuzqnbw.js";
 import { i as n, n as r, r as i, t as a } from "./motion-wKhEcHeU.js";
 import { n as o, t as s } from "./walletApi-DYniPf4L.js";
@@ -13432,7 +13432,7 @@ Error generating stack: ` + e.message + `
             }), __vite__mapDeps([11,2,3,5,9]))), pt = (0, k.lazy)(()=>E(()=>import(`./ReplayScreen-9B62zl1I.js`).then(async (m)=>{
                 await m.__tla;
                 return m;
-            }), __vite__mapDeps([12,6,2,3,5]))), mt = (0, k.lazy)(()=>E(()=>import(`./AdventureScreen-C4OQ6_pD.js`).then(async (m)=>{
+            }), __vite__mapDeps([12,6,2,3,5]))), mt = (0, k.lazy)(()=>E(()=>import(`./AdventureScreen-DwUfKqh5.js`).then(async (m)=>{
                 await m.__tla;
                 return m;
             }), __vite__mapDeps([13,2,5,1,3,4,6,7,8,9,10]))), ht = `corsair_crew_bypass`;

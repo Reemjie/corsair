@@ -89,15 +89,15 @@ let __tla = Promise.all([
                         pointerEvents: `none`,
                         width: `min(420px, 88%)`,
                         padding: `16px 20px`,
-                        borderRadius: `4px 16px 6px 12px`,
+                        borderRadius: 2,
                         textAlign: `center`,
-                        background: `linear-gradient(180deg, rgba(247,236,212,0.96), rgba(226,204,156,0.94))`,
-                        border: `1px solid rgba(90,52,24,0.4)`,
+                        background: `linear-gradient(180deg, rgba(8,16,28,0.92), rgba(4,10,18,0.94))`,
+                        border: `1px solid rgba(120,170,210,0.55)`,
                         fontFamily: `'Pirata One', cursive`,
                         fontSize: 17,
                         letterSpacing: 1.2,
-                        color: `#24160c`,
-                        boxShadow: `0 16px 40px rgba(0,0,0,0.4)`
+                        color: `#c4dff5`,
+                        boxShadow: `0 16px 40px rgba(0,0,0,0.55)`
                     },
                     children: r
                 }),
@@ -161,7 +161,18 @@ let __tla = Promise.all([
                                     children: e.id
                                 }),
                                 e.selected && (0, E.jsx)(`div`, {
-                                    className: `adv-pin-label`,
+                                    style: {
+                                        marginTop: 5,
+                                        padding: `1px 7px 2px`,
+                                        background: `rgba(12, 14, 18, 0.82)`,
+                                        border: `1px solid rgba(201,162,74,0.45)`,
+                                        fontFamily: `'IM Fell English', cursive`,
+                                        fontStyle: `italic`,
+                                        fontSize: 13,
+                                        color: `#f3dea0`,
+                                        whiteSpace: `nowrap`,
+                                        pointerEvents: `none`
+                                    },
                                     children: e.name
                                 })
                             ]
@@ -21079,11 +21090,11 @@ void main() {
         bone: `skull`,
         gold: `treasure`
     }, _f = {
-        wood: `#4a3018`,
-        powder: `#8a3020`,
-        canvas: `#2f4034`,
-        bone: `#3e3830`,
-        gold: `#6a4810`
+        wood: `#c4a574`,
+        powder: `#ee8866`,
+        canvas: `#88bbdd`,
+        bone: `#d8d0c0`,
+        gold: `#eedd44`
     };
     function vf({ name: e, size: t = 26 }) {
         return (0, E.jsx)(`span`, {
@@ -21093,37 +21104,38 @@ void main() {
                 height: t,
                 borderRadius: `50%`,
                 flex: `0 0 auto`,
-                border: `none`,
-                background: `transparent`,
+                border: `1px solid rgba(232,196,108,0.92)`,
+                background: `radial-gradient(circle at 32% 28%, rgba(188,142,58,0.72), rgba(52,36,12,0.95) 42%, rgba(8,10,16,0.98) 72%)`,
                 display: `inline-flex`,
                 alignItems: `center`,
-                justifyContent: `center`
+                justifyContent: `center`,
+                boxShadow: `inset 0 1px 0 rgba(255,236,180,0.28)`
             },
             children: (0, E.jsx)(`img`, {
                 src: `/icons_ui/${e}.png`,
                 alt: ``,
                 style: {
-                    width: Math.round(t * .78),
-                    height: Math.round(t * .78),
+                    width: Math.round(t * .62),
+                    height: Math.round(t * .62),
                     objectFit: `contain`,
-                    filter: `drop-shadow(0 1px 2px rgba(0,0,0,0.55))`
+                    filter: `drop-shadow(0 1px 1px rgba(0,0,0,0.45))`
                 }
             })
         });
     }
     var yf = {
         width: `100%`,
-        padding: `12px 16px`,
+        padding: `10px 14px`,
         cursor: `pointer`,
-        borderRadius: `8px 16px 6px 12px`,
-        border: `1px solid #7a4e22`,
-        background: `linear-gradient(180deg, #f2d48a 0%, #d7a44a 48%, #a56c28 100%)`,
-        color: `#2a1608`,
-        fontFamily: `'Pirata One', cursive`,
-        fontSize: 18,
-        letterSpacing: .4,
-        fontWeight: 400,
-        boxShadow: `inset 0 1px 0 rgba(255,248,220,0.75), 0 3px 0 #6a4014, 0 8px 14px rgba(0,0,0,0.26)`
+        borderRadius: 1,
+        border: `1px solid #f3dea0`,
+        background: `linear-gradient(180deg, #f8e9b8 0%, #e8c56e 46%, #c89536 100%)`,
+        color: `#1a1208`,
+        fontFamily: `'Cinzel', serif`,
+        fontSize: 11,
+        letterSpacing: 1.6,
+        fontWeight: 700,
+        boxShadow: `inset 0 1px 0 rgba(255,248,220,0.65)`
     };
     function bf({ active: e, narrow: t, go: n }) {
         return (0, E.jsx)(`div`, {
@@ -21133,7 +21145,9 @@ void main() {
                 display: `flex`,
                 justifyContent: t ? `space-evenly` : `center`,
                 gap: t ? 0 : 72,
-                padding: t ? `2px 0 calc(6px + env(safe-area-inset-bottom))` : `10px 0 6px`
+                padding: t ? `2px 0 calc(6px + env(safe-area-inset-bottom))` : `10px 0 6px`,
+                borderTop: `1px solid rgba(201,162,74,0.28)`,
+                background: `linear-gradient(180deg, rgba(7,12,20,0.92), rgba(7,12,20,0.98))`
             },
             children: [
                 [
@@ -21156,7 +21170,7 @@ void main() {
                         border: `none`,
                         background: `none`,
                         cursor: `pointer`,
-                        color: o ? `#f4e6c8` : `rgba(244,230,200,0.42)`,
+                        color: o ? `#f3dea0` : `rgba(232,220,190,0.38)`,
                         display: `flex`,
                         flexDirection: `column`,
                         alignItems: `center`,
@@ -21176,7 +21190,7 @@ void main() {
                                 height: t ? 26 : 24,
                                 objectFit: `contain`,
                                 opacity: o ? 1 : .42,
-                                filter: o ? `drop-shadow(0 0 6px rgba(201,132,42,0.55)) sepia(0.35)` : `sepia(0.45)`,
+                                filter: o ? `drop-shadow(0 0 8px rgba(240,200,100,0.45))` : `none`,
                                 transition: `opacity 0.18s ease, filter 0.18s ease`
                             }
                         }),
@@ -21184,7 +21198,7 @@ void main() {
                             style: {
                                 fontFamily: `'Cinzel', serif`,
                                 fontSize: t ? 9 : 10,
-                                letterSpacing: 1.4
+                                letterSpacing: t ? 1.4 : 2
                             },
                             children: i
                         }),
@@ -21197,8 +21211,8 @@ void main() {
                                 transform: `translateX(-50%)`,
                                 width: o ? 22 : 0,
                                 height: 2,
-                                background: `linear-gradient(90deg, transparent, #e0c07a, transparent)`,
-                                boxShadow: o ? `0 0 8px rgba(201,161,90,0.45)` : `none`,
+                                background: `linear-gradient(90deg, transparent, #f0d78a, transparent)`,
+                                boxShadow: o ? `0 0 8px rgba(240,200,100,0.55)` : `none`,
                                 transition: `width 0.2s ease`
                             }
                         })
@@ -22595,8 +22609,10 @@ void main() {
                         pointerEvents: `none`,
                         zIndex: 0,
                         background: `
-          radial-gradient(ellipse 70% 28% at 50% 0%, rgba(255,196,120,0.14), transparent 60%),
-          radial-gradient(ellipse at 50% 110%, rgba(0,0,0,0.28), transparent 46%)
+          radial-gradient(ellipse 78% 34% at 50% -4%, rgba(210,148,58,0.22), transparent 56%),
+          radial-gradient(ellipse 50% 40% at 12% 70%, rgba(40,70,110,0.08), transparent 60%),
+          radial-gradient(ellipse 50% 40% at 88% 65%, rgba(90,50,30,0.06), transparent 58%),
+          radial-gradient(ellipse at 50% 110%, rgba(0,0,0,0.28), transparent 48%)
         `
                     }
                 }),
@@ -22607,9 +22623,10 @@ void main() {
                         inset: 0,
                         pointerEvents: `none`,
                         zIndex: 0,
-                        opacity: .18,
-                        backgroundImage: `radial-gradient(rgba(90,48,18,0.18) 0.6px, transparent 0.6px)`,
-                        backgroundSize: `3px 3px`
+                        opacity: .35,
+                        backgroundImage: `radial-gradient(rgba(255,230,170,0.035) 0.6px, transparent 0.6px)`,
+                        backgroundSize: `3px 3px`,
+                        animation: `adv-lantern 5.5s ease-in-out infinite`
                     }
                 }),
                 (0, E.jsxs)(`header`, {
@@ -22622,8 +22639,13 @@ void main() {
                                     className: `adv-brand-mark`,
                                     "aria-hidden": !0,
                                     children: (0, E.jsx)(`img`, {
-                                        src: `/icons_ui/skull.png`,
-                                        alt: ``
+                                        src: `/icons_ui/compass.png`,
+                                        alt: ``,
+                                        style: {
+                                            width: S ? 20 : 26,
+                                            height: S ? 20 : 26,
+                                            objectFit: `contain`
+                                        }
                                     })
                                 }),
                                 (0, E.jsxs)(`div`, {
@@ -22646,7 +22668,7 @@ void main() {
                                         S && (0, E.jsx)(`div`, {
                                             className: `adv-voyage-line`,
                                             title: We > 0 ? Uf(We) : `Claim a sail to start the voyage streak`,
-                                            children: We > 0 ? `Voyage ${We} · ${Bf(We)}` : `Voyage ${We}`
+                                            children: We > 0 ? `Voyage ${We} · ${Bf(We)}` : `Voyage — sail home a prize`
                                         })
                                     ]
                                 })
@@ -22654,40 +22676,33 @@ void main() {
                         }),
                         !S && (0, E.jsxs)(`div`, {
                             className: `adv-day`,
-                            "data-last": P <= 1 ? `1` : `0`,
                             children: [
-                                (0, E.jsxs)(`div`, {
-                                    className: `adv-day-row`,
+                                (0, E.jsxs)(`span`, {
+                                    title: `Sails left today — not the Sails upgrade`,
                                     children: [
-                                        (0, E.jsxs)(`span`, {
-                                            title: `Sails left today — not the Sails upgrade`,
-                                            children: [
-                                                `Day `,
-                                                M
-                                            ]
-                                        }),
-                                        (0, E.jsx)(`i`, {}),
-                                        (0, E.jsxs)(`span`, {
-                                            title: `Sails left today — not the Sails upgrade`,
-                                            children: [
-                                                P,
-                                                ` left`
-                                            ]
-                                        }),
-                                        (0, E.jsx)(`i`, {}),
-                                        (0, E.jsxs)(`span`, {
-                                            className: `adv-voyage`,
-                                            title: We > 0 ? Uf(We) : `Claim a sail to start the voyage streak`,
-                                            children: [
-                                                `Voyage `,
-                                                We
-                                            ]
-                                        })
+                                        `Day `,
+                                        M
                                     ]
                                 }),
-                                (0, E.jsx)(`small`, {
-                                    className: `adv-day-sub`,
-                                    children: We > 0 ? Bf(We) : `Sail home a prize`
+                                (0, E.jsx)(`i`, {}),
+                                (0, E.jsxs)(`span`, {
+                                    title: `Sails left today — not the Sails upgrade`,
+                                    children: [
+                                        P,
+                                        ` left`
+                                    ]
+                                }),
+                                (0, E.jsx)(`i`, {}),
+                                (0, E.jsxs)(`span`, {
+                                    className: `adv-voyage`,
+                                    title: We > 0 ? Uf(We) : `Claim a sail to start the voyage streak`,
+                                    children: [
+                                        `Voyage `,
+                                        We,
+                                        (0, E.jsx)(`small`, {
+                                            children: We > 0 ? Bf(We) : `sail home a prize`
+                                        })
+                                    ]
                                 })
                             ]
                         }),
@@ -22703,9 +22718,6 @@ void main() {
                                                 size: S ? 16 : 20
                                             }),
                                             (0, E.jsx)(`span`, {
-                                                style: {
-                                                    color: _f[e]
-                                                },
                                                 children: I[e]
                                             })
                                         ]
@@ -22829,7 +22841,8 @@ void main() {
                         zIndex: 1,
                         flex: 1,
                         minHeight: 0,
-                        overflow: `hidden`
+                        overflow: `hidden`,
+                        padding: S ? 0 : 12
                     },
                     children: A === `ship` ? (()=>{
                         let e = we === `axes` ? [] : of.filter((e)=>e.slot === we), t = of.find((e)=>e.id === Ee) ?? null, n = t && (we === `axes` || t.slot === we) ? t : e[0] ?? null, r = we === `axes` ? rf.find((e)=>e.id === Ee) ?? rf[0] : null, i = s(u(F, bt), F), a = rf.length * Je, o = mf(Oe, F, bt), c = {
@@ -23110,7 +23123,11 @@ void main() {
                                                                                 },
                                                                                 children: [
                                                                                     (0, E.jsx)(`span`, {
-                                                                                        className: `adv-mod-name`,
+                                                                                        style: {
+                                                                                            fontFamily: `'Cinzel', serif`,
+                                                                                            fontSize: 12,
+                                                                                            color: `#f3dd9a`
+                                                                                        },
                                                                                         children: e.name
                                                                                     }),
                                                                                     (0, E.jsx)(`span`, {
@@ -23118,7 +23135,7 @@ void main() {
                                                                                             fontFamily: `'Cinzel', serif`,
                                                                                             fontSize: 8,
                                                                                             letterSpacing: 1,
-                                                                                            color: i ? `#2f6a3a` : r ? `#7a5418` : o || s ? `#8a3a18` : t ? `#6a4818` : `rgba(74,46,22,0.42)`
+                                                                                            color: i ? `#8fbf98` : r ? `#c9a24a` : o || s ? `#e6c36a` : t ? `rgba(230,195,106,0.7)` : `rgba(232,220,190,0.35)`
                                                                                         },
                                                                                         children: i ? `FITTED` : r ? `HOLD` : s ? `PLAN` : o ? `READY` : t ? `PLAN` : `LOCKED`
                                                                                     })
@@ -23132,14 +23149,14 @@ void main() {
                                                                     style: {
                                                                         flex: `0 0 auto`,
                                                                         paddingTop: 8,
-                                                                        borderTop: `1px solid rgba(90,52,24,0.18)`
+                                                                        borderTop: `1px solid rgba(201,162,74,0.22)`
                                                                     },
                                                                     children: [
                                                                         (0, E.jsx)(`div`, {
                                                                             style: {
-                                                                                fontFamily: `'Pirata One', cursive`,
-                                                                                fontSize: 18,
-                                                                                color: `#24160c`,
+                                                                                fontFamily: `'Cinzel', serif`,
+                                                                                fontSize: 13,
+                                                                                color: `#f6e7b0`,
                                                                                 marginBottom: 3
                                                                             },
                                                                             children: t.name
@@ -23148,7 +23165,7 @@ void main() {
                                                                             style: {
                                                                                 fontFamily: `'Cinzel', serif`,
                                                                                 fontSize: 9,
-                                                                                color: `rgba(74,46,22,0.62)`,
+                                                                                color: `rgba(232,220,190,0.55)`,
                                                                                 marginBottom: 8,
                                                                                 whiteSpace: `nowrap`,
                                                                                 overflow: `hidden`,
@@ -23163,7 +23180,7 @@ void main() {
                                                                             style: {
                                                                                 fontFamily: `'Cinzel', serif`,
                                                                                 fontSize: 9,
-                                                                                color: `#6a4818`,
+                                                                                color: `rgba(230,195,106,0.62)`,
                                                                                 marginBottom: 6
                                                                             },
                                                                             children: Object.entries(t.craft).map(([e, t])=>`${t} ${hf[e]}`).join(` · `)
@@ -23477,8 +23494,8 @@ void main() {
                                                                 zIndex: 4,
                                                                 pointerEvents: `none`,
                                                                 background: `
-                          linear-gradient(180deg, rgba(48,28,12,0.18) 0%, transparent 14%),
-                          linear-gradient(0deg, rgba(36,20,8,0.22) 0%, transparent 18%)
+                          linear-gradient(180deg, rgba(7,12,20,0.28) 0%, transparent 16%),
+                          linear-gradient(0deg, rgba(7,12,20,0.38) 0%, transparent 22%)
                         `
                                                             }
                                                         }),
@@ -23499,7 +23516,10 @@ void main() {
                                                             className: `adv-sail-dock`,
                                                             children: [
                                                                 (0, E.jsxs)(`div`, {
-                                                                    className: `adv-obj`,
+                                                                    style: {
+                                                                        flex: 1,
+                                                                        minWidth: 0
+                                                                    },
                                                                     children: [
                                                                         (0, E.jsx)(`div`, {
                                                                             className: `adv-kicker`,
@@ -23517,12 +23537,12 @@ void main() {
                                                                 }),
                                                                 (0, E.jsx)(`button`, {
                                                                     type: `button`,
-                                                                    className: `adv-cta adv-wax`,
+                                                                    className: `adv-cta`,
                                                                     onClick: g,
                                                                     style: {
                                                                         ...yf,
                                                                         width: S ? `100%` : `auto`,
-                                                                        minWidth: S ? 0 : 158,
+                                                                        minWidth: S ? 0 : 132,
                                                                         flex: `0 0 auto`
                                                                     },
                                                                     children: p
@@ -23593,7 +23613,7 @@ void main() {
                                     fontFamily: `'IM Fell English', cursive`,
                                     fontSize: 16,
                                     fontStyle: `italic`,
-                                    color: `rgba(48,30,16,0.82)`,
+                                    color: `rgba(255,255,255,0.65)`,
                                     marginBottom: 12,
                                     lineHeight: 1.4
                                 },
@@ -23623,7 +23643,7 @@ void main() {
                                                 marginBottom: 12,
                                                 fontSize: 12,
                                                 lineHeight: 1.4,
-                                                color: `#8a3a22`,
+                                                color: `rgba(238,160,120,0.85)`,
                                                 fontFamily: `'IM Fell English', cursive`,
                                                 fontStyle: `italic`
                                             },
@@ -23635,7 +23655,7 @@ void main() {
                             (0, E.jsxs)(`div`, {
                                 style: {
                                     fontSize: 12,
-                                    color: `#6a4818`,
+                                    color: `rgba(200,160,48,0.75)`,
                                     marginBottom: 18
                                 },
                                 children: [
@@ -23929,7 +23949,7 @@ void main() {
                                             fontStyle: `normal`,
                                             fontSize: 11,
                                             letterSpacing: `0.06em`,
-                                            color: `rgba(74,46,22,0.62)`
+                                            color: `rgba(232,220,190,0.55)`
                                         },
                                         children: [
                                             `Opens toward `,
@@ -23948,7 +23968,7 @@ void main() {
                                             fontStyle: `normal`,
                                             fontSize: 11,
                                             letterSpacing: `0.04em`,
-                                            color: `#6a4818`
+                                            color: `rgba(243,222,160,0.88)`
                                         },
                                         children: Wf(We, Re > 0)
                                     })
