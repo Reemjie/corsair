@@ -1,8 +1,8 @@
 import { a as e } from "./rolldown-runtime-Cyuzqnbw.js";
 import { i as t, r as n, t as r } from "./motion-wKhEcHeU.js";
 import { n as i } from "./walletApi-DYniPf4L.js";
-import { A as a, S as o, _ as s, a as c, b as l, c as u, d, f, g as p, h as m, i as h, l as g, m as _, n as v, o as y, p as b, r as x, s as S, u as C, v as w } from "./anchor-pznKJUfO.js";
-import { n as T, r as E, t as D, __tla as __tla_0 } from "./CorsairGame-Bht4NZvd.js";
+import { A as a, S as o, _ as s, a as c, b as l, c as u, d, f, g as p, h as m, i as h, l as g, m as _, n as v, o as y, p as b, r as x, s as S, u as C, v as w } from "./anchor-CBolFrD1.js";
+import { n as T, r as E, t as D, __tla as __tla_0 } from "./CorsairGame-C0ODkmSs.js";
 let Cp;
 let __tla = Promise.all([
     (()=>{
@@ -21389,7 +21389,7 @@ void main() {
                 display: `flex`,
                 justifyContent: t ? `space-evenly` : `center`,
                 gap: t ? 0 : 72,
-                padding: t ? `2px 0 max(10px, calc(8px + env(safe-area-inset-bottom)))` : `10px 0 6px`,
+                padding: t ? `2px 0 calc(10px + env(safe-area-inset-bottom, 0px))` : `10px 0 6px`,
                 borderTop: `1px solid rgba(201,162,74,0.28)`,
                 background: `linear-gradient(180deg, rgba(7,12,20,0.92), rgba(7,12,20,0.98))`
             },

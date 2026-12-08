@@ -1,8 +1,8 @@
 import { a as e } from "./rolldown-runtime-Cyuzqnbw.js";
 import { i as t, n, r, t as i } from "./motion-wKhEcHeU.js";
 import { n as a } from "./walletApi-DYniPf4L.js";
-import { A as o, E as s, F as c, I as l, M as u, O as d, T as f, a as ee, r as p, t as m, x as h, y as g } from "./anchor-pznKJUfO.js";
-import { B as _, D as v, E as y, F as te, G as ne, H as re, I as ie, J as ae, K as b, L as oe, M as se, N as x, O as ce, P as S, R as le, T as ue, U as de, V as fe, W as pe, a as me, c as he, d as C, et as ge, f as _e, g as ve, h as w, i as ye, j as be, k as xe, l as T, m as Se, n as Ce, nt as we, o as Te, p as Ee, r as De, rt as Oe, s as ke, t as Ae, tt as E, u as D, y as je, z as Me } from "./ReplayScreen-Biv4fA75.js";
+import { A as o, E as s, F as c, I as l, M as u, O as d, T as f, a as ee, r as p, t as m, x as h, y as g } from "./anchor-CBolFrD1.js";
+import { B as _, D as v, E as y, F as te, G as ne, H as re, I as ie, J as ae, K as b, L as oe, M as se, N as x, O as ce, P as S, R as le, T as ue, U as de, V as fe, W as pe, a as me, c as he, d as C, et as ge, f as _e, g as ve, h as w, i as ye, j as be, k as xe, l as T, m as Se, n as Ce, nt as we, o as Te, p as Ee, r as De, rt as Oe, s as ke, t as Ae, tt as E, u as D, y as je, z as Me } from "./ReplayScreen-DKeXGlw-.js";
 import { D as Ne, E as Pe, T as Fe, _ as Ie, c as Le, g as Re, p as ze, t as Be, v as Ve, __tla as __tla_0 } from "./supabase-CVDwU4Rm.js";
 import { a as He, c as Ue, o as We, r as O, s as Ge } from "./nftCatalog-DcptAutt.js";
 import { l as Ke, __tla as __tla_1 } from "./wallet-DyePPSDj.js";
@@ -574,8 +574,10 @@ let __tla = Promise.all([
                 flexDirection: `column`,
                 alignItems: `center`,
                 justifyContent: n ? `flex-end` : `flex-start`,
-                padding: n ? `calc(12px + env(safe-area-inset-top)) 12px max(28px, calc(16px + env(safe-area-inset-bottom)))` : `24px`,
-                paddingBottom: n ? void 0 : 64,
+                paddingTop: n ? `calc(12px + env(safe-area-inset-top))` : 24,
+                paddingLeft: n ? 12 : 24,
+                paddingRight: n ? 12 : 24,
+                paddingBottom: n ? `calc(28px + env(safe-area-inset-bottom, 0px))` : 64,
                 overflowY: `auto`,
                 WebkitOverflowScrolling: `touch`,
                 pointerEvents: h ? `auto` : `none`,
