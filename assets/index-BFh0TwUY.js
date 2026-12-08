@@ -1,4 +1,4 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/CorsairGame-DfmRDdtK.js","assets/CorsairGame-zcAj_ai3.js","assets/rolldown-runtime-Cyuzqnbw.js","assets/supabase-CVDwU4Rm.js","assets/wallet-DyePPSDj.js","assets/motion-wKhEcHeU.js","assets/ReplayScreen-D6kZ_WNB.js","assets/anchor-BhFVfPgS.js","assets/walletApi-DYniPf4L.js","assets/nftCatalog-DcptAutt.js","assets/rpc-BQNg8r_c.js","assets/AdminPanel-CIR8-Kyn.js","assets/ReplayScreen-3jUT0557.js","assets/AdventureScreen-CM7a5MzD.js","assets/cartridge-Ii5HozTY.js","assets/cartridge-o_ewi5O1.js","assets/LiveWalletBridge-C2FWIUoS.js"])))=>i.map(i=>d[i]);
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/CorsairGame-DfmRDdtK.js","assets/CorsairGame-zcAj_ai3.js","assets/rolldown-runtime-Cyuzqnbw.js","assets/supabase-CVDwU4Rm.js","assets/wallet-DyePPSDj.js","assets/motion-wKhEcHeU.js","assets/ReplayScreen-D6kZ_WNB.js","assets/anchor-BhFVfPgS.js","assets/walletApi-DYniPf4L.js","assets/nftCatalog-DcptAutt.js","assets/rpc-BQNg8r_c.js","assets/AdminPanel-CIR8-Kyn.js","assets/ReplayScreen-3jUT0557.js","assets/AdventureScreen-DH94f5LD.js","assets/cartridge-Ii5HozTY.js","assets/cartridge-o_ewi5O1.js","assets/LiveWalletBridge-C2FWIUoS.js"])))=>i.map(i=>d[i]);
 import { a as e, t } from "./rolldown-runtime-Cyuzqnbw.js";
 import { i as n, n as r, r as i, t as a } from "./motion-wKhEcHeU.js";
 import { n as o, t as s } from "./walletApi-DYniPf4L.js";
@@ -8788,7 +8788,7 @@ Error generating stack: ` + e.message + `
                                     },
                                     {
                                         t: `YARD`,
-                                        d: `Raise Hull, Guns, Sails, Hold, and Crew with wood, powder, canvas, bone, and gold. Craft plans, then fit them on keel / combat / nav / cargo / crew.`,
+                                        d: `Two tabs: Raise (ship levels with loot) and Craft & Fit (build gear from plans unlocked at sea, then equip it). Pins ask for either a Raise level or a fitted module.`,
                                         c: `#c8a030`
                                     },
                                     {
@@ -13449,7 +13449,7 @@ Error generating stack: ` + e.message + `
             }), __vite__mapDeps([11,2,3,5,9]))), mt = (0, A.lazy)(()=>pe(()=>import(`./ReplayScreen-3jUT0557.js`).then(async (m)=>{
                 await m.__tla;
                 return m;
-            }), __vite__mapDeps([12,6,2,3,5]))), ht = (0, A.lazy)(()=>pe(()=>import(`./AdventureScreen-CM7a5MzD.js`).then(async (m)=>{
+            }), __vite__mapDeps([12,6,2,3,5]))), ht = (0, A.lazy)(()=>pe(()=>import(`./AdventureScreen-DH94f5LD.js`).then(async (m)=>{
                 await m.__tla;
                 return m;
             }), __vite__mapDeps([13,2,5,1,3,4,6,7,8,9,10]))), gt = `corsair_crew_bypass`;

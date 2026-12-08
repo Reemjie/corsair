@@ -22654,13 +22654,62 @@ void main() {
                                                     cap: o,
                                                     raising: !!Ae
                                                 }),
+                                                (0, P.jsxs)(`div`, {
+                                                    className: `adv-yard-primer`,
+                                                    children: [
+                                                        (0, P.jsx)(`strong`, {
+                                                            children: `Two jobs here.`
+                                                        }),
+                                                        ` `,
+                                                        `Raise = ship levels (Hull, Guns…). Craft = build gear from sea plans, then Fit it on.`
+                                                    ]
+                                                }),
                                                 (0, P.jsx)(`div`, {
-                                                    className: `adv-segs`,
+                                                    className: `adv-segs adv-segs-mode`,
                                                     children: [
                                                         {
                                                             id: `axes`,
-                                                            label: `Raise`
+                                                            label: `RAISE`,
+                                                            sub: `Ship levels`
                                                         },
+                                                        {
+                                                            id: `gear`,
+                                                            label: `CRAFT & FIT`,
+                                                            sub: `Gear from plans`
+                                                        }
+                                                    ].map((e)=>{
+                                                        let t = e.id === `axes` ? z === `axes` : z !== `axes`, n = e.id === `gear` && !!J, i = e.id === `gear` && Ft.length > 0, a = e.id === `axes` && !!_t && !mt;
+                                                        return (0, P.jsxs)(`button`, {
+                                                            type: `button`,
+                                                            className: `adv-seg adv-seg-mode`,
+                                                            "data-on": t ? `1` : `0`,
+                                                            "data-hot": a || n || i ? `1` : `0`,
+                                                            onClick: ()=>{
+                                                                if (e.id === `axes`) {
+                                                                    B(`axes`), Me(`overview`), H(_t ?? r?.id ?? `hull`);
+                                                                    return;
+                                                                }
+                                                                let t = J?.slot ?? (z === `axes` ? `combat` : z);
+                                                                B(t), Me(t);
+                                                                let n = Ff.find((e)=>e.slot === t), i = I[t] ?? [];
+                                                                n && H(J?.slot === t ? J.id : i[0] ?? n.id);
+                                                            },
+                                                            children: [
+                                                                (0, P.jsx)(`span`, {
+                                                                    className: `adv-seg-label`,
+                                                                    children: e.label
+                                                                }),
+                                                                (0, P.jsx)(`span`, {
+                                                                    className: `adv-seg-sub`,
+                                                                    children: e.sub
+                                                                })
+                                                            ]
+                                                        }, e.id);
+                                                    })
+                                                }),
+                                                z !== `axes` && (0, P.jsx)(`div`, {
+                                                    className: `adv-segs adv-segs-slot`,
+                                                    children: [
                                                         {
                                                             id: `keel`,
                                                             label: `Keel`
@@ -22675,24 +22724,20 @@ void main() {
                                                         },
                                                         {
                                                             id: `cargo`,
-                                                            label: `Hold`
+                                                            label: `Cargo`
                                                         },
                                                         {
                                                             id: `crew`,
                                                             label: `Crew`
                                                         }
                                                     ].map((e)=>{
-                                                        let t = z === e.id, n = e.id !== `axes` && J?.slot === e.id, i = e.id === `axes` && !!_t && !mt;
+                                                        let t = z === e.id, n = J?.slot === e.id, r = Ff.some((t)=>t.slot === e.id && xe.includes(t.id) && !Ce.includes(t.id) && zp(ye, t.craft));
                                                         return (0, P.jsx)(`button`, {
                                                             type: `button`,
                                                             className: `adv-seg`,
                                                             "data-on": t ? `1` : `0`,
-                                                            "data-hot": i || n ? `1` : `0`,
+                                                            "data-hot": n || r ? `1` : `0`,
                                                             onClick: ()=>{
-                                                                if (e.id === `axes`) {
-                                                                    B(`axes`), Me(`overview`), H(_t ?? r?.id ?? `hull`);
-                                                                    return;
-                                                                }
                                                                 B(e.id), Me(e.id);
                                                                 let t = Ff.find((t)=>t.slot === e.id), n = I[e.id] ?? [];
                                                                 t && H(J?.slot === e.id ? J.id : n[0] ?? t.id);
@@ -22792,7 +22837,15 @@ void main() {
                                                                             children: [
                                                                                 (0, P.jsx)(`span`, {
                                                                                     className: `adv-raise-hook-line`,
-                                                                                    children: Bt ? `Chart Calm Bay first — then the Yard opens` : e.hook
+                                                                                    children: Bt ? `Chart Calm Bay first — then Raise opens` : `Raise ${e.label} with loot — pins often ask for this level`
+                                                                                }),
+                                                                                !Bt && (0, P.jsx)(`span`, {
+                                                                                    className: `adv-raise-hook-line`,
+                                                                                    style: {
+                                                                                        opacity: .72,
+                                                                                        marginTop: 2
+                                                                                    },
+                                                                                    children: e.hook
                                                                                 }),
                                                                                 !Bt && c ? (0, P.jsx)(`span`, {
                                                                                     className: o && !mt ? `adv-raise-wait is-hot` : `adv-raise-wait`,
@@ -22848,7 +22901,22 @@ void main() {
                                                                         WebkitOverflowScrolling: a ? `touch` : void 0
                                                                     },
                                                                     children: e.map((e)=>{
-                                                                        let t = xe.includes(e.id), r = Ce.includes(e.id), i = (I[e.slot] ?? []).includes(e.id), a = n?.id === e.id, o = t && !r && zp(ye, e.craft), s = W === e.id;
+                                                                        let t = xe.includes(e.id), r = Ce.includes(e.id), i = (I[e.slot] ?? []).includes(e.id), a = n?.id === e.id, o = t && !r && zp(ye, e.craft), s = W === e.id, c = i ? {
+                                                                            label: `ON SHIP`,
+                                                                            color: `#8fbf98`
+                                                                        } : r ? {
+                                                                            label: `CRAFTED · FIT`,
+                                                                            color: `#c9a24a`
+                                                                        } : o || s ? {
+                                                                            label: `CAN CRAFT`,
+                                                                            color: `#e6c36a`
+                                                                        } : t ? {
+                                                                            label: `NEED LOOT`,
+                                                                            color: `rgba(230,195,106,0.7)`
+                                                                        } : {
+                                                                            label: `NEED PLAN`,
+                                                                            color: `rgba(232,220,190,0.35)`
+                                                                        };
                                                                         return (0, P.jsx)(`button`, {
                                                                             type: `button`,
                                                                             className: `adv-mod`,
@@ -22876,9 +22944,9 @@ void main() {
                                                                                             fontFamily: `'Cinzel', serif`,
                                                                                             fontSize: 8,
                                                                                             letterSpacing: 1,
-                                                                                            color: i ? `#8fbf98` : r ? `#c9a24a` : o || s ? `#e6c36a` : t ? `rgba(230,195,106,0.7)` : `rgba(232,220,190,0.35)`
+                                                                                            color: c.color
                                                                                         },
-                                                                                        children: i ? `FITTED` : r ? `HOLD` : s ? `PLAN` : o ? `READY` : t ? `PLAN` : `LOCKED`
+                                                                                        children: c.label
                                                                                     })
                                                                                 ]
                                                                             })
@@ -22904,27 +22972,55 @@ void main() {
                                                                         }),
                                                                         (0, P.jsx)(`div`, {
                                                                             style: {
-                                                                                fontFamily: `'Cinzel', serif`,
-                                                                                fontSize: 9,
-                                                                                color: `rgba(232,220,190,0.55)`,
+                                                                                fontFamily: `'IM Fell English', cursive`,
+                                                                                fontSize: a ? 12 : 13,
+                                                                                fontStyle: `italic`,
+                                                                                color: `rgba(232,220,190,0.72)`,
                                                                                 marginBottom: 8,
-                                                                                whiteSpace: `nowrap`,
-                                                                                overflow: `hidden`,
-                                                                                textOverflow: `ellipsis`
+                                                                                lineHeight: 1.3
                                                                             },
                                                                             children: [
                                                                                 ...t.pros,
                                                                                 ...t.cons
                                                                             ].join(` · `) || `No notes`
                                                                         }),
-                                                                        !i && (0, P.jsx)(`div`, {
+                                                                        (0, P.jsxs)(`div`, {
+                                                                            className: `adv-craft-steps`,
+                                                                            children: [
+                                                                                (0, P.jsx)(`span`, {
+                                                                                    "data-on": r || i ? `1` : `0`,
+                                                                                    children: `1 Plan`
+                                                                                }),
+                                                                                (0, P.jsx)(`span`, {
+                                                                                    "data-on": i ? `1` : `0`,
+                                                                                    children: `2 Craft`
+                                                                                }),
+                                                                                (0, P.jsx)(`span`, {
+                                                                                    "data-on": o ? `1` : `0`,
+                                                                                    children: `3 Fit`
+                                                                                })
+                                                                            ]
+                                                                        }),
+                                                                        !i && (0, P.jsxs)(`div`, {
                                                                             style: {
                                                                                 fontFamily: `'Cinzel', serif`,
-                                                                                fontSize: 9,
-                                                                                color: `rgba(230,195,106,0.62)`,
-                                                                                marginBottom: 6
+                                                                                fontSize: 10,
+                                                                                color: `rgba(230,195,106,0.78)`,
+                                                                                marginBottom: 8
                                                                             },
-                                                                            children: Object.entries(t.craft).map(([e, t])=>`${t} ${Kf[e]}`).join(` · `)
+                                                                            children: [
+                                                                                `Cost · `,
+                                                                                Object.entries(t.craft).map(([e, t])=>`${t} ${Kf[e]}`).join(` · `)
+                                                                            ]
+                                                                        }),
+                                                                        i && !o && (0, P.jsx)(`div`, {
+                                                                            style: {
+                                                                                fontFamily: `'Cinzel', serif`,
+                                                                                fontSize: 10,
+                                                                                color: `rgba(143,191,152,0.9)`,
+                                                                                marginBottom: 8
+                                                                            },
+                                                                            children: `Crafted — Fit it to use the bonus / open the pin`
                                                                         }),
                                                                         (0, P.jsx)(`button`, {
                                                                             type: `button`,
@@ -22938,7 +23034,7 @@ void main() {
                                                                                 borderColor: o ? `rgba(109,207,122,0.55)` : void 0,
                                                                                 color: o ? `#6dcf7a` : void 0
                                                                             },
-                                                                            children: Bt && !i ? `LOCKED — CHART CALM BAY` : !r && !i ? `LOCKED — SEA GIVES THE PLAN` : i ? o ? `REMOVE` : `FIT` : `CRAFT`
+                                                                            children: Bt && !i ? `LOCKED — CHART CALM BAY` : !r && !i ? `NEED PLAN — CLEAR A PIN` : i ? o ? `REMOVE FROM SHIP` : `FIT ON SHIP` : s ? `CRAFT THIS GEAR` : `NEED MORE LOOT`
                                                                         })
                                                                     ]
                                                                 })
